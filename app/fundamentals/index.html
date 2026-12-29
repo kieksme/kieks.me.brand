@@ -78,19 +78,23 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700;800;900&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
     
     <!-- Custom Styles (imported via main.js) -->
     <script type="module" src="../main.js"></script>
+    <!-- Tabler Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
 </head>
 <body>
     <!-- include: navigation -->
     
     <!-- Hero Section -->
     <header role="banner" class="hero-section">
-        <div class="max-w-6xl mx-auto relative z-10">
+        <div class="container-pop relative z-10">
+            <p class="pop-sticker mb-6">brand</p>
+
             <!-- Title -->
-            <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+            <h1 class="pop-heading pop-heading-xl mb-4">
                 Fundamentals
             </h1>
             
@@ -111,20 +115,20 @@
 
     <main role="main">
     <!-- About Section -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-6">About Fundamentals</h2>
+    <section class="section section-surface">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-6">About Fundamentals</h2>
             <div class="prose max-w-none">
-                <p class="font-body text-lg text-gray-700 mb-4">
+                <p class="font-body text-lg text-muted mb-4">
                     Fundamentals are the core elements that form the foundation of our visual identity. These elements—logos, colors, and typography—are used consistently across all brand communications and serve as the basis for creating implementations and products.
                 </p>
-                <p class="font-body text-lg text-gray-700 mb-4">
+                <p class="font-body text-lg text-muted mb-4">
                     <strong>What are Fundamentals used for?</strong> They're your toolkit for everything brand-related. Whether you're building a website, designing business cards, or creating merchandise—these elements give you the power to be instantly recognized everywhere. They ensure your brand doesn't just look good, but also comes across as consistent and professional.
                 </p>
-                <p class="font-body text-lg text-gray-700 mb-4">
+                <p class="font-body text-lg text-muted mb-4">
                     <strong>Why are they so important?</strong> Simple: They create trust and recognition. When people see your logo, perceive your colors, or read your typography, they should immediately know: "That's kieks.me!" This visual consistency makes your brand strong, trustworthy, and unforgettable. Without fundamentals, you're just another anonymous company in a sea of competition.
                 </p>
-                <p class="font-body text-lg text-gray-700">
+                <p class="font-body text-lg text-muted">
                     <strong>What can you achieve with them?</strong> With these fundamentals, you build a brand that not only stands out but also sticks in people's minds. You create an emotional connection with your target audience, boost your professionalism, and make it easy for yourself to start new projects—because everything is already there. Whether you're a startup or an established business: With solid fundamentals, you lay the foundation for long-term success and a brand that people will love.
                 </p>
             </div>
@@ -132,19 +136,19 @@
     </section>
 
     <!-- Fundamentals Grid -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8 text-center">Fundamental Elements</h2>
+    <section class="section section-surface">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Fundamental Elements</h2>
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <a href="logos.html" 
                    class="card-aqua group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-photo text-3xl text-aqua-700 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-photo pop-icon"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Logos</h3>
-                            <p class="font-body text-sm text-gray-600">All logo variants and formats - horizontal, single, and icon versions</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Logos</h3>
+                            <p class="font-body text-sm text-muted">All logo variants and formats - horizontal, single, and icon versions</p>
                         </div>
                     </div>
                 </a>
@@ -152,11 +156,11 @@
                    class="card-fuchsia group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-palette text-3xl text-fuchsia-600 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-palette pop-icon pop-icon-fuchsia"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Colors</h3>
-                            <p class="font-body text-sm text-gray-600">Brand color palette with specifications</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Colors</h3>
+                            <p class="font-body text-sm text-muted">Brand color palette with specifications</p>
                         </div>
                     </div>
                 </a>
@@ -164,11 +168,11 @@
                    class="card-aqua group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-typography text-3xl text-aqua-700 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-typography pop-icon"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Fonts</h3>
-                            <p class="font-body text-sm text-gray-600">Typography assets and guidelines</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Fonts</h3>
+                            <p class="font-body text-sm text-muted">Typography assets and guidelines</p>
                         </div>
                     </div>
                 </a>
@@ -176,11 +180,11 @@
                    class="card-fuchsia group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-star text-3xl text-fuchsia-600 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-star pop-icon pop-icon-fuchsia"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Icons</h3>
-                            <p class="font-body text-sm text-gray-600">Icon libraries and brand-specific icons</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Icons</h3>
+                            <p class="font-body text-sm text-muted">Icon libraries and brand-specific icons</p>
                         </div>
                     </div>
                 </a>
@@ -193,16 +197,5 @@
 
     <!-- include: analytics -->
 
-    <script>
-        // Mobile menu toggle
-        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        if (mobileMenuToggle && mobileMenu) {
-            mobileMenuToggle.addEventListener('click', () => {
-                mobileMenu.classList.toggle('open');
-            });
-        }
-    </script>
 </body>
 </html>

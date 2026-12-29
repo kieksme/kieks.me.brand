@@ -61,19 +61,23 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700;800;900&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
     
     <!-- Custom Styles (imported via main.js) -->
     <script type="module" src="../main.js"></script>
+    <!-- Tabler Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
 </head>
 <body>
     <!-- include: navigation -->
     
     <!-- Hero Section -->
     <header role="banner" class="hero-section">
-        <div class="max-w-6xl mx-auto relative z-10">
+        <div class="container-pop relative z-10">
+            <p class="pop-sticker mb-6">fundamentals</p>
+
             <!-- Title -->
-            <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+            <h1 class="pop-heading pop-heading-xl mb-4">
                 Guidelines
             </h1>
             
@@ -94,24 +98,24 @@
 
     <main role="main">
     <!-- Guidelines Overview Section -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8 text-center">Brand Guidelines</h2>
-            <p class="font-body text-lg text-gray-700 mb-12 text-center max-w-3xl mx-auto">
+    <section class="section section-surface">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Brand Guidelines</h2>
+            <p class="font-body text-lg text-muted mb-12 max-w-3xl">
                 Diese Richtlinien stellen sicher, dass die kieks.me Marke konsistent und professionell in allen Kommunikationsmaterialien dargestellt wird. Bitte befolge diese Richtlinien bei der Verwendung unserer Brand Assets.
             </p>
             
             <div class="grid md:grid-cols-3 gap-8">
                 <!-- Logo Usage -->
                 <div class="card p-8">
-                    <i class="ti ti-photo text-4xl text-aqua-700 mb-4 block"></i>
-                    <h3 class="font-heading text-2xl font-bold text-navy mb-4">Logo Usage</h3>
-                    <p class="font-body text-gray-700 mb-6">
+                    <i class="ti ti-photo pop-icon pop-icon-block mb-4"></i>
+                    <h3 class="font-heading text-2xl font-extrabold text-body mb-4">Logo Usage</h3>
+                    <p class="font-body text-muted mb-6">
                         Richtlinien für die korrekte Verwendung unserer Logos in verschiedenen Kontexten und Medien.
                     </p>
                     <a href="https://github.com/kieksme/kieks.me.cicd/blob/main/guidelines/LOGO_USAGE.md" 
                        target="_blank"
-                       class="inline-block bg-aqua text-navy px-6 py-3 rounded-lg font-heading font-bold hover:bg-opacity-90 transition-colors">
+                       class="btn btn-primary">
                         Logo Usage Guidelines →
                     </a>
                 </div>
@@ -119,31 +123,31 @@
                 <!-- Color Palette -->
                 <div class="card p-8">
                     <div class="flex justify-center gap-2 mb-4">
-                        <div class="w-12 h-12 rounded" style="background-color: #00FFDC;"></div>
-                        <div class="w-12 h-12 rounded" style="background-color: #1E2A45;"></div>
-                        <div class="w-12 h-12 rounded" style="background-color: #FF008F;"></div>
+                        <div class="w-12 h-12 pop-swatch" style="background-color: #00FFDC;"></div>
+                        <div class="w-12 h-12 pop-swatch" style="background-color: #1E2A45;"></div>
+                        <div class="w-12 h-12 pop-swatch" style="background-color: #FF008F;"></div>
                     </div>
-                    <h3 class="font-heading text-2xl font-bold text-navy mb-4">Color Palette</h3>
-                    <p class="font-body text-gray-700 mb-6">
+                    <h3 class="font-heading text-2xl font-extrabold text-body mb-4">Color Palette</h3>
+                    <p class="font-body text-muted mb-6">
                         Offizielle Farbpalette mit HEX, RGB und CMYK-Werten für konsistente Farbverwendung.
                     </p>
                     <a href="https://github.com/kieksme/kieks.me.cicd/blob/main/guidelines/COLOR_PALETTE.md" 
                        target="_blank"
-                       class="inline-block bg-fuchsia text-white px-6 py-3 rounded-lg font-heading font-bold hover:bg-fuchsia-600 transition-colors">
+                       class="btn btn-secondary btn-shadow-aqua">
                         Color Palette Guidelines →
                     </a>
                 </div>
                 
                 <!-- Typography -->
                 <div class="card p-8">
-                    <i class="ti ti-typography text-4xl text-aqua-700 mb-4 block"></i>
-                    <h3 class="font-heading text-2xl font-bold text-navy mb-4">Typography</h3>
-                    <p class="font-body text-gray-700 mb-6">
+                    <i class="ti ti-typography pop-icon pop-icon-block mb-4"></i>
+                    <h3 class="font-heading text-2xl font-extrabold text-body mb-4">Typography</h3>
+                    <p class="font-body text-muted mb-6">
                         Typografie-Spezifikationen, Schriftarten und Hierarchie für alle Kommunikationsmaterialien.
                     </p>
                     <a href="https://github.com/kieksme/kieks.me.cicd/blob/main/guidelines/TYPOGRAPHY.md" 
                        target="_blank"
-                       class="inline-block bg-aqua text-navy px-6 py-3 rounded-lg font-heading font-bold hover:bg-opacity-90 transition-colors">
+                       class="btn btn-primary">
                         Typography Guidelines →
                     </a>
                 </div>
@@ -152,19 +156,19 @@
     </section>
 
     <!-- Quick Links Section -->
-    <section class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8 text-center">Weitere Ressourcen</h2>
+    <section class="section section-page">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Weitere Ressourcen</h2>
             <div class="grid md:grid-cols-2 gap-6">
                 <a href="logos.html" 
                    class="card-aqua group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-photo text-3xl text-aqua-700 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-photo pop-icon"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Logos</h3>
-                            <p class="font-body text-sm text-gray-600">Alle Logo-Varianten und Formate</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Logos</h3>
+                            <p class="font-body text-sm text-muted">Alle Logo-Varianten und Formate</p>
                         </div>
                     </div>
                 </a>
@@ -174,14 +178,14 @@
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
                             <div class="flex gap-2">
-                                <div class="w-8 h-8 rounded" style="background-color: #00FFDC;"></div>
-                                <div class="w-8 h-8 rounded" style="background-color: #1E2A45;"></div>
-                                <div class="w-8 h-8 rounded" style="background-color: #FF008F;"></div>
+                                <div class="w-8 h-8 pop-swatch" style="background-color: #00FFDC;"></div>
+                                <div class="w-8 h-8 pop-swatch" style="background-color: #1E2A45;"></div>
+                                <div class="w-8 h-8 pop-swatch" style="background-color: #FF008F;"></div>
                             </div>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Colors</h3>
-                            <p class="font-body text-sm text-gray-600">Farbpalette mit allen Werten</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Colors</h3>
+                            <p class="font-body text-sm text-muted">Farbpalette mit allen Werten</p>
                         </div>
                     </div>
                 </a>
@@ -190,11 +194,11 @@
                    class="card-aqua group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-typography text-3xl text-aqua-700 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-typography pop-icon"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Fonts</h3>
-                            <p class="font-body text-sm text-gray-600">Schriftarten und Typografie</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Fonts</h3>
+                            <p class="font-body text-sm text-muted">Schriftarten und Typografie</p>
                         </div>
                     </div>
                 </a>
@@ -206,8 +210,8 @@
                             <div class="text-4xl group-hover:scale-110 transition-transform">🏠</div>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Startseite</h3>
-                            <p class="font-body text-sm text-gray-600">Zurück zur Übersicht</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Startseite</h3>
+                            <p class="font-body text-sm text-muted">Zurück zur Übersicht</p>
                         </div>
                     </div>
                 </a>
@@ -216,17 +220,17 @@
     </section>
 
     <!-- Download Section -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
+    <section class="section section-surface">
+        <div class="container-pop">
             <div class="card-aqua">
-                <h2 class="font-heading text-2xl font-bold text-navy mb-4">Download Complete Brand Assets</h2>
-                <p class="font-body text-gray-700 mb-4">
+                <h2 class="pop-heading mb-4">Download Complete Brand Assets</h2>
+                <p class="font-body text-muted mb-4">
                     Download the complete brand package including all logos, colors, fonts, icons, and guidelines documentation.
                 </p>
                 <div id="guidelines-download-section">
                     <a href="https://github.com/kieksme/kieks.me.cicd/releases/latest" 
                        id="download-complete-btn"
-                       class="bg-aqua text-navy px-6 py-3 rounded-lg font-heading font-bold hover:bg-opacity-90 transition-colors inline-flex items-center justify-center gap-2">
+                       class="btn btn-primary gap-2">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
                         </svg>

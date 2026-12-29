@@ -70,7 +70,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700;800;900&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
     
     <!-- Tabler Icons -->
     <script src="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.js"></script>
@@ -103,9 +103,11 @@
     
     <!-- Hero Section -->
     <header role="banner" class="hero-section">
-        <div class="max-w-6xl mx-auto relative z-10">
+        <div class="container-pop relative z-10">
+            <p class="pop-sticker mb-6">implementations</p>
+
             <!-- Title -->
-            <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+            <h1 class="pop-heading pop-heading-xl mb-4">
                 Business Cards
             </h1>
             
@@ -126,17 +128,17 @@
 
     <main role="main">
     <!-- Overview Section -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8">Overview</h2>
-            <p class="font-body text-lg text-gray-700 mb-8">
+    <section class="section section-surface">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Overview</h2>
+            <p class="font-body text-lg text-muted mb-8">
                 Our business cards are designed following kieks.me brand fundamentals, ensuring consistency across all brand touchpoints. Each card features our brand colors, typography, and logo, combined with modern QR code technology for seamless contact sharing.
             </p>
             
             <div class="grid md:grid-cols-2 gap-8 mb-12">
                 <div class="card">
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Front Side</h3>
-                    <ul class="font-body text-gray-700 space-y-2 list-disc list-inside">
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Front Side</h3>
+                    <ul class="font-body text-muted space-y-2 list-disc list-inside">
                         <li>Brand logo (kieks.me single circle variant)</li>
                         <li>Contact information (name, position, email, phone)</li>
                         <li>Company name (kieks.me GbR)</li>
@@ -145,8 +147,8 @@
                 </div>
                 
                 <div class="card">
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Back Side</h3>
-                    <ul class="font-body text-gray-700 space-y-2 list-disc list-inside">
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Back Side</h3>
+                    <ul class="font-body text-muted space-y-2 list-disc list-inside">
                         <li>QR code containing vCard (VCF) data</li>
                         <li>Scannable contact information</li>
                         <li>Direct import into contact apps</li>
@@ -158,39 +160,39 @@
     </section>
 
     <!-- Example Business Cards Section -->
-    <section class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8 text-center">Example Business Cards</h2>
-            <p class="font-body text-lg text-gray-700 mb-12 text-center max-w-3xl mx-auto">
+    <section class="section section-page">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Example Business Cards</h2>
+            <p class="font-body text-lg text-muted mb-12 max-w-3xl">
                 Below are example business cards showcasing different configurations and use cases. Each card demonstrates our brand identity applied to real-world contact information.
             </p>
 
             <!-- Max Mustermann -->
             <div class="mb-16">
-                <h3 class="font-heading text-2xl font-bold text-navy mb-6 text-center">Max Mustermann</h3>
+                <h3 class="font-heading text-2xl font-extrabold text-body mb-6 text-center">Max Mustermann</h3>
                 <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
                     <div class="card-aqua">
-                        <h4 class="font-heading text-lg font-semibold text-navy mb-4 text-center">Front Side</h4>
+                        <h4 class="font-heading text-lg font-semibold text-body mb-4 text-center">Front Side</h4>
                         <div class="pdf-viewer" id="max-mustermann-front">
                             <div class="pdf-loading">Loading PDF...</div>
                         </div>
                         <div class="text-center mt-2">
                             <a href="https://cdn.jsdelivr.net/gh/kieksme/kieks.me.cicd@main/examples/sample-business-cards/Max-Mustermann-front.pdf" 
                                target="_blank" 
-                               class="text-aqua hover:underline text-sm">
+                               class="pop-link text-sm">
                                 Download PDF
                             </a>
                         </div>
                     </div>
                     <div class="card-aqua">
-                        <h4 class="font-heading text-lg font-semibold text-navy mb-4 text-center">Back Side</h4>
+                        <h4 class="font-heading text-lg font-semibold text-body mb-4 text-center">Back Side</h4>
                         <div class="pdf-viewer" id="max-mustermann-back">
                             <div class="pdf-loading">Loading PDF...</div>
                         </div>
                         <div class="text-center mt-2">
                             <a href="https://cdn.jsdelivr.net/gh/kieksme/kieks.me.cicd@main/examples/sample-business-cards/Max-Mustermann-back.pdf" 
                                target="_blank" 
-                               class="text-aqua hover:underline text-sm">
+                               class="pop-link text-sm">
                                 Download PDF
                             </a>
                         </div>
@@ -200,30 +202,30 @@
 
             <!-- Anna Schmidt -->
             <div class="mb-16">
-                <h3 class="font-heading text-2xl font-bold text-navy mb-6 text-center">Anna Schmidt</h3>
+                <h3 class="font-heading text-2xl font-extrabold text-body mb-6 text-center">Anna Schmidt</h3>
                 <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
                     <div class="card-aqua">
-                        <h4 class="font-heading text-lg font-semibold text-navy mb-4 text-center">Front Side</h4>
+                        <h4 class="font-heading text-lg font-semibold text-body mb-4 text-center">Front Side</h4>
                         <div class="pdf-viewer" id="anna-schmidt-front">
                             <div class="pdf-loading">Loading PDF...</div>
                         </div>
                         <div class="text-center mt-2">
                             <a href="https://cdn.jsdelivr.net/gh/kieksme/kieks.me.cicd@main/examples/sample-business-cards/Anna-Schmidt-front.pdf" 
                                target="_blank" 
-                               class="text-aqua hover:underline text-sm">
+                               class="pop-link text-sm">
                                 Download PDF
                             </a>
                         </div>
                     </div>
                     <div class="card-aqua">
-                        <h4 class="font-heading text-lg font-semibold text-navy mb-4 text-center">Back Side</h4>
+                        <h4 class="font-heading text-lg font-semibold text-body mb-4 text-center">Back Side</h4>
                         <div class="pdf-viewer" id="anna-schmidt-back">
                             <div class="pdf-loading">Loading PDF...</div>
                         </div>
                         <div class="text-center mt-2">
                             <a href="https://cdn.jsdelivr.net/gh/kieksme/kieks.me.cicd@main/examples/sample-business-cards/Anna-Schmidt-back.pdf" 
                                target="_blank" 
-                               class="text-aqua hover:underline text-sm">
+                               class="pop-link text-sm">
                                 Download PDF
                             </a>
                         </div>
@@ -233,30 +235,30 @@
 
             <!-- Tom Weber -->
             <div class="mb-16">
-                <h3 class="font-heading text-2xl font-bold text-navy mb-6 text-center">Tom Weber</h3>
+                <h3 class="font-heading text-2xl font-extrabold text-body mb-6 text-center">Tom Weber</h3>
                 <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
                     <div class="card-aqua">
-                        <h4 class="font-heading text-lg font-semibold text-navy mb-4 text-center">Front Side</h4>
+                        <h4 class="font-heading text-lg font-semibold text-body mb-4 text-center">Front Side</h4>
                         <div class="pdf-viewer" id="tom-weber-front">
                             <div class="pdf-loading">Loading PDF...</div>
                         </div>
                         <div class="text-center mt-2">
                             <a href="https://cdn.jsdelivr.net/gh/kieksme/kieks.me.cicd@main/examples/sample-business-cards/Tom-Weber-front.pdf" 
                                target="_blank" 
-                               class="text-aqua hover:underline text-sm">
+                               class="pop-link text-sm">
                                 Download PDF
                             </a>
                         </div>
                     </div>
                     <div class="card-aqua">
-                        <h4 class="font-heading text-lg font-semibold text-navy mb-4 text-center">Back Side</h4>
+                        <h4 class="font-heading text-lg font-semibold text-body mb-4 text-center">Back Side</h4>
                         <div class="pdf-viewer" id="tom-weber-back">
                             <div class="pdf-loading">Loading PDF...</div>
                         </div>
                         <div class="text-center mt-2">
                             <a href="https://cdn.jsdelivr.net/gh/kieksme/kieks.me.cicd@main/examples/sample-business-cards/Tom-Weber-back.pdf" 
                                target="_blank" 
-                               class="text-aqua hover:underline text-sm">
+                               class="pop-link text-sm">
                                 Download PDF
                             </a>
                         </div>
@@ -267,28 +269,28 @@
     </section>
 
     <!-- Design Features Section -->
-    <section class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8">Design Features</h2>
+    <section class="section section-page">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Design Features</h2>
             
             <div class="grid md:grid-cols-3 gap-8">
                 <div class="card-aqua">
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Brand Colors</h3>
-                    <p class="font-body text-gray-700">
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Brand Colors</h3>
+                    <p class="font-body text-muted">
                         Uses our official brand colors: Navy background (#1E2A45) with Aqua accents (#00FFDC) for optimal contrast and brand recognition.
                     </p>
                 </div>
                 
                 <div class="card-aqua">
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Typography</h3>
-                    <p class="font-body text-gray-700">
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Typography</h3>
+                    <p class="font-body text-muted">
                         Follows brand typography guidelines: Hanken Grotesk for headings and Source Sans 3 for body text, ensuring readability and consistency.
                     </p>
                 </div>
                 
                 <div class="card-aqua">
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Standard Format</h3>
-                    <p class="font-body text-gray-700">
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Standard Format</h3>
+                    <p class="font-body text-muted">
                         Standard business card size: 85mm × 55mm (ISO/IEC 7810 ID-1 format), compatible with standard card holders and printing services.
                     </p>
                 </div>
@@ -297,26 +299,26 @@
     </section>
 
     <!-- Technical Details Section -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8">Technical Details</h2>
+    <section class="section section-surface">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Technical Details</h2>
             
             <div class="card p-8">
-                <h3 class="font-heading text-xl font-bold text-navy mb-4">QR Code Integration</h3>
-                <p class="font-body text-lg text-gray-700 mb-4">
+                <h3 class="font-heading text-xl font-extrabold text-body mb-4">QR Code Integration</h3>
+                <p class="font-body text-lg text-muted mb-4">
                     Each business card includes a QR code on the back that contains vCard (VCF) formatted contact data. When scanned, the QR code allows users to:
                 </p>
-                <ul class="font-body text-gray-700 space-y-2 list-disc list-inside mb-6">
+                <ul class="font-body text-muted space-y-2 list-disc list-inside mb-6">
                     <li>Import contact information directly into their phone's contacts</li>
                     <li>Access contact details without manual data entry</li>
                     <li>Share contact information digitally</li>
                 </ul>
                 
-                <h3 class="font-heading text-xl font-bold text-navy mb-4 mt-8">Template System</h3>
-                <p class="font-body text-lg text-gray-700 mb-4">
+                <h3 class="font-heading text-xl font-extrabold text-body mb-4 mt-8">Template System</h3>
+                <p class="font-body text-lg text-muted mb-4">
                     Business cards are generated using HTML/CSS templates that follow our brand guidelines. The templates support:
                 </p>
-                <ul class="font-body text-gray-700 space-y-2 list-disc list-inside">
+                <ul class="font-body text-muted space-y-2 list-disc list-inside">
                     <li>Dynamic content insertion</li>
                     <li>Conditional rendering of optional fields</li>
                     <li>PDF generation via Puppeteer</li>
@@ -427,7 +429,7 @@
                             },
                         });
                     }
-                    container.innerHTML = '<div class="pdf-error">Error loading PDF: ' + error.message + '. <a href="' + pdfUrl + '" target="_blank" class="text-aqua hover:underline">Download instead</a></div>';
+                    container.innerHTML = '<div class="pdf-error">Error loading PDF: ' + error.message + '. <a href="' + pdfUrl + '" target="_blank" class="pop-link">Download instead</a></div>';
                 }
             }
 
@@ -519,15 +521,6 @@
         
         startPDFViewer();
 
-        // Mobile menu toggle
-        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        if (mobileMenuToggle && mobileMenu) {
-            mobileMenuToggle.addEventListener('click', () => {
-                mobileMenu.classList.toggle('open');
-            });
-        }
     </script>
     <!-- include: analytics -->
 </body>

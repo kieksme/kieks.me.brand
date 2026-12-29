@@ -100,7 +100,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&family=Source+Sans+3:wght@400;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700;800;900&family=Source+Sans+3:wght@400;600&display=swap"
       rel="stylesheet"
     />
 
@@ -120,12 +120,7 @@
     <script type="module" src="../main.js"></script>
 
     <style>
-      /* Code block styling */
       pre[class*="language-"] {
-        background: #1e2a45 !important;
-        border-radius: 0.5rem;
-        padding: 1.5rem;
-        overflow-x: auto;
         margin: 1.5rem 0;
       }
 
@@ -150,7 +145,7 @@
       }
 
       .avatar-example img {
-        border: 2px solid #e5e7eb;
+        border: 3px solid var(--ink);
         display: block;
         margin: 0 auto 0.5rem;
       }
@@ -171,7 +166,7 @@
 
       .avatar-example-label {
         font-size: 0.875rem;
-        color: #666;
+        color: var(--text-secondary);
         font-family: var(--font-body);
       }
     </style>
@@ -185,10 +180,12 @@
       role="banner"
       class="hero-section"
     >
-      <div class="max-w-6xl mx-auto relative z-10">
+      <div class="container-pop relative z-10">
+        <p class="pop-sticker mb-6">implementations</p>
+
         <!-- Title -->
         <h1
-          class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-4"
+          class="pop-heading pop-heading-xl mb-4"
         >
           Avatars
         </h1>
@@ -212,16 +209,16 @@
 
     <main role="main">
       <!-- Design Guidelines Section -->
-      <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-surface">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             Design Guidelines
           </h2>
 
           <div class="prose max-w-none mb-8">
-            <p class="font-body text-lg text-gray-700 mb-6">
+            <p class="font-body text-lg text-muted mb-6">
               Avatars für kieks.me Team-Mitglieder sind quadratische Grafiken,
               die freigestellte Portraits mit Firmenfarben als Hintergrund
               kombinieren. Optional kann ein farbiger Schattenriss (Silhouette)
@@ -233,11 +230,11 @@
 
           <div class="grid md:grid-cols-2 gap-8 mb-12">
             <div class="card">
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 Format-Spezifikationen
               </h3>
               <ul
-                class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+                class="font-body text-muted space-y-2 list-disc list-inside mb-4"
               >
                 <li><strong>Format:</strong> Quadratisch (1:1 Seitenverhältnis)</li>
                 <li><strong>Standard-Größen:</strong> 256x256px, 512x512px</li>
@@ -247,11 +244,11 @@
             </div>
 
             <div class="card">
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 Portrait-Anforderungen
               </h3>
               <ul
-                class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+                class="font-body text-muted space-y-2 list-disc list-inside mb-4"
               >
                 <li><strong>Format:</strong> PNG mit transparentem Hintergrund</li>
                 <li><strong>Freistellung:</strong> Portrait muss freigestellt sein</li>
@@ -263,54 +260,54 @@
           </div>
 
           <div class="card mb-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Schattenriss (Silhouette)
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               Optional kann ein farbiger Schattenriss hinter dem Portrait hinzugefügt werden:
             </p>
-            <ul class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4">
+            <ul class="font-body text-muted space-y-2 list-disc list-inside mb-4">
               <li><strong>Farbe:</strong> Automatisch eine andere Firmenfarbe als der Hintergrund</li>
               <li><strong>Größe:</strong> 20% größer als das Portrait (120%)</li>
               <li><strong>Position:</strong> Nach links und oben verschoben (Offset basierend auf Avatar-Größe)</li>
               <li><strong>Effekt:</strong> Verleiht dem Avatar Tiefe und visuelles Interesse</li>
             </ul>
-            <p class="font-body text-sm text-gray-600">
-              <em>Hinweis: Der Schattenriss ist standardmäßig aktiviert, kann aber mit <code class="bg-gray-200 px-2 py-1 rounded">--no-shadow</code> deaktiviert werden.</em>
+            <p class="font-body text-sm text-muted">
+              <em>Hinweis: Der Schattenriss ist standardmäßig aktiviert, kann aber mit <code class="pop-code">--no-shadow</code> deaktiviert werden.</em>
             </p>
           </div>
 
           <div class="card mb-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Firmenfarben
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               Avatare verwenden eine der drei Firmenfarben als Hintergrund:
             </p>
             <div class="grid md:grid-cols-3 gap-4">
-              <div class="bg-white p-4 rounded-lg border-2 border-aqua">
+              <div class="card p-4">
                 <div
-                  class="w-full h-16 rounded mb-2"
+                  class="w-full h-16 pop-swatch mb-2"
                   style="background-color: #00FFDC;"
                 ></div>
-                <p class="font-heading font-bold text-navy">Aqua</p>
-                <p class="font-body text-sm text-gray-600">#00FFDC</p>
+                <p class="font-heading font-bold text-body">Aqua</p>
+                <p class="font-body text-sm text-muted">#00FFDC</p>
               </div>
-              <div class="bg-white p-4 rounded-lg border-2 border-navy">
+              <div class="card p-4">
                 <div
-                  class="w-full h-16 rounded mb-2"
+                  class="w-full h-16 pop-swatch mb-2"
                   style="background-color: #1E2A45;"
                 ></div>
-                <p class="font-heading font-bold text-navy">Navy</p>
-                <p class="font-body text-sm text-gray-600">#1E2A45</p>
+                <p class="font-heading font-bold text-body">Navy</p>
+                <p class="font-body text-sm text-muted">#1E2A45</p>
               </div>
-              <div class="bg-white p-4 rounded-lg border-2 border-fuchsia">
+              <div class="card p-4">
                 <div
-                  class="w-full h-16 rounded mb-2"
+                  class="w-full h-16 pop-swatch mb-2"
                   style="background-color: #FF008F;"
                 ></div>
-                <p class="font-heading font-bold text-navy">Fuchsia</p>
-                <p class="font-body text-sm text-gray-600">#FF008F</p>
+                <p class="font-heading font-bold text-body">Fuchsia</p>
+                <p class="font-body text-sm text-muted">#FF008F</p>
               </div>
             </div>
           </div>
@@ -318,21 +315,21 @@
       </section>
 
       <!-- Examples Section -->
-      <section class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-page">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8 text-center"
+            class="pop-heading mb-8"
           >
             Beispiele
           </h2>
-          <p class="font-body text-lg text-gray-700 mb-12 text-center max-w-3xl mx-auto">
+          <p class="font-body text-lg text-muted mb-12 max-w-3xl">
             Avatare in verschiedenen Größen und mit allen drei Firmenfarben.
             Die Portraits werden zentriert platziert und füllen das Quadrat.
           </p>
 
           <!-- 512px Examples -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               512x512px Avatare
             </h3>
             <div class="flex flex-wrap justify-center items-start">
@@ -389,7 +386,7 @@
 
           <!-- 256px Examples -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               256x256px Avatare
             </h3>
             <div class="flex flex-wrap justify-center items-start">
@@ -446,10 +443,10 @@
 
           <!-- Rounded and Circular Examples -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Abgerundete und kreisförmige Avatare
             </h3>
-            <p class="font-body text-gray-700 mb-6 text-center max-w-3xl mx-auto">
+            <p class="font-body text-muted mb-6 max-w-3xl">
               Avatare können mit CSS abgerundet oder kreisförmig dargestellt werden. 
               Die quadratischen Avatare werden dabei visuell angepasst, während die 
               Originaldatei quadratisch bleibt.
@@ -457,7 +454,7 @@
 
             <!-- Rounded Examples -->
             <div class="mb-8">
-              <h4 class="font-heading text-xl font-bold text-navy mb-4 text-center">
+              <h4 class="font-heading text-xl font-extrabold text-body mb-4 text-center">
                 Abgerundete Ecken (rounded-lg)
               </h4>
               <div class="flex flex-wrap justify-center items-start">
@@ -514,7 +511,7 @@
 
             <!-- Circular Examples -->
             <div class="mb-8">
-              <h4 class="font-heading text-xl font-bold text-navy mb-4 text-center">
+              <h4 class="font-heading text-xl font-extrabold text-body mb-4 text-center">
                 Kreisrund (rounded-full)
               </h4>
               <div class="flex flex-wrap justify-center items-start">
@@ -571,7 +568,7 @@
 
             <!-- Code Example -->
             <div class="card">
-              <h4 class="font-heading text-lg font-bold text-navy mb-4">
+              <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                 CSS-Beispiele
               </h4>
               <div class="code-example">
@@ -604,43 +601,43 @@
       </section>
 
       <!-- Generator Script Section -->
-      <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-surface">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             Avatar Generator
           </h2>
-          <p class="font-body text-lg text-gray-700 mb-8">
+          <p class="font-body text-lg text-muted mb-8">
             Verwende das Avatar Generator Script, um Avatare automatisch aus
             freigestellten Portraits zu erstellen. Das Script kombiniert das
             Portrait mit einer Firmenfarbe als Hintergrund.
           </p>
 
           <div class="card mb-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Installation & Voraussetzungen
             </h3>
-            <p class="font-body text-gray-700 mb-4">
-              Das Script verwendet <code class="bg-gray-200 px-2 py-1 rounded">sharp</code> für
+            <p class="font-body text-muted mb-4">
+              Das Script verwendet <code class="pop-code">sharp</code> für
               die Bildverarbeitung. Alle Dependencies sind bereits im Projekt
               installiert.
             </p>
           </div>
 
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Verwendung
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               Das Avatar Generator Script kann auf zwei Arten verwendet werden:
             </p>
-            <ul class="font-body text-gray-700 space-y-2 list-disc list-inside mb-6">
+            <ul class="font-body text-muted space-y-2 list-disc list-inside mb-6">
               <li><strong>Interaktiver Modus:</strong> Startet ohne Argumente - führt durch alle Schritte</li>
               <li><strong>CLI-Modus:</strong> Alle Parameter werden als Kommandozeilen-Argumente übergeben</li>
             </ul>
 
-            <h4 class="font-heading text-xl font-bold text-navy mb-4">
+            <h4 class="font-heading text-xl font-extrabold text-body mb-4">
               Interaktiver Modus (empfohlen)
             </h4>
             <div class="code-example mb-8">
@@ -658,7 +655,7 @@ pnpm run generate:avatar
 # - Option für Mehrfach-Generierung (verschiedene Farben/Größen)</code></pre>
             </div>
 
-            <h4 class="font-heading text-xl font-bold text-navy mb-4">
+            <h4 class="font-heading text-xl font-extrabold text-body mb-4">
               CLI-Modus
             </h4>
             <div class="code-example mb-8">
@@ -691,11 +688,11 @@ pnpm run generate:avatar</code></pre>
           </div>
 
           <div class="card mb-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Parameter
             </h3>
             <ul
-              class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+              class="font-body text-muted space-y-2 list-disc list-inside mb-4"
             >
               <li>
                 <strong>--portrait &lt;path&gt;</strong>: Pfad zum freigestellten
@@ -725,10 +722,10 @@ pnpm run generate:avatar</code></pre>
           </div>
 
           <div class="card mb-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Hilfe
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               Zeige die Hilfe mit:
             </p>
             <div class="code-example">
@@ -738,11 +735,11 @@ pnpm run generate:avatar</code></pre>
             </div>
           </div>
 
-          <div class="bg-aqua/10 p-6 rounded-lg border-2 border-aqua">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+          <div class="pop-note">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Beispiel-Avatare generieren
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               Um Beispiel-Avatare mit verschiedenen Varianten (Farben, Größen, Graustufen) 
               automatisch zu generieren, verwenden Sie das Beispiel-Generator-Skript:
             </p>
@@ -752,37 +749,37 @@ pnpm run generate:avatar</code></pre>
               ><code># Generiere Beispiel-Avatare für alle Portraits in source/avatars
 pnpm run generate:samples:avatars</code></pre>
             </div>
-            <p class="font-body text-sm text-gray-600 mb-4">
+            <p class="font-body text-sm text-muted mb-4">
               Das Skript generiert automatisch Avatare mit:
             </p>
-            <ul class="font-body text-sm text-gray-700 space-y-1 list-disc list-inside mb-4">
+            <ul class="font-body text-sm text-muted space-y-1 list-disc list-inside mb-4">
               <li>Allen drei Firmenfarben (Aqua, Navy, Fuchsia)</li>
               <li>Zwei Standard-Größen (256px, 512px)</li>
               <li>Zwei Varianten: Standard und Graustufen (beide mit Schattenriss)</li>
             </ul>
-            <p class="font-body text-sm text-gray-600">
-              Die generierten Avatare werden im Verzeichnis <code class="bg-gray-200 px-2 py-1 rounded">examples/avatars</code> gespeichert.
+            <p class="font-body text-sm text-muted">
+              Die generierten Avatare werden im Verzeichnis <code class="pop-code">examples/avatars</code> gespeichert.
             </p>
           </div>
         </div>
       </section>
 
       <!-- Usage Guidelines Section -->
-      <section class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-page">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             Verwendungshinweise
           </h2>
 
           <div class="grid md:grid-cols-2 gap-8 mb-8">
             <div class="card-aqua">
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 Farbauswahl
               </h3>
               <ul
-                class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+                class="font-body text-muted space-y-2 list-disc list-inside mb-4"
               >
                 <li>
                   <strong>Aqua:</strong> Für helle, freundliche Avatare
@@ -801,11 +798,11 @@ pnpm run generate:samples:avatars</code></pre>
             </div>
 
             <div class="card-aqua">
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 Portrait-Vorbereitung
               </h3>
               <ul
-                class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+                class="font-body text-muted space-y-2 list-disc list-inside mb-4"
               >
                 <li>
                   Portrait muss freigestellt sein (transparenter Hintergrund)
@@ -824,10 +821,10 @@ pnpm run generate:samples:avatars</code></pre>
           </div>
 
           <div class="card-aqua">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Dateinamen-Konvention
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               Empfohlene Namenskonvention für Avatar-Dateien:
             </p>
             <div class="code-example">
@@ -843,11 +840,11 @@ Beispiele:
           </div>
 
           <div class="card-aqua mt-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Verwendungszwecke
             </h3>
             <ul
-              class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+              class="font-body text-muted space-y-2 list-disc list-inside mb-4"
             >
               <li>Team-Verzeichnisse und Organigramme</li>
               <li>Profilbilder in internen Systemen</li>
@@ -864,17 +861,6 @@ Beispiele:
 
     <!-- include: footer -->
 
-    <script>
-      // Mobile menu toggle
-      const mobileMenuToggle = document.getElementById("mobile-menu-toggle");
-      const mobileMenu = document.getElementById("mobile-menu");
-
-      if (mobileMenuToggle && mobileMenu) {
-        mobileMenuToggle.addEventListener("click", () => {
-          mobileMenu.classList.toggle("open");
-        });
-      }
-    </script>
     <!-- include: analytics -->
   </body>
 </html>

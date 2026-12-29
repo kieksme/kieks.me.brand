@@ -1,4 +1,8 @@
 @import "tailwindcss";
+/* Same design tokens as kieks.me: surfaces, text, links, light and dark theme */
+@import "@kieksme/kieksme-tokens/css";
+
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
     /* Brand Colors - Base colors are aliases for 500 */
@@ -39,250 +43,291 @@
     --color-fuchsia-600: #BF006B;
     --color-fuchsia-700: #800047;
     
-    /* Accessible colors for dark backgrounds (WCAG AA compliant - 4.5:1 contrast) */
-    --color-aqua-on-dark: #4DFFE8;
-    --color-fuchsia-on-dark: #FF4DB3;
-    
     /* Fonts */
     --font-heading: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
     --font-body: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
 }
 
+/* Theme-aware colors, e.g. `text-body`, `bg-surface`, `border-ink` */
+@theme inline {
+    --color-page: var(--page-bg);
+    --color-surface: var(--surface);
+    --color-ink: var(--ink);
+    --color-body: var(--text-primary);
+    --color-muted: var(--text-secondary);
+    --color-accent: var(--text-link);
+}
+
 @layer base {
+    :root {
+        color-scheme: light;
+        --pop-teeth: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 26'%3E%3Cpath d='M0 26V0l26 26L52 0v26z'/%3E%3C/svg%3E") repeat-x left bottom / auto 100%;
+    }
+    .dark { color-scheme: dark; }
+
     body {
-        @apply font-body text-gray-dark bg-navy;
+        @apply font-body text-body bg-page;
     }
 
     h1, h2, h3, h4, h5, h6 {
         @apply font-heading;
     }
+
+    a:not([class]),
+    .markdown-content a {
+        @apply text-accent underline underline-offset-4;
+    }
+
+    :is(a, button, summary):focus-visible {
+        outline: 3px solid var(--pop-fuchsia);
+        outline-offset: 3px;
+    }
 }
 
 @layer components {
-    /* Base card component */
-    .card {
-        @apply bg-gray-50 p-6 rounded-md border border-gray-200 hover:bg-white transition-all;
+    /* Layout */
+    .container-pop {
+        @apply mx-auto w-full max-w-[1440px] px-5 md:px-20;
     }
-    
-    /* Card variants with different hover border colors */
-    .card-aqua {
-        @apply bg-gray-50 p-6 rounded-md border border-gray-200 hover:bg-white hover:border-aqua transition-all;
+
+    /* Lets code blocks scroll inside their column instead of widening the page */
+    .grid > * { @apply min-w-0; }
+
+    .section {
+        @apply py-16 md:py-24;
     }
-    
-    .card-fuchsia {
-        @apply bg-gray-50 p-6 rounded-md border border-gray-200 hover:bg-white hover:border-fuchsia transition-all;
+
+    .section-page { @apply bg-page; }
+    .section-surface { @apply bg-surface; }
+    .section-navy { @apply bg-navy text-white; }
+
+    /* Headings with a hard offset shadow */
+    .pop-heading {
+        @apply font-black lowercase text-body leading-none tracking-[-0.02em] text-[clamp(2.25rem,4.5vw,4rem)];
+        overflow-wrap: break-word;
+        text-shadow: 4px 4px 0 var(--pop-fuchsia);
     }
-    
+
+    .pop-heading-xl {
+        @apply text-[clamp(2.5rem,6.666667vw,6rem)];
+        color: var(--hero-heading);
+    }
+
+    .section-navy .pop-heading { @apply text-white; }
+
+    @media (min-width: 768px) {
+        .pop-heading-xl { text-shadow: 6px 6px 0 var(--pop-fuchsia); }
+    }
+
+    /* Slanted label above a page title */
+    .pop-sticker {
+        @apply inline-block w-fit px-3.5 py-2 font-heading font-extrabold leading-none bg-aqua text-navy border-[3px] border-ink;
+        box-shadow: 4px 4px 0 0 var(--pop-fuchsia);
+        transform: rotate(3deg);
+    }
+
+    /* Slanted icon tile */
+    .pop-icon {
+        @apply inline-flex items-center justify-center w-12 h-12 text-2xl bg-aqua text-navy border-[3px] border-ink;
+        transform: rotate(-4deg);
+        transition: transform 0.2s ease;
+    }
+
+    .pop-icon-fuchsia { @apply bg-fuchsia; transform: rotate(4deg); }
+    .pop-icon-block { @apply flex; }
+    .group:hover .pop-icon { transform: rotate(0deg) scale(1.05); }
+
+    /* Buttons */
+    .btn {
+        --btn-shadow: var(--pop-fuchsia);
+
+        @apply inline-flex items-center justify-center gap-2 px-[26px] py-[15px] font-heading font-extrabold text-lg text-center leading-none cursor-pointer text-navy border-[3px] border-ink;
+        box-shadow: 6px 6px 0 0 var(--btn-shadow);
+        transition: transform 0.15s, box-shadow 0.15s;
+    }
+
+    .btn:hover {
+        transform: translate(-2px, -2px);
+        box-shadow: 8px 8px 0 0 var(--btn-shadow);
+    }
+
+    .btn:active {
+        transform: translate(4px, 4px);
+        box-shadow: 2px 2px 0 0 var(--btn-shadow);
+    }
+
+    .btn-primary { @apply bg-aqua; }
+    .btn-secondary { @apply bg-white; }
+    .btn-shadow-aqua { --btn-shadow: var(--pop-aqua); }
+    .btn-icon { @apply p-2; }
+
+    /* Cards */
+    .card,
+    .card-aqua,
+    .card-fuchsia,
     .card-navy {
-        @apply bg-gray-50 p-6 rounded-md border border-gray-200 hover:bg-white hover:border-navy transition-all;
+        --card-shadow: var(--ink);
+
+        @apply bg-surface text-body p-6 border-[3px] border-ink;
+        box-shadow: 8px 8px 0 0 var(--card-shadow);
     }
-    
-    /* Link card variant - remove underlines */
-    a.card {
-        @apply no-underline;
+
+    .card-aqua { --card-shadow: var(--pop-aqua); }
+    .card-fuchsia { --card-shadow: var(--pop-fuchsia); }
+
+    a:is(.card, .card-aqua, .card-fuchsia, .card-navy) {
+        @apply block no-underline;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
-    
-    a.card * {
-        @apply no-underline;
+
+    a:is(.card, .card-aqua, .card-fuchsia, .card-navy):hover {
+        transform: translate(-4px, -4px) rotate(-0.4deg);
+        box-shadow: 12px 12px 0 0 var(--pop-fuchsia);
     }
-    
-    a.card-aqua {
-        @apply no-underline;
+
+    /* Framed previews. Assets keep their real background, so white tiles stay light in dark mode. */
+    .pop-frame,
+    .pop-swatch {
+        @apply border-[3px] border-ink;
     }
-    
-    a.card-aqua h3,
-    a.card-aqua h4,
-    a.card-aqua i,
-    a.card-aqua .ti {
-        @apply no-underline;
+
+    .pop-frame.bg-white,
+    .pdf-viewer,
+    .live-demo {
+        --text-primary: var(--pop-navy);
+        --text-secondary: #4a5370;
+        --text-link: #c8006f;
+        --surface: var(--pop-white);
+        --ink: var(--pop-navy);
+
+        @apply text-body;
     }
-    
-    a.card-fuchsia {
-        @apply no-underline;
+
+    .pop-note {
+        @apply p-6 border-[3px] border-ink;
+        --text-primary: var(--note-text);
+        --text-secondary: var(--note-text);
+        --text-link: var(--note-text);
+
+        background: var(--note-bg);
+        color: var(--note-text);
+        box-shadow: 5px 5px 0 0 var(--pop-fuchsia);
     }
-    
-    a.card-fuchsia h3,
-    a.card-fuchsia h4,
-    a.card-fuchsia i,
-    a.card-fuchsia .ti {
-        @apply no-underline;
+
+    .pop-panel {
+        @apply p-8 bg-surface text-body border-[3px] border-ink;
+        box-shadow: 8px 8px 0 0 var(--pop-fuchsia);
     }
-    
-    a.card-navy {
-        @apply no-underline;
+
+    .pop-code {
+        @apply px-1.5 py-0.5 bg-page text-body;
     }
-    
-    a.card-navy h3,
-    a.card-navy h4,
-    a.card-navy i,
-    a.card-navy .ti {
-        @apply no-underline;
+
+    .bg-navy .pop-code { @apply bg-white/10 text-white; }
+
+    .pop-pre,
+    pre[class*="language-"],
+    .code-block {
+        @apply p-4 overflow-x-auto font-mono bg-navy border-[3px] border-ink;
+        color: #f0f2f9;
+    }
+
+    .pop-link {
+        @apply font-heading font-extrabold text-accent underline-offset-4 hover:underline;
+    }
+
+    /* Site header */
+    .site-header {
+        @apply sticky top-0 z-50 bg-surface text-body border-b-4 border-ink;
+    }
+
+    .dark .site-header {
+        border-bottom-color: color-mix(in srgb, var(--text-primary) 28%, transparent);
+    }
+
+    .site-logo {
+        @apply inline-flex shrink-0 items-center gap-3.5 font-heading font-black text-[1.75rem] leading-none tracking-[-0.04em];
+    }
+
+    .site-logo:hover img { transform: rotate(6deg); }
+    .site-logo img { transition: transform 0.2s ease; }
+
+    .nav-link:hover { @apply opacity-80; }
+
+    .nav-link.active {
+        @apply underline underline-offset-8 decoration-[3px];
+        text-decoration-color: var(--pop-fuchsia);
+    }
+
+    .nav-chevron {
+        @apply inline-block w-2 h-2 ml-1 mb-0.5 border-r-2 border-b-2 border-current rotate-45;
+    }
+
+    .nav-dropdown {
+        @apply absolute left-0 top-full mt-2 hidden min-w-[220px] p-4 space-y-2 bg-surface border-[3px] border-ink group-hover:block group-focus-within:block;
+        box-shadow: 6px 6px 0 0 var(--pop-fuchsia);
+    }
+
+    /* Bridges the gap between link and menu, so hovering does not close it */
+    .nav-dropdown::before {
+        content: '';
+        @apply absolute inset-x-0 -top-4 h-4;
+    }
+
+    .nav-control {
+        @apply inline-flex items-center justify-center h-11 cursor-pointer list-none bg-aqua text-navy border-[3px] border-ink;
+        box-shadow: 4px 4px 0 0 var(--pop-fuchsia);
+    }
+
+    .nav-control::-webkit-details-marker { display: none; }
+
+    .nav-mobile-panel {
+        @apply absolute right-0 top-full mt-3 w-[min(90vw,280px)] max-h-[75vh] overflow-y-auto p-4 space-y-2 bg-surface border-[3px] border-ink;
+        box-shadow: 6px 6px 0 0 var(--pop-fuchsia);
+    }
+
+    /* Site footer, its teeth reach into the section above */
+    .site-footer {
+        @apply relative pt-[72px] pb-10;
+        background: var(--footer-bg);
+        color: var(--footer-text);
+    }
+
+    .site-footer-logo {
+        @apply block w-14 h-14;
+        background: url('./kieks.me-single-circle-dark.svg') center / contain no-repeat;
+    }
+
+    .site-footer::before {
+        content: '';
+        @apply absolute inset-x-0 bottom-full h-[18px] md:h-[26px] pointer-events-none;
+        background: inherit;
+        mask: var(--pop-teeth);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .btn, .btn:is(:hover, :active), a[class*="card"], a[class*="card"]:hover, .group:hover .pop-icon, .site-logo:hover img {
+            transition: none;
+            transform: none;
+        }
     }
 }
 
 @layer utilities {
-    /* Links - Default to Aqua Dark for better contrast on light backgrounds */
-    /* Apply default color only if no explicit text color class is set */
-    /* Exclude card links (bg-gray-50, bg-white, card classes) from default underline */
-    a:not(.nav-link):not(.active):not([class*="text-"]):not(.bg-gray-50):not(.bg-white):not(.card):not(.card-aqua):not(.card-fuchsia):not(.card-navy) {
-        @apply text-aqua-700 underline;
-    }
-
-    a:not(.nav-link):not(.active):not([class*="text-"]):not(.bg-gray-50):not(.bg-white):not(.card):not(.card-aqua):not(.card-fuchsia):not(.card-navy):hover {
-        @apply text-aqua underline;
-    }
-
-    /* Links on dark backgrounds (footer, header, dark sections) use normal Aqua */
-    .bg-navy a:not(.nav-link):not(.active):not([class*="text-"]),
-    .bg-gray-900 a:not(.nav-link):not(.active):not([class*="text-"]),
-    footer a:not(.nav-link):not(.active):not([class*="text-"]),
-    nav a:not(.nav-link):not(.active):not([class*="text-"]) {
-        @apply text-aqua underline;
-    }
-
-    .bg-navy a:not(.nav-link):not(.active):not([class*="text-"]):hover,
-    .bg-gray-900 a:not(.nav-link):not(.active):not([class*="text-"]):hover,
-    footer a:not(.nav-link):not(.active):not([class*="text-"]):hover,
-    nav a:not(.nav-link):not(.active):not([class*="text-"]):hover {
-        @apply text-aqua opacity-90 underline;
-    }
-
-    /* Ensure links with hover classes but no base color get a default color */
-    /* Exclude card links from default underline */
-    a:not(.nav-link):not(.active)[class*="hover:text-"]:not([class*="text-"]):not(.bg-gray-50):not(.bg-white):not(.card):not(.card-aqua):not(.card-fuchsia):not(.card-navy) {
-        @apply text-aqua-700 underline;
-    }
-
-    /* Remove underline from card links (icons and headlines should not be underlined) */
-    a.bg-white,
-    a.bg-gray-50 {
-        @apply no-underline;
-    }
-
-    a.bg-white:hover,
-    a.bg-gray-50:hover {
-        @apply no-underline;
-    }
-
-    /* Remove underline from all elements inside card links */
-    a.bg-white *,
-    a.bg-gray-50 *,
-    a.bg-white h3,
-    a.bg-white .text-4xl,
-    a.bg-white .text-center > div:first-child,
-    a.bg-gray-50 h3,
-    a.bg-gray-50 i,
-    a.bg-gray-50 .ti {
-        @apply no-underline;
-    }
-
-    .markdown-content a {
-        @apply text-aqua-700 underline;
-    }
-
-    .markdown-content a:hover {
-        @apply text-aqua;
-    }
-
-    /* Fuchsia link utility class */
-    .link-fuchsia {
-        @apply text-fuchsia-600 underline;
-    }
-
-    .link-fuchsia:hover {
-        @apply text-fuchsia underline;
-    }
-
-    /* Fuchsia links on dark backgrounds */
-    .bg-navy .link-fuchsia,
-    .bg-gray-900 .link-fuchsia,
-    footer .link-fuchsia,
-    nav .link-fuchsia {
-        @apply text-fuchsia;
-    }
-
-    .bg-navy .link-fuchsia:hover,
-    .bg-gray-900 .link-fuchsia:hover,
-    footer .link-fuchsia:hover,
-    nav .link-fuchsia:hover {
-        @apply text-fuchsia opacity-90;
-    }
-
-    /* Accessibility: Override text colors on dark backgrounds for WCAG AA compliance */
-    .bg-navy .text-aqua,
-    .bg-gray-900 .text-aqua,
-    footer .text-aqua,
-    nav .text-aqua {
-        color: var(--color-aqua-on-dark) !important;
-    }
-
-    .bg-navy .text-fuchsia,
-    .bg-gray-900 .text-fuchsia,
-    footer .text-fuchsia,
-    nav .text-fuchsia {
-        color: var(--color-fuchsia-on-dark) !important;
-    }
-
-    /* Navigation */
-    nav.bg-navy.sticky {
-        @apply transition-all duration-300 ease-in-out;
-    }
-
-    nav.bg-navy.sticky.header-transparent {
-        @apply bg-transparent;
-    }
-
-    .nav-link {
-        @apply transition-colors duration-200;
-    }
-
-    .nav-link:hover {
-        @apply text-aqua;
-    }
-
-    .nav-link.active {
-        @apply text-aqua;
-    }
-
-    /* Navigation link variations - Fuchsia for alternate sections */
-    .nav-link.active.implementations {
-        @apply text-fuchsia;
-    }
-
-    .nav-link:hover.implementations {
-        @apply text-fuchsia;
-    }
-
-    .nav-link.active.colors {
-        @apply text-fuchsia;
-    }
-
-    .nav-link:hover.colors {
-        @apply text-fuchsia;
-    }
-
     /* Page header: same background as the kieks.me website (color, halftone, teeth) */
     .hero-section {
-        --hero-bg: var(--color-aqua);
-        --hero-heading: var(--color-navy);
-        --hero-text: var(--color-navy);
-        --hero-dots: var(--color-navy);
         /* Color of the teeth, has to match the section below the header */
-        --hero-next: var(--color-white);
+        --hero-next: var(--surface);
         --hero-teeth: 18px;
 
-        @apply relative overflow-hidden px-4 pt-16;
+        @apply relative overflow-hidden pt-16;
         padding-bottom: calc(4rem + var(--hero-teeth));
         background-color: var(--hero-bg);
         color: var(--hero-text);
     }
 
-    .hero-section-on-gray {
-        --hero-next: var(--color-gray-50);
-    }
-
-    .hero-section h1 {
-        color: var(--hero-heading);
+    .hero-section-on-page {
+        --hero-next: var(--page-bg);
     }
 
     /* Halftone dots, hidden on small screens like on the website */
@@ -299,7 +344,7 @@
         @apply absolute inset-x-0 bottom-0 pointer-events-none;
         height: var(--hero-teeth);
         background-color: var(--hero-next);
-        mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 26'%3E%3Cpath d='M0 26V0l26 26L52 0v26z'/%3E%3C/svg%3E") repeat-x left bottom / auto 100%;
+        mask: var(--pop-teeth);
     }
 
     @media (min-width: 768px) {
@@ -312,42 +357,18 @@
         }
     }
 
-    /* The website follows the system theme, so the header does too */
-    @media (prefers-color-scheme: dark) {
-        .hero-section {
-            --hero-bg: var(--color-navy);
-            --hero-heading: var(--color-aqua);
-            --hero-text: #F0F2F9;
-            --hero-dots: var(--color-aqua);
-        }
-    }
-
-    .hero-button {
-        background-color: var(--hero-heading);
-        color: var(--hero-bg);
-    }
-
     .hero-accent-line {
         @apply w-[200px] h-1 bg-fuchsia mt-4;
     }
 
     /* Release Section */
-    .release-content {
-        @apply transition-all duration-300 ease-in-out overflow-hidden;
-    }
-
     .release-content.hidden {
         @apply hidden;
     }
 
     /* Markdown styling */
-    .markdown-content h1,
-    .markdown-content h2,
-    .markdown-content h3,
-    .markdown-content h4 {
-        @apply font-heading;
-        margin-top: 1.5em;
-        margin-bottom: 0.5em;
+    .markdown-content :is(h1, h2, h3, h4) {
+        @apply font-heading font-extrabold mt-6 mb-2;
     }
 
     .markdown-content p {
@@ -356,24 +377,11 @@
 
     .markdown-content ul,
     .markdown-content ol {
-        @apply ml-6 mb-4;
+        @apply ml-6 mb-4 list-disc;
     }
 
     .markdown-content code {
-        @apply bg-black/10 rounded text-[0.9em];
-        padding: 0.2em 0.4em;
-    }
-
-    /* Mobile Navigation Menu */
-    @media (max-width: 768px) {
-        .nav-menu {
-            @apply hidden;
-        }
-        
-        .nav-menu.open {
-            @apply flex flex-col absolute top-full left-0 right-0 bg-navy p-4;
-            z-index: 1000;
-        }
+        @apply bg-page px-1.5 py-0.5 text-[0.9em];
     }
 
     /* Animated SVG Objects */
@@ -387,7 +395,7 @@
 
     /* PDF Viewer Styles */
     .pdf-viewer {
-        @apply w-full min-h-[300px] flex items-center justify-center bg-[#f5f5f5] rounded-lg overflow-hidden relative;
+        @apply w-full min-h-[300px] flex items-center justify-center bg-white border-[3px] border-ink overflow-hidden relative;
     }
 
     .pdf-viewer canvas {
@@ -395,10 +403,10 @@
     }
 
     .pdf-loading {
-        @apply text-gray-medium font-body p-8 text-center;
+        @apply text-muted font-body p-8 text-center;
     }
 
     .pdf-error {
-        @apply text-fuchsia font-body p-8 text-center;
+        @apply text-accent font-body p-8 text-center;
     }
 }

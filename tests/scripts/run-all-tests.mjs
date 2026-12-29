@@ -16,6 +16,7 @@ const testFiles = [
   'sample-data.test.mjs',
   'generate-card.test.mjs',
   'page-header.test.mjs',
+  'website-design.test.mjs',
 ];
 
 async function runTest(file) {

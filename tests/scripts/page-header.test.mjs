@@ -35,8 +35,8 @@ test('the header teeth match the background of the following section', () => {
   for (const page of pages) {
     const html = read(page);
     const section = html.slice(html.indexOf('</header>')).match(/<section[^>]*class="([^"]*)"/)?.[1] ?? '';
-    const isGray = /<header[^>]*\bhero-section-on-gray\b/.test(html);
-    assert.equal(isGray, section.includes('bg-gray-50'), page);
+    const isPage = /<header[^>]*\bhero-section-on-page\b/.test(html);
+    assert.equal(isPage, section.includes('section-page'), page);
   }
 });
 

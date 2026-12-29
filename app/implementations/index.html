@@ -78,7 +78,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700;800;900&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
     
     <!-- Tabler Icons -->
     <script src="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.js"></script>
@@ -92,9 +92,11 @@
     
     <!-- Hero Section -->
     <header role="banner" class="hero-section">
-        <div class="max-w-6xl mx-auto relative z-10">
+        <div class="container-pop relative z-10">
+            <p class="pop-sticker mb-6">brand</p>
+
             <!-- Title -->
-            <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+            <h1 class="pop-heading pop-heading-xl mb-4">
                 Implementations
             </h1>
             
@@ -115,10 +117,10 @@
 
     <main role="main">
     <!-- Implementations Overview Section -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8 text-center">Available Implementations</h2>
-            <p class="font-body text-lg text-gray-700 mb-12 text-center max-w-3xl mx-auto">
+    <section class="section section-surface">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Available Implementations</h2>
+            <p class="font-body text-lg text-muted mb-12 max-w-3xl">
                 These are products and implementations created using our brand fundamentals. Each implementation follows our brand guidelines and demonstrates how the fundamentals can be applied.
             </p>
             
@@ -128,11 +130,11 @@
                    class="card-fuchsia group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-id text-3xl text-fuchsia-600 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-id pop-icon pop-icon-fuchsia"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Business Cards</h3>
-                            <p class="font-body text-sm text-gray-600">Professional business cards with QR code integration</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Business Cards</h3>
+                            <p class="font-body text-sm text-muted">Professional business cards with QR code integration</p>
                         </div>
                     </div>
                 </a>
@@ -142,11 +144,11 @@
                    class="card-aqua group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-world text-3xl text-aqua-700 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-world pop-icon"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Web Applications</h3>
-                            <p class="font-body text-sm text-gray-600">Tailwind CSS und Vite Anleitungen mit Beispielkomponenten</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Web Applications</h3>
+                            <p class="font-body text-sm text-muted">Tailwind CSS und Vite Anleitungen mit Beispielkomponenten</p>
                         </div>
                     </div>
                 </a>
@@ -156,11 +158,11 @@
                    class="card-fuchsia group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-mail text-3xl text-fuchsia-600 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-mail pop-icon pop-icon-fuchsia"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Email Footer</h3>
-                            <p class="font-body text-sm text-gray-600">Professional email footer templates following brand guidelines</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Email Footer</h3>
+                            <p class="font-body text-sm text-muted">Professional email footer templates following brand guidelines</p>
                         </div>
                     </div>
                 </a>
@@ -170,11 +172,11 @@
                    class="card-aqua group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-user text-3xl text-aqua-700 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-user pop-icon"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Avatars</h3>
-                            <p class="font-body text-sm text-gray-600">Square avatar graphics with cut-out portraits and brand colors</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Avatars</h3>
+                            <p class="font-body text-sm text-muted">Square avatar graphics with cut-out portraits and brand colors</p>
                         </div>
                     </div>
                 </a>
@@ -184,11 +186,11 @@
                    class="card-fuchsia group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-brand-linkedin text-3xl text-fuchsia-600 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-brand-linkedin pop-icon pop-icon-fuchsia"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">LinkedIn</h3>
-                            <p class="font-body text-sm text-gray-600">LinkedIn-compliant images for company pages and career pages</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">LinkedIn</h3>
+                            <p class="font-body text-sm text-muted">LinkedIn-compliant images for company pages and career pages</p>
                         </div>
                     </div>
                 </a>
@@ -199,17 +201,6 @@
 
     <!-- include: footer -->
 
-    <script>
-        // Mobile menu toggle
-        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        if (mobileMenuToggle && mobileMenu) {
-            mobileMenuToggle.addEventListener('click', () => {
-                mobileMenu.classList.toggle('open');
-            });
-        }
-    </script>
     <!-- include: analytics -->
 </body>
 </html>

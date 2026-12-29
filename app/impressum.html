@@ -89,7 +89,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700;800;900&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
     
     <!-- Custom Styles (imported via main.js) -->
     <script type="module" src="./main.js"></script>
@@ -99,9 +99,11 @@
     
     <!-- Hero Section -->
     <header role="banner" class="hero-section">
-        <div class="max-w-6xl mx-auto relative z-10">
+        <div class="container-pop relative z-10">
+            <p class="pop-sticker mb-6">kieks.me GbR</p>
+
             <!-- Title -->
-            <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+            <h1 class="pop-heading pop-heading-xl mb-4">
                 Impressum
             </h1>
             
@@ -122,36 +124,36 @@
 
     <main role="main">
     <!-- Impressum Content -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-4xl mx-auto">
+    <section class="section section-surface">
+        <div class="container-pop">
             <div class="prose max-w-none">
                 <!-- Company Information -->
                 <div class="mb-12">
-                    <h2 class="font-heading text-2xl font-bold text-navy mb-6">Angaben gemäß § 5 TMG</h2>
-                    <div class="font-body text-lg text-gray-700 space-y-2">
+                    <h2 class="pop-heading mb-6">Angaben gemäß § 5 TMG</h2>
+                    <div class="font-body text-lg text-muted space-y-2">
                         <p><strong>kieks.me GbR</strong></p>
                         <p>Hardenbergstraße 48</p>
                         <p>04275 Leipzig</p>
                         <p>Deutschland</p>
                     </div>
-                    <div class="font-body text-lg text-gray-700 mt-4">
+                    <div class="font-body text-lg text-muted mt-4">
                         <p>Vertreten durch die Gesellschafter: André Lademann, Thomas Schöne</p>
                     </div>
                 </div>
 
                 <!-- Contact Information -->
                 <div class="mb-12">
-                    <h2 class="font-heading text-2xl font-bold text-navy mb-6">Kontakt</h2>
-                    <div class="font-body text-lg text-gray-700 space-y-2">
-                        <p><strong>E-Mail:</strong> <a href="mailto:kontakt@kieks.me" class="hover:text-aqua">kontakt@kieks.me</a></p>
-                        <p><strong>Telefon:</strong> <a href="tel:+491707353067" class="hover:text-aqua">+49 170 7353 067</a></p>
+                    <h2 class="pop-heading mb-6">Kontakt</h2>
+                    <div class="font-body text-lg text-muted space-y-2">
+                        <p><strong>E-Mail:</strong> <a href="mailto:kontakt@kieks.me" class="hover:text-accent">kontakt@kieks.me</a></p>
+                        <p><strong>Telefon:</strong> <a href="tel:+491707353067" class="hover:text-accent">+49 170 7353 067</a></p>
                     </div>
                 </div>
 
                 <!-- VAT ID -->
                 <div class="mb-12">
-                    <h2 class="font-heading text-2xl font-bold text-navy mb-6">Umsatzsteuer-Identifikationsnummer</h2>
-                    <div class="font-body text-lg text-gray-700">
+                    <h2 class="pop-heading mb-6">Umsatzsteuer-Identifikationsnummer</h2>
+                    <div class="font-body text-lg text-muted">
                         <p>Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG:</p>
                         <p class="mt-2"><strong>DE123456789</strong></p>
                     </div>
@@ -159,8 +161,8 @@
 
                 <!-- Responsible for Content -->
                 <div class="mb-12">
-                    <h2 class="font-heading text-2xl font-bold text-navy mb-6">Verantwortlich für den Inhalt</h2>
-                    <div class="font-body text-lg text-gray-700">
+                    <h2 class="pop-heading mb-6">Verantwortlich für den Inhalt</h2>
+                    <div class="font-body text-lg text-muted">
                         <p>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV:</p>
                         <p class="mt-2">André Lademann, Thomas Schöne</p>
                         <p>Hardenbergstraße 48</p>
@@ -177,16 +179,5 @@
 
     <!-- include: analytics -->
 
-    <script>
-        // Mobile menu toggle
-        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        if (mobileMenuToggle && mobileMenu) {
-            mobileMenuToggle.addEventListener('click', () => {
-                mobileMenu.classList.toggle('open');
-            });
-        }
-    </script>
 </body>
 </html>
