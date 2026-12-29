@@ -66,7 +66,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700;800;900&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
     
     <!-- Tabler Icons -->
     <script src="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.js"></script>
@@ -77,10 +77,9 @@
     
     <style>
         .email-footer-preview {
-            border: 1px solid #e5e7eb;
-            border-radius: 8px;
+            border: 3px solid var(--ink);
             overflow: hidden;
-            background-color: #f9fafb;
+            background-color: white;
             margin: 2rem 0;
         }
         
@@ -88,45 +87,6 @@
             width: 100%;
             border: none;
             display: block;
-        }
-        
-        .code-block {
-            background-color: #1E2A45;
-            color: #00FFDC;
-            padding: 1.5rem;
-            border-radius: 8px;
-            overflow-x: auto;
-            font-family: 'Courier New', monospace;
-            font-size: 0.875rem;
-            line-height: 1.6;
-            margin: 1rem 0;
-        }
-        
-        .code-block code {
-            color: #00FFDC;
-        }
-        
-        .copy-button {
-            background-color: #1E2A45;
-            color: #00FFDC;
-            border: 2px solid #00FFDC;
-            padding: 0.5rem 1rem;
-            border-radius: 4px;
-            cursor: pointer;
-            font-family: var(--font-body);
-            font-size: 0.875rem;
-            transition: all 0.2s;
-            margin-top: 0.5rem;
-        }
-        
-        .copy-button:hover {
-            background-color: #00FFDC;
-            color: #1E2A45;
-        }
-        
-        .copy-button.copied {
-            background-color: #00FFDC;
-            color: #1E2A45;
         }
     </style>
 </head>
@@ -136,9 +96,11 @@
 
     <!-- Hero Section -->
     <header role="banner" class="hero-section">
-        <div class="max-w-6xl mx-auto relative z-10">
+        <div class="container-pop relative z-10">
+            <p class="pop-sticker mb-6">implementations</p>
+
             <!-- Title -->
-            <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+            <h1 class="pop-heading pop-heading-xl mb-4">
                 Email Footer
             </h1>
             
@@ -159,17 +121,17 @@
 
     <main role="main">
     <!-- Overview Section -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8">Overview</h2>
-            <p class="font-body text-lg text-gray-700 mb-8">
+    <section class="section section-surface">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Overview</h2>
+            <p class="font-body text-lg text-muted mb-8">
                 Our email footer templates are designed to follow kieks.me brand fundamentals, ensuring consistency across all email communications. Each footer features our brand colors, typography, and logo, optimized for maximum compatibility with email clients.
             </p>
             
             <div class="grid md:grid-cols-2 gap-8 mb-12">
                 <div class="card">
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Design Features</h3>
-                    <ul class="font-body text-gray-700 space-y-2 list-disc list-inside">
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Design Features</h3>
+                    <ul class="font-body text-muted space-y-2 list-disc list-inside">
                         <li>Brand logo (kieks.me horizontal variant)</li>
                         <li>Contact information (email, phone, website)</li>
                         <li>Company name and legal information</li>
@@ -179,8 +141,8 @@
                 </div>
                 
                 <div class="card">
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Technical Features</h3>
-                    <ul class="font-body text-gray-700 space-y-2 list-disc list-inside">
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Technical Features</h3>
+                    <ul class="font-body text-muted space-y-2 list-disc list-inside">
                         <li>Table-based layout for email compatibility</li>
                         <li>Inline CSS styles (no external stylesheets)</li>
                         <li>Responsive design for mobile devices</li>
@@ -194,118 +156,118 @@
     </section>
 
     <!-- Email Footer Examples Section -->
-    <section class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8 text-center">Email Footer Examples</h2>
-            <p class="font-body text-lg text-gray-700 mb-12 text-center max-w-3xl mx-auto">
+    <section class="section section-page">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Email Footer Examples</h2>
+            <p class="font-body text-lg text-muted mb-12 max-w-3xl">
                 Below are example email footers showcasing different configurations. Each footer demonstrates our brand identity applied to email communications.
             </p>
 
             <!-- Standard Footer -->
             <div class="mb-16">
-                <h3 class="font-heading text-2xl font-bold text-navy mb-6">Standard Footer</h3>
-                <p class="font-body text-gray-700 mb-4">
+                <h3 class="font-heading text-2xl font-extrabold text-body mb-6">Standard Footer</h3>
+                <p class="font-body text-muted mb-4">
                     A clean, professional footer with logo, contact information, and company details.
                 </p>
                 
                 <div class="email-footer-preview">
-                    <iframe id="standard-footer-preview" src="about:blank" style="height: 300px;"></iframe>
+                    <iframe id="standard-footer-preview" title="Standard email footer preview" src="about:blank" style="height: 300px;"></iframe>
                 </div>
                 
                 <div class="mt-4">
-                    <h4 class="font-heading text-lg font-semibold text-navy mb-2">HTML Code:</h4>
+                    <h4 class="font-heading text-lg font-semibold text-body mb-2">HTML Code:</h4>
                     <div class="code-block" id="standard-footer-code">
                         <code id="standard-footer-code-content"></code>
                     </div>
-                    <button class="copy-button" onclick="copyToClipboard('standard-footer-code-content', this)">Copy Code</button>
+                    <button class="btn btn-primary mt-4" onclick="copyToClipboard('standard-footer-code-content', this)">Copy Code</button>
                 </div>
             </div>
 
             <!-- Minimal Footer -->
             <div class="mb-16">
-                <h3 class="font-heading text-2xl font-bold text-navy mb-6">Minimal Footer</h3>
-                <p class="font-body text-gray-700 mb-4">
+                <h3 class="font-heading text-2xl font-extrabold text-body mb-6">Minimal Footer</h3>
+                <p class="font-body text-muted mb-4">
                     A simplified footer with essential information only.
                 </p>
                 
                 <div class="email-footer-preview">
-                    <iframe id="minimal-footer-preview" src="about:blank" style="height: 200px;"></iframe>
+                    <iframe id="minimal-footer-preview" title="Minimal email footer preview" src="about:blank" style="height: 200px;"></iframe>
                 </div>
                 
                 <div class="mt-4">
-                    <h4 class="font-heading text-lg font-semibold text-navy mb-2">HTML Code:</h4>
+                    <h4 class="font-heading text-lg font-semibold text-body mb-2">HTML Code:</h4>
                     <div class="code-block" id="minimal-footer-code">
                         <code id="minimal-footer-code-content"></code>
                     </div>
-                    <button class="copy-button" onclick="copyToClipboard('minimal-footer-code-content', this)">Copy Code</button>
+                    <button class="btn btn-primary mt-4" onclick="copyToClipboard('minimal-footer-code-content', this)">Copy Code</button>
                 </div>
             </div>
 
             <!-- Extended Footer -->
             <div class="mb-16">
-                <h3 class="font-heading text-2xl font-bold text-navy mb-6">Extended Footer</h3>
-                <p class="font-body text-gray-700 mb-4">
+                <h3 class="font-heading text-2xl font-extrabold text-body mb-6">Extended Footer</h3>
+                <p class="font-body text-muted mb-4">
                     A comprehensive footer with social media links and additional information.
                 </p>
                 
                 <div class="email-footer-preview">
-                    <iframe id="extended-footer-preview" src="about:blank" style="height: 400px;"></iframe>
+                    <iframe id="extended-footer-preview" title="Extended email footer preview" src="about:blank" style="height: 400px;"></iframe>
                 </div>
                 
                 <div class="mt-4">
-                    <h4 class="font-heading text-lg font-semibold text-navy mb-2">HTML Code:</h4>
+                    <h4 class="font-heading text-lg font-semibold text-body mb-2">HTML Code:</h4>
                     <div class="code-block" id="extended-footer-code">
                         <code id="extended-footer-code-content"></code>
                     </div>
-                    <button class="copy-button" onclick="copyToClipboard('extended-footer-code-content', this)">Copy Code</button>
+                    <button class="btn btn-primary mt-4" onclick="copyToClipboard('extended-footer-code-content', this)">Copy Code</button>
                 </div>
             </div>
 
             <!-- Plain Text Footer -->
             <div class="mb-16">
-                <h3 class="font-heading text-2xl font-bold text-navy mb-6">Plain Text Footer</h3>
-                <p class="font-body text-gray-700 mb-4">
+                <h3 class="font-heading text-2xl font-extrabold text-body mb-6">Plain Text Footer</h3>
+                <p class="font-body text-muted mb-4">
                     A simple text-only footer without HTML. Perfect for plain text emails or when HTML is not supported.
                 </p>
                 
                 <div class="card mb-4">
-                    <pre id="plain-text-footer-preview" class="font-body text-sm text-gray-700 whitespace-pre-wrap" style="font-family: 'Source Sans 3', Arial, sans-serif; margin: 0; line-height: 1.6;"></pre>
+                    <pre id="plain-text-footer-preview" class="font-body text-sm text-muted whitespace-pre-wrap wrap-anywhere" style="font-family: 'Source Sans 3', Arial, sans-serif; margin: 0; line-height: 1.6;"></pre>
                 </div>
                 
                 <div class="mt-4">
-                    <h4 class="font-heading text-lg font-semibold text-navy mb-2">Plain Text Code:</h4>
+                    <h4 class="font-heading text-lg font-semibold text-body mb-2">Plain Text Code:</h4>
                     <div class="code-block" id="plain-text-footer-code">
                         <code id="plain-text-footer-code-content"></code>
                     </div>
-                    <button class="copy-button" onclick="copyToClipboard('plain-text-footer-code-content', this)">Copy Code</button>
+                    <button class="btn btn-primary mt-4" onclick="copyToClipboard('plain-text-footer-code-content', this)">Copy Code</button>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Design Features Section -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8">Design Features</h2>
+    <section class="section section-surface">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Design Features</h2>
             
             <div class="grid md:grid-cols-3 gap-8">
-                <div class="card border border-gray-200 hover:border-aqua hover:bg-white transition-all">
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Brand Colors</h3>
-                    <p class="font-body text-gray-700">
+                <div class="card">
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Brand Colors</h3>
+                    <p class="font-body text-muted">
                         Uses our official brand colors: Navy (#1E2A45) with Aqua accents (#00FFDC) for optimal contrast and brand recognition in email clients.
                     </p>
                 </div>
                 
-                <div class="card border border-gray-200 hover:border-aqua hover:bg-white transition-all">
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Typography</h3>
-                    <p class="font-body text-gray-700">
+                <div class="card">
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Typography</h3>
+                    <p class="font-body text-muted">
                         Follows brand typography guidelines: Hanken Grotesk for headings and Source Sans 3 for body text, with web-safe fallbacks for email compatibility.
                     </p>
                 </div>
                 
-                <div class="card border border-gray-200 hover:border-aqua hover:bg-white transition-all">
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Email Compatibility</h3>
-                    <p class="font-body text-gray-700">
+                <div class="card">
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Email Compatibility</h3>
+                    <p class="font-body text-muted">
                         Built with table-based layouts and inline styles for maximum compatibility with Gmail, Outlook, Apple Mail, and other major email clients.
                     </p>
                 </div>
@@ -314,16 +276,16 @@
     </section>
 
     <!-- Technical Details Section -->
-    <section class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8">Technical Details</h2>
+    <section class="section section-page">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Technical Details</h2>
             
             <div class="card-aqua p-8">
-                <h3 class="font-heading text-xl font-bold text-navy mb-4">Email Client Compatibility</h3>
-                <p class="font-body text-lg text-gray-700 mb-4">
+                <h3 class="font-heading text-xl font-extrabold text-body mb-4">Email Client Compatibility</h3>
+                <p class="font-body text-lg text-muted mb-4">
                     Our email footer templates are designed to work across all major email clients:
                 </p>
-                <ul class="font-body text-gray-700 space-y-2 list-disc list-inside mb-6">
+                <ul class="font-body text-muted space-y-2 list-disc list-inside mb-6">
                     <li>Gmail (Web, iOS, Android)</li>
                     <li>Outlook (Windows, Mac, Web)</li>
                     <li>Apple Mail (macOS, iOS)</li>
@@ -332,11 +294,11 @@
                     <li>And many more...</li>
                 </ul>
                 
-                <h3 class="font-heading text-xl font-bold text-navy mb-4 mt-8">Best Practices</h3>
-                <p class="font-body text-lg text-gray-700 mb-4">
+                <h3 class="font-heading text-xl font-extrabold text-body mb-4 mt-8">Best Practices</h3>
+                <p class="font-body text-lg text-muted mb-4">
                     When using these email footer templates:
                 </p>
-                <ul class="font-body text-gray-700 space-y-2 list-disc list-inside">
+                <ul class="font-body text-muted space-y-2 list-disc list-inside">
                     <li>Always use inline styles (no external CSS files)</li>
                     <li>Use table-based layouts for structure</li>
                     <li>Test in multiple email clients before sending</li>
@@ -534,10 +496,8 @@ Impressum: <a href="https://kieks.me/impressum">https://kieks.me/impressum</a><b
             
             navigator.clipboard.writeText(text).then(() => {
                 button.textContent = 'Copied!';
-                button.classList.add('copied');
                 setTimeout(() => {
                     button.textContent = 'Copy Code';
-                    button.classList.remove('copied');
                 }, 2000);
             }).catch(err => {
                 console.error('Failed to copy:', err);
@@ -558,10 +518,8 @@ Impressum: <a href="https://kieks.me/impressum">https://kieks.me/impressum</a><b
                 try {
                     document.execCommand('copy');
                     button.textContent = 'Copied!';
-                    button.classList.add('copied');
                     setTimeout(() => {
                         button.textContent = 'Copy Code';
-                        button.classList.remove('copied');
                     }, 2000);
                 } catch (err) {
                     console.error('Fallback copy failed:', err);
@@ -584,15 +542,6 @@ Impressum: <a href="https://kieks.me/impressum">https://kieks.me/impressum</a><b
             loadEmailFooterPreviews();
         }
 
-        // Mobile menu toggle
-        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        if (mobileMenuToggle && mobileMenu) {
-            mobileMenuToggle.addEventListener('click', () => {
-                mobileMenu.classList.toggle('open');
-            });
-        }
     </script>
     <!-- include: analytics -->
 </body>

@@ -66,7 +66,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700;800;900&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
     
     <!-- Custom Styles (imported via main.js) -->
     <script type="module" src="../main.js"></script>
@@ -74,25 +74,29 @@
         .color-swatch {
             width: 100%;
             height: 120px;
-            border-radius: 0.5rem;
+            border: 3px solid var(--ink);
             margin-bottom: 1rem;
         }
         .color-swatch-compact {
             width: 100%;
             height: 80px;
-            border-radius: 0.5rem;
+            border: 3px solid var(--ink);
             margin-bottom: 0.5rem;
         }
     </style>
+    <!-- Tabler Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
 </head>
 <body>
     <!-- include: navigation -->
     
     <!-- Hero Section -->
-    <header role="banner" class="hero-section hero-section-on-gray">
-        <div class="max-w-6xl mx-auto relative z-10">
+    <header role="banner" class="hero-section hero-section-on-page">
+        <div class="container-pop relative z-10">
+            <p class="pop-sticker mb-6">fundamentals</p>
+
             <!-- Title -->
-            <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+            <h1 class="pop-heading pop-heading-xl mb-4">
                 Brand Colors
             </h1>
             
@@ -113,17 +117,17 @@
 
     <main role="main">
     <!-- Why Colors Matter Section -->
-    <section class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-6">Why Colors Matter</h2>
+    <section class="section section-page">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-6">Why Colors Matter</h2>
             <div class="prose max-w-none">
-                <p class="font-body text-lg text-gray-700 mb-4">
+                <p class="font-body text-lg text-muted mb-4">
                     <strong>What are colors used for?</strong> Colors are everywhere—in your designs, on your website, in your marketing materials, on social media, and even in your products. They create mood, direct attention, and help highlight important information. Colors are your tool to evoke emotions: Aqua for innovation and freshness, Navy for trust and professionalism, Fuchsia for energy and creativity. Every color has its impact and can be strategically used to trigger the desired reaction in your target audience.
                 </p>
-                <p class="font-body text-lg text-gray-700 mb-4">
+                <p class="font-body text-lg text-muted mb-4">
                     <strong>Why are they so important?</strong> Colors communicate on a deep, emotional level—often faster than words. They influence how people perceive your brand and what feelings they associate with it. A consistent color palette makes your brand recognizable and creates a visual identity that stays in memory. Studies show that colors account for up to 80% of brand recognition. Without a thoughtful color strategy, you appear chaotic and unprofessional.
                 </p>
-                <p class="font-body text-lg text-gray-700">
+                <p class="font-body text-lg text-muted">
                     <strong>What can you achieve with them?</strong> With the right color palette, you create an emotional connection with your target audience and increase your brand awareness. Colors can build trust, capture attention, and even trigger actions. A professional color palette makes your designs consistent, appealing, and unforgettable. It helps you stand out from the competition and create a strong, memorable identity that people will love.
                 </p>
             </div>
@@ -131,10 +135,10 @@
     </section>
 
     <!-- Selection Colors Section -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8">Selection Colors</h2>
-            <p class="font-body text-lg text-gray-700 mb-8">
+    <section class="section section-surface">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Selection Colors</h2>
+            <p class="font-body text-lg text-muted mb-8">
                 Brand colors used for selection and accent elements, plus the link color for light backgrounds.
             </p>
             
@@ -142,72 +146,72 @@
                 <!-- Aqua -->
                 <div class="card-aqua">
                     <div class="color-swatch bg-aqua"></div>
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Aqua</h3>
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Aqua</h3>
                     <div class="space-y-2 font-body text-sm">
-                        <div><strong>Hex:</strong> <code class="bg-gray-100 px-2 py-1 rounded">#00FFDC</code></div>
-                        <div><strong>RGB:</strong> <code class="bg-gray-100 px-2 py-1 rounded">rgb(0, 255, 220)</code></div>
-                        <div><strong>CMYK:</strong> <code class="bg-gray-100 px-2 py-1 rounded">C:100 M:0 Y:14 K:0</code></div>
-                        <p class="text-gray-600 mt-3">Bright turquoise/aqua selection color</p>
+                        <div><strong>Hex:</strong> <code class="pop-code">#00FFDC</code></div>
+                        <div><strong>RGB:</strong> <code class="pop-code">rgb(0, 255, 220)</code></div>
+                        <div><strong>CMYK:</strong> <code class="pop-code">C:100 M:0 Y:14 K:0</code></div>
+                        <p class="text-muted mt-3">Bright turquoise/aqua selection color</p>
                     </div>
                 </div>
                 
                 <!-- Navy -->
                 <div class="card-navy">
-                    <div class="color-swatch bg-navy"></div>
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Navy</h3>
+                    <div class="color-swatch bg-navy pop-frame"></div>
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Navy</h3>
                     <div class="space-y-2 font-body text-sm">
-                        <div><strong>Hex:</strong> <code class="bg-gray-100 px-2 py-1 rounded">#1E2A45</code></div>
-                        <div><strong>RGB:</strong> <code class="bg-gray-100 px-2 py-1 rounded">rgb(30, 42, 69)</code></div>
-                        <div><strong>CMYK:</strong> <code class="bg-gray-100 px-2 py-1 rounded">C:100 M:60 Y:0 K:73</code></div>
-                        <p class="text-gray-600 mt-3">Dark blue/navy selection color</p>
+                        <div><strong>Hex:</strong> <code class="pop-code">#1E2A45</code></div>
+                        <div><strong>RGB:</strong> <code class="pop-code">rgb(30, 42, 69)</code></div>
+                        <div><strong>CMYK:</strong> <code class="pop-code">C:100 M:60 Y:0 K:73</code></div>
+                        <p class="text-muted mt-3">Dark blue/navy selection color</p>
                     </div>
                 </div>
                 
                 <!-- Fuchsia -->
                 <div class="card-fuchsia">
                     <div class="color-swatch bg-fuchsia"></div>
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Fuchsia</h3>
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Fuchsia</h3>
                     <div class="space-y-2 font-body text-sm">
-                        <div><strong>Hex:</strong> <code class="bg-gray-100 px-2 py-1 rounded">#FF008F</code></div>
-                        <div><strong>RGB:</strong> <code class="bg-gray-100 px-2 py-1 rounded">rgb(255, 0, 143)</code></div>
-                        <div><strong>CMYK:</strong> <code class="bg-gray-100 px-2 py-1 rounded">C:0 M:100 Y:44 K:0</code></div>
-                        <p class="text-gray-600 mt-3">Vibrant pink/fuchsia selection color</p>
+                        <div><strong>Hex:</strong> <code class="pop-code">#FF008F</code></div>
+                        <div><strong>RGB:</strong> <code class="pop-code">rgb(255, 0, 143)</code></div>
+                        <div><strong>CMYK:</strong> <code class="pop-code">C:0 M:100 Y:44 K:0</code></div>
+                        <p class="text-muted mt-3">Vibrant pink/fuchsia selection color</p>
                     </div>
                 </div>
 
                 <!-- Purple -->
                 <div class="card">
                     <div class="color-swatch bg-purple"></div>
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Purple</h3>
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Purple</h3>
                     <div class="space-y-2 font-body text-sm">
-                        <div><strong>Hex:</strong> <code class="bg-gray-100 px-2 py-1 rounded">#9747FF</code></div>
-                        <div><strong>RGB:</strong> <code class="bg-gray-100 px-2 py-1 rounded">rgb(151, 71, 255)</code></div>
-                        <div><strong>CMYK:</strong> <code class="bg-gray-100 px-2 py-1 rounded">C:41 M:72 Y:0 K:0</code></div>
-                        <p class="text-gray-600 mt-3">Pop art accent for stickers, bursts and logo variants</p>
+                        <div><strong>Hex:</strong> <code class="pop-code">#9747FF</code></div>
+                        <div><strong>RGB:</strong> <code class="pop-code">rgb(151, 71, 255)</code></div>
+                        <div><strong>CMYK:</strong> <code class="pop-code">C:41 M:72 Y:0 K:0</code></div>
+                        <p class="text-muted mt-3">Pop art accent for stickers, bursts and logo variants</p>
                     </div>
                 </div>
 
                 <!-- Red -->
                 <div class="card">
                     <div class="color-swatch bg-red"></div>
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Red</h3>
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Red</h3>
                     <div class="space-y-2 font-body text-sm">
-                        <div><strong>Hex:</strong> <code class="bg-gray-100 px-2 py-1 rounded">#E8202A</code></div>
-                        <div><strong>RGB:</strong> <code class="bg-gray-100 px-2 py-1 rounded">rgb(232, 32, 42)</code></div>
-                        <div><strong>CMYK:</strong> <code class="bg-gray-100 px-2 py-1 rounded">C:0 M:86 Y:82 K:9</code></div>
-                        <p class="text-gray-600 mt-3">Pop art accent for flames, stickers and signal elements</p>
+                        <div><strong>Hex:</strong> <code class="pop-code">#E8202A</code></div>
+                        <div><strong>RGB:</strong> <code class="pop-code">rgb(232, 32, 42)</code></div>
+                        <div><strong>CMYK:</strong> <code class="pop-code">C:0 M:86 Y:82 K:9</code></div>
+                        <p class="text-muted mt-3">Pop art accent for flames, stickers and signal elements</p>
                     </div>
                 </div>
 
                 <!-- Link -->
                 <div class="card">
                     <div class="color-swatch bg-link"></div>
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Link</h3>
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Link</h3>
                     <div class="space-y-2 font-body text-sm">
-                        <div><strong>Hex:</strong> <code class="bg-gray-100 px-2 py-1 rounded">#C8006F</code></div>
-                        <div><strong>RGB:</strong> <code class="bg-gray-100 px-2 py-1 rounded">rgb(200, 0, 111)</code></div>
-                        <div><strong>CMYK:</strong> <code class="bg-gray-100 px-2 py-1 rounded">C:0 M:100 Y:44 K:22</code></div>
-                        <p class="text-gray-600 mt-3">Links on light backgrounds (WCAG AA compliant)</p>
+                        <div><strong>Hex:</strong> <code class="pop-code">#C8006F</code></div>
+                        <div><strong>RGB:</strong> <code class="pop-code">rgb(200, 0, 111)</code></div>
+                        <div><strong>CMYK:</strong> <code class="pop-code">C:0 M:100 Y:44 K:22</code></div>
+                        <p class="text-muted mt-3">Links on light backgrounds (WCAG AA compliant)</p>
                     </div>
                 </div>
             </div>
@@ -215,77 +219,77 @@
     </section>
 
     <!-- Color Shades Section -->
-    <section class="py-12 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-2xl md:text-3xl font-bold text-navy mb-4">Color Shades</h2>
-            <p class="font-body text-sm text-gray-700 mb-2">
+    <section class="section section-surface">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-4">Color Shades</h2>
+            <p class="font-body text-sm text-muted mb-2">
                 Color shades provide additional variations of the selection colors for improved contrast and visual hierarchy.
             </p>
-            <p class="font-body text-xs text-gray-600 mb-6">
-                <strong>Note:</strong> These color shades were generated using the <a href="https://color.adobe.com/create/color-wheel" target="_blank" rel="noopener noreferrer" class="text-aqua-700 hover:underline">Adobe Color Wheel</a> to ensure professional color harmony.
+            <p class="font-body text-xs text-muted mb-6">
+                <strong>Note:</strong> These color shades were generated using the <a href="https://color.adobe.com/create/color-wheel" target="_blank" rel="noopener noreferrer" class="pop-link">Adobe Color Wheel</a> to ensure professional color harmony.
             </p>
             
             <!-- Aqua Shades -->
             <div class="mb-8">
-                <h3 class="font-heading text-lg font-bold text-navy mb-4">Aqua Shades</h3>
-                <p class="font-body text-xs text-gray-600 mb-4">Tailwind numbering: 50 (lightest) to 700 (darkest)</p>
+                <h3 class="font-heading text-lg font-extrabold text-body mb-4">Aqua Shades</h3>
+                <p class="font-body text-xs text-muted mb-4">Tailwind numbering: 50 (lightest) to 700 (darkest)</p>
                 <div class="grid md:grid-cols-3 lg:grid-cols-5 gap-4">
                     <!-- Aqua 50 -->
                     <div class="card-aqua p-4">
                         <div class="color-swatch-compact" style="background-color: #E6FFFC;"></div>
-                        <h4 class="font-heading text-base font-bold text-navy mb-2 mt-3">Aqua 50</h4>
+                        <h4 class="font-heading text-base font-extrabold text-body mb-2 mt-3">Aqua 50</h4>
                         <div class="space-y-1 font-body text-xs">
-                            <div><strong>Hex:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">#E6FFFC</code></div>
-                            <div><strong>RGB:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rgb(230, 255, 252)</code></div>
-                            <p class="text-gray-600 mt-2 text-xs">Very light aqua for subtle backgrounds</p>
+                            <div><strong>Hex:</strong> <code class="pop-code text-xs">#E6FFFC</code></div>
+                            <div><strong>RGB:</strong> <code class="pop-code text-xs">rgb(230, 255, 252)</code></div>
+                            <p class="text-muted mt-2 text-xs">Very light aqua for subtle backgrounds</p>
                         </div>
                     </div>
                     
                     <!-- Aqua 100 -->
                     <div class="card-aqua p-4">
                         <div class="color-swatch-compact" style="background-color: #B3FFF5;"></div>
-                        <h4 class="font-heading text-base font-bold text-navy mb-2 mt-3">Aqua 100</h4>
+                        <h4 class="font-heading text-base font-extrabold text-body mb-2 mt-3">Aqua 100</h4>
                         <div class="space-y-1 font-body text-xs">
-                            <div><strong>Hex:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">#B3FFF5</code></div>
-                            <div><strong>RGB:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rgb(179, 255, 245)</code></div>
-                            <p class="text-gray-600 mt-2 text-xs">Light aqua for backgrounds</p>
+                            <div><strong>Hex:</strong> <code class="pop-code text-xs">#B3FFF5</code></div>
+                            <div><strong>RGB:</strong> <code class="pop-code text-xs">rgb(179, 255, 245)</code></div>
+                            <p class="text-muted mt-2 text-xs">Light aqua for backgrounds</p>
                         </div>
                     </div>
                     
                     <!-- Aqua 500 (Base) -->
-                    <div class="card-aqua p-4 border-2 border-aqua">
+                    <div class="card-aqua p-4">
                         <div class="color-swatch-compact bg-aqua"></div>
-                        <h4 class="font-heading text-base font-bold text-navy mb-2 mt-3">Aqua 500 <span class="text-xs text-gray-600">(Base)</span></h4>
+                        <h4 class="font-heading text-base font-extrabold text-body mb-2 mt-3">Aqua 500 <span class="text-xs text-muted">(Base)</span></h4>
                         <div class="space-y-1 font-body text-xs">
-                            <div><strong>Hex:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">#00FFDC</code></div>
-                            <div><strong>RGB:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rgb(0, 255, 220)</code></div>
-                            <div><strong>CMYK:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">C:100 M:0 Y:14 K:0</code></div>
-                            <p class="text-gray-600 mt-2 text-xs">Base aqua color</p>
+                            <div><strong>Hex:</strong> <code class="pop-code text-xs">#00FFDC</code></div>
+                            <div><strong>RGB:</strong> <code class="pop-code text-xs">rgb(0, 255, 220)</code></div>
+                            <div><strong>CMYK:</strong> <code class="pop-code text-xs">C:100 M:0 Y:14 K:0</code></div>
+                            <p class="text-muted mt-2 text-xs">Base aqua color</p>
                         </div>
                     </div>
                     
                     <!-- Aqua 600 -->
                     <div class="card-aqua p-4">
                         <div class="color-swatch-compact" style="background-color: #00BFA5;"></div>
-                        <h4 class="font-heading text-base font-bold text-navy mb-2 mt-3">Aqua 600</h4>
+                        <h4 class="font-heading text-base font-extrabold text-body mb-2 mt-3">Aqua 600</h4>
                         <div class="space-y-1 font-body text-xs">
-                            <div><strong>Hex:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">#00BFA5</code></div>
-                            <div><strong>RGB:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rgb(0, 191, 165)</code></div>
-                            <div><strong>CMYK:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">C:100 M:0 Y:14 K:25</code></div>
-                            <p class="text-gray-600 mt-2 text-xs">Medium aqua for better contrast</p>
+                            <div><strong>Hex:</strong> <code class="pop-code text-xs">#00BFA5</code></div>
+                            <div><strong>RGB:</strong> <code class="pop-code text-xs">rgb(0, 191, 165)</code></div>
+                            <div><strong>CMYK:</strong> <code class="pop-code text-xs">C:100 M:0 Y:14 K:25</code></div>
+                            <p class="text-muted mt-2 text-xs">Medium aqua for better contrast</p>
                         </div>
                     </div>
                     
                     <!-- Aqua 700 -->
                     <div class="card-aqua p-4">
                         <div class="color-swatch-compact" style="background-color: #006B5F;"></div>
-                        <h4 class="font-heading text-base font-bold text-navy mb-2 mt-3">Aqua 700</h4>
+                        <h4 class="font-heading text-base font-extrabold text-body mb-2 mt-3">Aqua 700</h4>
                         <div class="space-y-1 font-body text-xs">
-                            <div><strong>Hex:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">#006B5F</code></div>
-                            <div><strong>RGB:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rgb(0, 107, 95)</code></div>
-                            <div><strong>CMYK:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">C:100 M:0 Y:11 K:58</code></div>
-                            <p class="text-gray-600 mt-2 text-xs">Dark aqua for links</p>
-                            <p class="text-aqua-700 text-xs mt-1 font-semibold">✓ WCAG AA compliant</p>
+                            <div><strong>Hex:</strong> <code class="pop-code text-xs">#006B5F</code></div>
+                            <div><strong>RGB:</strong> <code class="pop-code text-xs">rgb(0, 107, 95)</code></div>
+                            <div><strong>CMYK:</strong> <code class="pop-code text-xs">C:100 M:0 Y:11 K:58</code></div>
+                            <p class="text-muted mt-2 text-xs">Dark aqua for links</p>
+                            <p class="text-accent text-xs mt-1 font-semibold">✓ WCAG AA compliant</p>
                         </div>
                     </div>
                 </div>
@@ -293,64 +297,64 @@
             
             <!-- Navy Shades -->
             <div class="mb-8">
-                <h3 class="font-heading text-lg font-bold text-navy mb-4">Navy Shades</h3>
-                <p class="font-body text-xs text-gray-600 mb-4">Tailwind numbering: 50 (lightest) to 500 (base/darkest)</p>
+                <h3 class="font-heading text-lg font-extrabold text-body mb-4">Navy Shades</h3>
+                <p class="font-body text-xs text-muted mb-4">Tailwind numbering: 50 (lightest) to 500 (base/darkest)</p>
                 <div class="grid md:grid-cols-3 lg:grid-cols-5 gap-4">
                     <!-- Navy 50 -->
                     <div class="card-navy p-4">
                         <div class="color-swatch-compact" style="background-color: #F0F2F5;"></div>
-                        <h4 class="font-heading text-base font-bold text-navy mb-2 mt-3">Navy 50</h4>
+                        <h4 class="font-heading text-base font-extrabold text-body mb-2 mt-3">Navy 50</h4>
                         <div class="space-y-1 font-body text-xs">
-                            <div><strong>Hex:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">#F0F2F5</code></div>
-                            <div><strong>RGB:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rgb(240, 242, 245)</code></div>
-                            <p class="text-gray-600 mt-2 text-xs">Very light navy for subtle backgrounds</p>
+                            <div><strong>Hex:</strong> <code class="pop-code text-xs">#F0F2F5</code></div>
+                            <div><strong>RGB:</strong> <code class="pop-code text-xs">rgb(240, 242, 245)</code></div>
+                            <p class="text-muted mt-2 text-xs">Very light navy for subtle backgrounds</p>
                         </div>
                     </div>
                     
                     <!-- Navy 100 -->
                     <div class="card-navy p-4">
                         <div class="color-swatch-compact" style="background-color: #E1E5EB;"></div>
-                        <h4 class="font-heading text-base font-bold text-navy mb-2 mt-3">Navy 100</h4>
+                        <h4 class="font-heading text-base font-extrabold text-body mb-2 mt-3">Navy 100</h4>
                         <div class="space-y-1 font-body text-xs">
-                            <div><strong>Hex:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">#E1E5EB</code></div>
-                            <div><strong>RGB:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rgb(225, 229, 235)</code></div>
-                            <p class="text-gray-600 mt-2 text-xs">Light navy for backgrounds</p>
+                            <div><strong>Hex:</strong> <code class="pop-code text-xs">#E1E5EB</code></div>
+                            <div><strong>RGB:</strong> <code class="pop-code text-xs">rgb(225, 229, 235)</code></div>
+                            <p class="text-muted mt-2 text-xs">Light navy for backgrounds</p>
                         </div>
                     </div>
                     
                     <!-- Navy 300 -->
                     <div class="card-navy p-4">
                         <div class="color-swatch-compact" style="background-color: #5A6B8C;"></div>
-                        <h4 class="font-heading text-base font-bold text-navy mb-2 mt-3">Navy 300</h4>
+                        <h4 class="font-heading text-base font-extrabold text-body mb-2 mt-3">Navy 300</h4>
                         <div class="space-y-1 font-body text-xs">
-                            <div><strong>Hex:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">#5A6B8C</code></div>
-                            <div><strong>RGB:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rgb(90, 107, 140)</code></div>
-                            <div><strong>CMYK:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">C:100 M:60 Y:0 K:45</code></div>
-                            <p class="text-gray-600 mt-2 text-xs">Light navy for better readability</p>
+                            <div><strong>Hex:</strong> <code class="pop-code text-xs">#5A6B8C</code></div>
+                            <div><strong>RGB:</strong> <code class="pop-code text-xs">rgb(90, 107, 140)</code></div>
+                            <div><strong>CMYK:</strong> <code class="pop-code text-xs">C:100 M:60 Y:0 K:45</code></div>
+                            <p class="text-muted mt-2 text-xs">Light navy for better readability</p>
                         </div>
                     </div>
                     
                     <!-- Navy 400 -->
                     <div class="card-navy p-4">
                         <div class="color-swatch-compact" style="background-color: #2F4169;"></div>
-                        <h4 class="font-heading text-base font-bold text-navy mb-2 mt-3">Navy 400</h4>
+                        <h4 class="font-heading text-base font-extrabold text-body mb-2 mt-3">Navy 400</h4>
                         <div class="space-y-1 font-body text-xs">
-                            <div><strong>Hex:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">#2F4169</code></div>
-                            <div><strong>RGB:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rgb(47, 65, 105)</code></div>
-                            <div><strong>CMYK:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">C:100 M:60 Y:0 K:59</code></div>
-                            <p class="text-gray-600 mt-2 text-xs">Medium navy shade</p>
+                            <div><strong>Hex:</strong> <code class="pop-code text-xs">#2F4169</code></div>
+                            <div><strong>RGB:</strong> <code class="pop-code text-xs">rgb(47, 65, 105)</code></div>
+                            <div><strong>CMYK:</strong> <code class="pop-code text-xs">C:100 M:60 Y:0 K:59</code></div>
+                            <p class="text-muted mt-2 text-xs">Medium navy shade</p>
                         </div>
                     </div>
                     
                     <!-- Navy 500 (Base) -->
-                    <div class="card-navy p-4 border-2 border-navy">
-                        <div class="color-swatch-compact bg-navy"></div>
-                        <h4 class="font-heading text-base font-bold text-navy mb-2 mt-3">Navy 500 <span class="text-xs text-gray-600">(Base)</span></h4>
+                    <div class="card-navy p-4">
+                        <div class="color-swatch-compact bg-navy pop-frame"></div>
+                        <h4 class="font-heading text-base font-extrabold text-body mb-2 mt-3">Navy 500 <span class="text-xs text-muted">(Base)</span></h4>
                         <div class="space-y-1 font-body text-xs">
-                            <div><strong>Hex:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">#1E2A45</code></div>
-                            <div><strong>RGB:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rgb(30, 42, 69)</code></div>
-                            <div><strong>CMYK:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">C:100 M:60 Y:0 K:73</code></div>
-                            <p class="text-gray-600 mt-2 text-xs">Base navy color</p>
+                            <div><strong>Hex:</strong> <code class="pop-code text-xs">#1E2A45</code></div>
+                            <div><strong>RGB:</strong> <code class="pop-code text-xs">rgb(30, 42, 69)</code></div>
+                            <div><strong>CMYK:</strong> <code class="pop-code text-xs">C:100 M:60 Y:0 K:73</code></div>
+                            <p class="text-muted mt-2 text-xs">Base navy color</p>
                         </div>
                     </div>
                 </div>
@@ -358,64 +362,64 @@
             
             <!-- Fuchsia Shades -->
             <div class="mb-8">
-                <h3 class="font-heading text-lg font-bold text-navy mb-4">Fuchsia Shades</h3>
-                <p class="font-body text-xs text-gray-600 mb-4">Tailwind numbering: 50 (lightest) to 700 (darkest)</p>
+                <h3 class="font-heading text-lg font-extrabold text-body mb-4">Fuchsia Shades</h3>
+                <p class="font-body text-xs text-muted mb-4">Tailwind numbering: 50 (lightest) to 700 (darkest)</p>
                 <div class="grid md:grid-cols-3 lg:grid-cols-5 gap-4">
                     <!-- Fuchsia 50 -->
                     <div class="card-fuchsia p-4">
                         <div class="color-swatch-compact" style="background-color: #FFE6F5;"></div>
-                        <h4 class="font-heading text-base font-bold text-navy mb-2 mt-3">Fuchsia 50</h4>
+                        <h4 class="font-heading text-base font-extrabold text-body mb-2 mt-3">Fuchsia 50</h4>
                         <div class="space-y-1 font-body text-xs">
-                            <div><strong>Hex:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">#FFE6F5</code></div>
-                            <div><strong>RGB:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rgb(255, 230, 245)</code></div>
-                            <p class="text-gray-600 mt-2 text-xs">Very light fuchsia for subtle backgrounds</p>
+                            <div><strong>Hex:</strong> <code class="pop-code text-xs">#FFE6F5</code></div>
+                            <div><strong>RGB:</strong> <code class="pop-code text-xs">rgb(255, 230, 245)</code></div>
+                            <p class="text-muted mt-2 text-xs">Very light fuchsia for subtle backgrounds</p>
                         </div>
                     </div>
                     
                     <!-- Fuchsia 100 -->
                     <div class="card-fuchsia p-4">
                         <div class="color-swatch-compact" style="background-color: #FFCCEB;"></div>
-                        <h4 class="font-heading text-base font-bold text-navy mb-2 mt-3">Fuchsia 100</h4>
+                        <h4 class="font-heading text-base font-extrabold text-body mb-2 mt-3">Fuchsia 100</h4>
                         <div class="space-y-1 font-body text-xs">
-                            <div><strong>Hex:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">#FFCCEB</code></div>
-                            <div><strong>RGB:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rgb(255, 204, 235)</code></div>
-                            <p class="text-gray-600 mt-2 text-xs">Light fuchsia for backgrounds</p>
+                            <div><strong>Hex:</strong> <code class="pop-code text-xs">#FFCCEB</code></div>
+                            <div><strong>RGB:</strong> <code class="pop-code text-xs">rgb(255, 204, 235)</code></div>
+                            <p class="text-muted mt-2 text-xs">Light fuchsia for backgrounds</p>
                         </div>
                     </div>
                     
                     <!-- Fuchsia 500 (Base) -->
-                    <div class="card-fuchsia p-4 border-2 border-fuchsia">
+                    <div class="card-fuchsia p-4">
                         <div class="color-swatch-compact bg-fuchsia"></div>
-                        <h4 class="font-heading text-base font-bold text-navy mb-2 mt-3">Fuchsia 500 <span class="text-xs text-gray-600">(Base)</span></h4>
+                        <h4 class="font-heading text-base font-extrabold text-body mb-2 mt-3">Fuchsia 500 <span class="text-xs text-muted">(Base)</span></h4>
                         <div class="space-y-1 font-body text-xs">
-                            <div><strong>Hex:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">#FF008F</code></div>
-                            <div><strong>RGB:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rgb(255, 0, 143)</code></div>
-                            <div><strong>CMYK:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">C:0 M:100 Y:44 K:0</code></div>
-                            <p class="text-gray-600 mt-2 text-xs">Base fuchsia color</p>
+                            <div><strong>Hex:</strong> <code class="pop-code text-xs">#FF008F</code></div>
+                            <div><strong>RGB:</strong> <code class="pop-code text-xs">rgb(255, 0, 143)</code></div>
+                            <div><strong>CMYK:</strong> <code class="pop-code text-xs">C:0 M:100 Y:44 K:0</code></div>
+                            <p class="text-muted mt-2 text-xs">Base fuchsia color</p>
                         </div>
                     </div>
                     
                     <!-- Fuchsia 600 -->
                     <div class="card-fuchsia p-4">
                         <div class="color-swatch-compact" style="background-color: #BF006B;"></div>
-                        <h4 class="font-heading text-base font-bold text-navy mb-2 mt-3">Fuchsia 600</h4>
+                        <h4 class="font-heading text-base font-extrabold text-body mb-2 mt-3">Fuchsia 600</h4>
                         <div class="space-y-1 font-body text-xs">
-                            <div><strong>Hex:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">#BF006B</code></div>
-                            <div><strong>RGB:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rgb(191, 0, 107)</code></div>
-                            <div><strong>CMYK:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">C:0 M:100 Y:44 K:25</code></div>
-                            <p class="text-gray-600 mt-2 text-xs">Medium fuchsia shade</p>
+                            <div><strong>Hex:</strong> <code class="pop-code text-xs">#BF006B</code></div>
+                            <div><strong>RGB:</strong> <code class="pop-code text-xs">rgb(191, 0, 107)</code></div>
+                            <div><strong>CMYK:</strong> <code class="pop-code text-xs">C:0 M:100 Y:44 K:25</code></div>
+                            <p class="text-muted mt-2 text-xs">Medium fuchsia shade</p>
                         </div>
                     </div>
                     
                     <!-- Fuchsia 700 -->
                     <div class="card-fuchsia p-4">
                         <div class="color-swatch-compact" style="background-color: #800047;"></div>
-                        <h4 class="font-heading text-base font-bold text-navy mb-2 mt-3">Fuchsia 700</h4>
+                        <h4 class="font-heading text-base font-extrabold text-body mb-2 mt-3">Fuchsia 700</h4>
                         <div class="space-y-1 font-body text-xs">
-                            <div><strong>Hex:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">#800047</code></div>
-                            <div><strong>RGB:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">rgb(128, 0, 71)</code></div>
-                            <div><strong>CMYK:</strong> <code class="bg-gray-100 px-1.5 py-0.5 rounded text-xs">C:0 M:100 Y:44 K:50</code></div>
-                            <p class="text-gray-600 mt-2 text-xs">Dark fuchsia shade</p>
+                            <div><strong>Hex:</strong> <code class="pop-code text-xs">#800047</code></div>
+                            <div><strong>RGB:</strong> <code class="pop-code text-xs">rgb(128, 0, 71)</code></div>
+                            <div><strong>CMYK:</strong> <code class="pop-code text-xs">C:0 M:100 Y:44 K:50</code></div>
+                            <p class="text-muted mt-2 text-xs">Dark fuchsia shade</p>
                         </div>
                     </div>
                 </div>
@@ -424,22 +428,22 @@
     </section>
 
     <!-- Text Colors Section -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8">Text Colors</h2>
-            <p class="font-body text-lg text-gray-700 mb-8">
+    <section class="section section-surface">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Text Colors</h2>
+            <p class="font-body text-lg text-muted mb-8">
                 Colors optimized for text readability on white backgrounds.
             </p>
             
             <div class="grid md:grid-cols-2 gap-8">
                 <!-- White -->
-                <div class="bg-navy p-6 rounded-lg shadow-md">
-                    <div class="color-swatch bg-white border-2 border-gray-300"></div>
-                    <h3 class="font-heading text-xl font-bold text-white mb-4">White</h3>
+                <div class="bg-navy p-6 pop-frame">
+                    <div class="color-swatch bg-white pop-frame"></div>
+                    <h3 class="font-heading text-xl font-extrabold text-white mb-4">White</h3>
                     <div class="space-y-2 font-body text-sm text-gray-300">
-                        <div><strong>Hex:</strong> <code class="bg-gray-800 px-2 py-1 rounded text-white">#FFFFFF</code></div>
-                        <div><strong>RGB:</strong> <code class="bg-gray-800 px-2 py-1 rounded text-white">rgb(255, 255, 255)</code></div>
-                        <div><strong>CMYK:</strong> <code class="bg-gray-800 px-2 py-1 rounded text-white">C:0 M:0 Y:0 K:0</code></div>
+                        <div><strong>Hex:</strong> <code class="pop-code">#FFFFFF</code></div>
+                        <div><strong>RGB:</strong> <code class="pop-code">rgb(255, 255, 255)</code></div>
+                        <div><strong>CMYK:</strong> <code class="pop-code">C:0 M:0 Y:0 K:0</code></div>
                         <p class="text-gray-300 mt-3">Text color on dark backgrounds</p>
                     </div>
                 </div>
@@ -447,12 +451,12 @@
                 <!-- Dark Gray -->
                 <div class="card p-6">
                     <div class="color-swatch" style="background-color: #333333;"></div>
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Dark Gray</h3>
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Dark Gray</h3>
                     <div class="space-y-2 font-body text-sm">
-                        <div><strong>Hex:</strong> <code class="bg-gray-100 px-2 py-1 rounded">#333333</code></div>
-                        <div><strong>RGB:</strong> <code class="bg-gray-100 px-2 py-1 rounded">rgb(51, 51, 51)</code></div>
-                        <div><strong>CMYK:</strong> <code class="bg-gray-100 px-2 py-1 rounded">C:0 M:0 Y:0 K:80</code></div>
-                        <p class="text-gray-600 mt-3">Body text color on white backgrounds</p>
+                        <div><strong>Hex:</strong> <code class="pop-code">#333333</code></div>
+                        <div><strong>RGB:</strong> <code class="pop-code">rgb(51, 51, 51)</code></div>
+                        <div><strong>CMYK:</strong> <code class="pop-code">C:0 M:0 Y:0 K:80</code></div>
+                        <p class="text-muted mt-3">Body text color on white backgrounds</p>
                     </div>
                 </div>
             </div>
@@ -460,10 +464,10 @@
     </section>
 
     <!-- Neutral Colors Section -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8">Neutral Colors</h2>
-            <p class="font-body text-lg text-gray-700 mb-8">
+    <section class="section section-surface">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Neutral Colors</h2>
+            <p class="font-body text-lg text-muted mb-8">
                 Supporting colors for UI elements, backgrounds, and secondary text.
             </p>
             
@@ -471,24 +475,24 @@
                 <!-- Medium Gray -->
                 <div class="card p-6">
                     <div class="color-swatch" style="background-color: #666666;"></div>
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Medium Gray</h3>
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Medium Gray</h3>
                     <div class="space-y-2 font-body text-sm">
-                        <div><strong>Hex:</strong> <code class="bg-gray-100 px-2 py-1 rounded">#666666</code></div>
-                        <div><strong>RGB:</strong> <code class="bg-gray-100 px-2 py-1 rounded">rgb(102, 102, 102)</code></div>
-                        <div><strong>CMYK:</strong> <code class="bg-gray-100 px-2 py-1 rounded">C:0 M:0 Y:0 K:60</code></div>
-                        <p class="text-gray-600 mt-3">Secondary text, borders</p>
+                        <div><strong>Hex:</strong> <code class="pop-code">#666666</code></div>
+                        <div><strong>RGB:</strong> <code class="pop-code">rgb(102, 102, 102)</code></div>
+                        <div><strong>CMYK:</strong> <code class="pop-code">C:0 M:0 Y:0 K:60</code></div>
+                        <p class="text-muted mt-3">Secondary text, borders</p>
                     </div>
                 </div>
                 
                 <!-- Light Gray -->
                 <div class="card p-6">
                     <div class="color-swatch" style="background-color: #CCCCCC;"></div>
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">Light Gray</h3>
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">Light Gray</h3>
                     <div class="space-y-2 font-body text-sm">
-                        <div><strong>Hex:</strong> <code class="bg-gray-100 px-2 py-1 rounded">#CCCCCC</code></div>
-                        <div><strong>RGB:</strong> <code class="bg-gray-100 px-2 py-1 rounded">rgb(204, 204, 204)</code></div>
-                        <div><strong>CMYK:</strong> <code class="bg-gray-100 px-2 py-1 rounded">C:0 M:0 Y:0 K:20</code></div>
-                        <p class="text-gray-600 mt-3">Backgrounds, dividers, subtle elements</p>
+                        <div><strong>Hex:</strong> <code class="pop-code">#CCCCCC</code></div>
+                        <div><strong>RGB:</strong> <code class="pop-code">rgb(204, 204, 204)</code></div>
+                        <div><strong>CMYK:</strong> <code class="pop-code">C:0 M:0 Y:0 K:20</code></div>
+                        <p class="text-muted mt-3">Backgrounds, dividers, subtle elements</p>
                     </div>
                 </div>
             </div>
@@ -496,15 +500,15 @@
     </section>
 
     <!-- Usage Examples Section -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8">Usage Examples</h2>
+    <section class="section section-surface">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Usage Examples</h2>
             
             <div class="grid md:grid-cols-2 gap-8">
                 <!-- CSS Example -->
                 <div class="card-aqua">
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">CSS Variables</h3>
-                    <pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto text-sm font-mono"><code>@import './colors.css';
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">CSS Variables</h3>
+                    <pre class="pop-pre text-sm"><code>@import './colors.css';
 
 .button {
   background-color: var(--color-aqua);
@@ -518,8 +522,8 @@
                 
                 <!-- JavaScript Example -->
                 <div class="card-fuchsia">
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">JavaScript/TypeScript</h3>
-                    <pre class="bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto text-sm font-mono"><code>import colors from './colors.json';
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">JavaScript/TypeScript</h3>
+                    <pre class="pop-pre text-sm"><code>import colors from './colors.json';
 
 const primaryColor = colors.selection.aqua.hex;
 const rgbValues = colors.selection.aqua.rgb;</code></pre>
@@ -527,14 +531,14 @@ const rgbValues = colors.selection.aqua.rgb;</code></pre>
             </div>
             
             <div class="card-aqua mt-8">
-                <h3 class="font-heading text-xl font-bold text-navy mb-4">Download Color Assets</h3>
-                <p class="font-body text-gray-700 mb-4">
+                <h3 class="font-heading text-xl font-extrabold text-body mb-4">Download Color Assets</h3>
+                <p class="font-body text-muted mb-4">
                     Download the complete color palette including CSS variables, JSON definitions, and color swatches.
                 </p>
                 <div id="colors-download-section">
                     <a href="https://github.com/kieksme/kieks.me.cicd/releases/latest" 
                        id="download-colors-btn"
-                       class="bg-aqua text-navy px-6 py-3 rounded-lg font-heading font-bold hover:bg-opacity-90 transition-colors inline-flex items-center justify-center gap-2">
+                       class="btn btn-primary gap-2">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
                         </svg>
@@ -551,15 +555,6 @@ const rgbValues = colors.selection.aqua.rgb;</code></pre>
     <!-- include: footer -->
 
     <script>
-        // Mobile menu toggle
-        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        if (mobileMenuToggle && mobileMenu) {
-            mobileMenuToggle.addEventListener('click', () => {
-                mobileMenu.classList.toggle('open');
-            });
-        }
 
         // Load latest release and update download link
         async function loadColorsDownload() {

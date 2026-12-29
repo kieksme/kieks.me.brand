@@ -1,77 +1,75 @@
+<!-- Apply the theme before the first paint: saved choice, otherwise the system setting -->
+<script>
+    (() => {
+        let saved = null;
+        try { saved = localStorage.getItem('theme'); } catch { /* storage blocked */ }
+        const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.classList.toggle('dark', dark);
+    })();
+</script>
+
 <!-- Navigation -->
-<nav role="navigation" class="bg-navy text-white sticky top-0 z-50">
-    <div class="max-w-6xl mx-auto px-4 py-4">
-        <div class="flex items-center justify-between">
-            <div class="flex items-center">
-                <a href="{{basePath}}index.html">
-                    <img src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/assets/logos/kieks.me-horizontal-aqua-dark.svg" 
-                         alt="kieks.me Logo" 
-                         width="128"
-                         height="32"
-                         class="h-8">
-                </a>
-            </div>
-            <div class="hidden md:flex items-center space-x-6">
-                <a href="{{basePath}}index.html" class="nav-link {{activeHome}} font-body">Home</a>
-                <div class="relative group">
-                    <a href="{{basePath}}fundamentals/index.html" class="nav-link {{activeFundamentals}} font-body flex items-center">
-                        Fundamentals
-                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                        </svg>
-                    </a>
-                    <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                        <div class="py-2">
-                            <a href="{{basePath}}fundamentals/logos.html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100 font-body">Logos</a>
-                            <a href="{{basePath}}fundamentals/colors.html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100 font-body">Colors</a>
-                            <a href="{{basePath}}fundamentals/fonts.html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100 font-body">Fonts</a>
-                            <a href="{{basePath}}fundamentals/icons.html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100 font-body">Icons</a>
-                            <a href="{{basePath}}fundamentals/guidelines.html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100 font-body">Guidelines</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="relative group">
-                    <a href="{{basePath}}implementations/index.html" class="nav-link {{activeImplementations}} font-body flex items-center">
-                        Implementations
-                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                        </svg>
-                    </a>
-                    <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                        <div class="py-2">
-                            <a href="{{basePath}}implementations/business-cards.html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100 font-body">Business Cards</a>
-                            <a href="{{basePath}}implementations/web-applications.html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100 font-body">Web Applications</a>
-                            <a href="{{basePath}}implementations/email-footer.html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100 font-body">Email Footer</a>
-                            <a href="{{basePath}}implementations/avatars.html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100 font-body">Avatars</a>
-                            <a href="{{basePath}}implementations/github.html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100 font-body">GitHub</a>
-                            <a href="{{basePath}}implementations/linkedin.html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100 font-body">LinkedIn</a>
-                        </div>
-                    </div>
-                </div>
-                <a href="{{basePath}}impressum.html" class="nav-link {{activeImpressum}} font-body">Impressum</a>
-            </div>
-            <button class="md:hidden" id="mobile-menu-toggle" aria-label="Toggle menu">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+<nav role="navigation" aria-label="Main navigation" class="site-header">
+    <div class="container-pop py-3.5 md:py-5 flex items-center justify-between gap-4">
+        <a href="{{basePath}}index.html" class="site-logo" aria-label="kieks.me brand home">
+            <img src="/logos/kieks.me-single-circle.svg" alt="" width="40" height="40">
+            <span>kieks<span class="text-fuchsia">.me</span></span>
+        </a>
+
+        <div class="flex items-center gap-4 lg:gap-6">
+            <ul class="hidden lg:flex items-center gap-6 font-heading font-bold text-[17px]">
+                <li><a href="{{basePath}}index.html" class="nav-link {{activeHome}}">Home</a></li>
+                <li class="relative group">
+                    <a href="{{basePath}}fundamentals/index.html" class="nav-link {{activeFundamentals}}">Fundamentals <i class="nav-chevron" aria-hidden="true"></i></a>
+                    <ul class="nav-dropdown">
+                        <li><a href="{{basePath}}fundamentals/logos.html" class="nav-link {{activeLogos}}">Logos</a></li>
+                        <li><a href="{{basePath}}fundamentals/colors.html" class="nav-link {{activeColors}}">Colors</a></li>
+                        <li><a href="{{basePath}}fundamentals/fonts.html" class="nav-link {{activeFonts}}">Fonts</a></li>
+                        <li><a href="{{basePath}}fundamentals/icons.html" class="nav-link {{activeIcons}}">Icons</a></li>
+                        <li><a href="{{basePath}}fundamentals/guidelines.html" class="nav-link {{activeGuidelines}}">Guidelines</a></li>
+                    </ul>
+                </li>
+                <li class="relative group">
+                    <a href="{{basePath}}implementations/index.html" class="nav-link {{activeImplementations}}">Implementations <i class="nav-chevron" aria-hidden="true"></i></a>
+                    <ul class="nav-dropdown">
+                        <li><a href="{{basePath}}implementations/business-cards.html" class="nav-link {{activeBusinessCards}}">Business Cards</a></li>
+                        <li><a href="{{basePath}}implementations/web-applications.html" class="nav-link {{activeWebApplications}}">Web Applications</a></li>
+                        <li><a href="{{basePath}}implementations/email-footer.html" class="nav-link {{activeEmailFooter}}">Email Footer</a></li>
+                        <li><a href="{{basePath}}implementations/avatars.html" class="nav-link {{activeAvatars}}">Avatars</a></li>
+                        <li><a href="{{basePath}}implementations/github.html" class="nav-link {{activeGithub}}">GitHub</a></li>
+                        <li><a href="{{basePath}}implementations/linkedin.html" class="nav-link {{activeLinkedin}}">LinkedIn</a></li>
+                    </ul>
+                </li>
+                <li><a href="{{basePath}}impressum.html" class="nav-link {{activeImpressum}}">Impressum</a></li>
+            </ul>
+
+            <button type="button" id="theme-toggle" class="nav-control w-11" aria-label="Switch between dark and light mode">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path d="M3 12h1M20 12h1M12 3v1M12 20v1M5.6 5.6l.7.7M17.7 17.7l.7.7M5.6 18.4l.7-.7M17.7 6.3l.7-.7"></path>
                 </svg>
             </button>
-        </div>
-        <div class="nav-menu md:hidden" id="mobile-menu">
-            <a href="{{basePath}}index.html" class="nav-link {{activeHome}} font-body block py-2">Home</a>
-            <a href="{{basePath}}fundamentals/index.html" class="nav-link {{activeFundamentals}} font-body block py-2">Fundamentals</a>
-            <a href="{{basePath}}fundamentals/logos.html" class="nav-link {{activeLogos}} font-body block py-2 pl-4">→ Logos</a>
-            <a href="{{basePath}}fundamentals/colors.html" class="nav-link {{activeColors}} font-body block py-2 pl-4">→ Colors</a>
-            <a href="{{basePath}}fundamentals/fonts.html" class="nav-link {{activeFonts}} font-body block py-2 pl-4">→ Fonts</a>
-            <a href="{{basePath}}fundamentals/icons.html" class="nav-link {{activeIcons}} font-body block py-2 pl-4">→ Icons</a>
-            <a href="{{basePath}}fundamentals/guidelines.html" class="nav-link {{activeGuidelines}} font-body block py-2 pl-4">→ Guidelines</a>
-            <a href="{{basePath}}implementations/index.html" class="nav-link {{activeImplementations}} font-body block py-2">Implementations</a>
-            <a href="{{basePath}}implementations/business-cards.html" class="nav-link {{activeBusinessCards}} font-body block py-2 pl-4">→ Business Cards</a>
-            <a href="{{basePath}}implementations/web-applications.html" class="nav-link {{activeWebApplications}} font-body block py-2 pl-4">→ Web Applications</a>
-            <a href="{{basePath}}implementations/email-footer.html" class="nav-link {{activeEmailFooter}} font-body block py-2 pl-4">→ Email Footer</a>
-            <a href="{{basePath}}implementations/avatars.html" class="nav-link {{activeAvatars}} font-body block py-2 pl-4">→ Avatars</a>
-            <a href="{{basePath}}implementations/github.html" class="nav-link {{activeGithub}} font-body block py-2 pl-4">→ GitHub</a>
-            <a href="{{basePath}}implementations/linkedin.html" class="nav-link {{activeLinkedin}} font-body block py-2 pl-4">→ LinkedIn</a>
-            <a href="{{basePath}}impressum.html" class="nav-link {{activeImpressum}} font-body block py-2">Impressum</a>
+
+            <details class="nav-mobile lg:hidden relative">
+                <summary class="nav-control px-3 font-heading font-black text-lg lowercase">Menu</summary>
+                <ul class="nav-mobile-panel font-heading font-bold">
+                    <li><a href="{{basePath}}index.html" class="nav-link {{activeHome}}">Home</a></li>
+                    <li><a href="{{basePath}}fundamentals/index.html" class="nav-link {{activeFundamentals}}">Fundamentals</a></li>
+                    <li class="pl-4"><a href="{{basePath}}fundamentals/logos.html" class="nav-link {{activeLogos}}">Logos</a></li>
+                    <li class="pl-4"><a href="{{basePath}}fundamentals/colors.html" class="nav-link {{activeColors}}">Colors</a></li>
+                    <li class="pl-4"><a href="{{basePath}}fundamentals/fonts.html" class="nav-link {{activeFonts}}">Fonts</a></li>
+                    <li class="pl-4"><a href="{{basePath}}fundamentals/icons.html" class="nav-link {{activeIcons}}">Icons</a></li>
+                    <li class="pl-4"><a href="{{basePath}}fundamentals/guidelines.html" class="nav-link {{activeGuidelines}}">Guidelines</a></li>
+                    <li><a href="{{basePath}}implementations/index.html" class="nav-link {{activeImplementations}}">Implementations</a></li>
+                    <li class="pl-4"><a href="{{basePath}}implementations/business-cards.html" class="nav-link {{activeBusinessCards}}">Business Cards</a></li>
+                    <li class="pl-4"><a href="{{basePath}}implementations/web-applications.html" class="nav-link {{activeWebApplications}}">Web Applications</a></li>
+                    <li class="pl-4"><a href="{{basePath}}implementations/email-footer.html" class="nav-link {{activeEmailFooter}}">Email Footer</a></li>
+                    <li class="pl-4"><a href="{{basePath}}implementations/avatars.html" class="nav-link {{activeAvatars}}">Avatars</a></li>
+                    <li class="pl-4"><a href="{{basePath}}implementations/github.html" class="nav-link {{activeGithub}}">GitHub</a></li>
+                    <li class="pl-4"><a href="{{basePath}}implementations/linkedin.html" class="nav-link {{activeLinkedin}}">LinkedIn</a></li>
+                    <li><a href="{{basePath}}impressum.html" class="nav-link {{activeImpressum}}">Impressum</a></li>
+                </ul>
+            </details>
         </div>
     </div>
 </nav>

@@ -100,7 +100,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&family=Source+Sans+3:wght@400;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700;800;900&family=Source+Sans+3:wght@400;600&display=swap"
       rel="stylesheet"
     />
 
@@ -120,12 +120,7 @@
     <script type="module" src="../main.js"></script>
 
     <style>
-      /* Code block styling */
       pre[class*="language-"] {
-        background: #1e2a45 !important;
-        border-radius: 0.5rem;
-        padding: 1.5rem;
-        overflow-x: auto;
         margin: 1.5rem 0;
       }
 
@@ -150,7 +145,7 @@
       }
 
       .linkedin-example img {
-        border: 2px solid #e5e7eb;
+        border: 3px solid var(--ink);
         display: block;
         margin: 0 auto 0.5rem;
         max-width: 100%;
@@ -159,7 +154,7 @@
 
       .linkedin-example-label {
         font-size: 0.875rem;
-        color: #666;
+        color: var(--text-secondary);
         font-family: var(--font-body);
       }
 
@@ -173,17 +168,17 @@
       .spec-table td {
         padding: 0.75rem;
         text-align: left;
-        border-bottom: 1px solid #e5e7eb;
+        border-bottom: 1px solid var(--text-secondary);
       }
 
       .spec-table th {
-        background-color: #f9fafb;
+        background-color: var(--page-bg);
         font-weight: 600;
-        color: #1e2a45;
+        color: var(--text-primary);
       }
 
       .spec-table tr:hover {
-        background-color: #f9fafb;
+        background-color: var(--page-bg);
       }
     </style>
   </head>
@@ -195,10 +190,12 @@
       role="banner"
       class="hero-section"
     >
-      <div class="max-w-6xl mx-auto relative z-10">
+      <div class="container-pop relative z-10">
+        <p class="pop-sticker mb-6">implementations</p>
+
         <!-- Title -->
         <h1
-          class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-4"
+          class="pop-heading pop-heading-xl mb-4"
         >
           LinkedIn Images
         </h1>
@@ -222,16 +219,16 @@
 
     <main role="main">
       <!-- Design Guidelines Section -->
-      <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-surface">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             LinkedIn Image Specifications
           </h2>
 
           <div class="prose max-w-none mb-8">
-            <p class="font-body text-lg text-gray-700 mb-6">
+            <p class="font-body text-lg text-muted mb-6">
               Alle Bilder für LinkedIn-Unternehmensseiten und Karriereseiten
               müssen den offiziellen LinkedIn-Spezifikationen entsprechen. Alle
               Bilder müssen PNG- oder JPEG-Dateien sein und dürfen maximal 3 MB
@@ -291,10 +288,10 @@
           </div>
 
           <div class="card mb-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Wichtige Hinweise
             </h3>
-            <ul class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4">
+            <ul class="font-body text-muted space-y-2 list-disc list-inside mb-4">
               <li>
                 Die Module des Tabs Unternehmenskultur sind nur verfügbar, wenn
                 Sie Ihre Unternehmensseiten um Karriereseiten erweitert haben.
@@ -322,21 +319,21 @@
       </section>
 
       <!-- Design Guidelines Section -->
-      <section class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-page">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             Design Guidelines
           </h2>
 
           <div class="grid md:grid-cols-2 gap-8 mb-8">
             <div class="card-aqua">
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 Bildqualität
               </h3>
               <ul
-                class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+                class="font-body text-muted space-y-2 list-disc list-inside mb-4"
               >
                 <li>
                   Verwenden Sie die empfohlenen Abmessungen für die beste
@@ -356,11 +353,11 @@
             </div>
 
             <div class="card-aqua">
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 Safe Areas
               </h3>
               <ul
-                class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+                class="font-body text-muted space-y-2 list-disc list-inside mb-4"
               >
                 <li>
                   Wichtige Inhalte (Logo, Text) in der Mitte platzieren
@@ -382,37 +379,37 @@
           </div>
 
           <div class="card-aqua mb-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Firmenfarben
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               LinkedIn-Bilder verwenden eine der drei Firmenfarben als
               Hintergrund:
             </p>
             <div class="grid md:grid-cols-3 gap-4">
-              <div class="bg-white p-4 rounded-lg border-2 border-aqua">
+              <div class="card p-4">
                 <div
-                  class="w-full h-16 rounded mb-2"
+                  class="w-full h-16 pop-swatch mb-2"
                   style="background-color: #00FFDC;"
                 ></div>
-                <p class="font-heading font-bold text-navy">Aqua</p>
-                <p class="font-body text-sm text-gray-600">#00FFDC</p>
+                <p class="font-heading font-bold text-body">Aqua</p>
+                <p class="font-body text-sm text-muted">#00FFDC</p>
               </div>
-              <div class="bg-white p-4 rounded-lg border-2 border-navy">
+              <div class="card p-4">
                 <div
-                  class="w-full h-16 rounded mb-2"
+                  class="w-full h-16 pop-swatch mb-2"
                   style="background-color: #1E2A45;"
                 ></div>
-                <p class="font-heading font-bold text-navy">Navy</p>
-                <p class="font-body text-sm text-gray-600">#1E2A45</p>
+                <p class="font-heading font-bold text-body">Navy</p>
+                <p class="font-body text-sm text-muted">#1E2A45</p>
               </div>
-              <div class="bg-white p-4 rounded-lg border-2 border-fuchsia">
+              <div class="card p-4">
                 <div
-                  class="w-full h-16 rounded mb-2"
+                  class="w-full h-16 pop-swatch mb-2"
                   style="background-color: #FF008F;"
                 ></div>
-                <p class="font-heading font-bold text-navy">Fuchsia</p>
-                <p class="font-body text-sm text-gray-600">#FF008F</p>
+                <p class="font-heading font-bold text-body">Fuchsia</p>
+                <p class="font-body text-sm text-muted">#FF008F</p>
               </div>
             </div>
           </div>
@@ -420,43 +417,43 @@
       </section>
 
       <!-- Generator Script Section -->
-      <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-surface">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             LinkedIn Image Generator
           </h2>
-          <p class="font-body text-lg text-gray-700 mb-8">
+          <p class="font-body text-lg text-muted mb-8">
             Verwende das LinkedIn Image Generator Script, um LinkedIn-konforme
             Bilder automatisch zu erstellen. Das Script generiert Bilder mit
             Firmenfarben, Logo und optionalem Text.
           </p>
 
           <div class="card mb-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Installation & Voraussetzungen
             </h3>
-            <p class="font-body text-gray-700 mb-4">
-              Das Script verwendet <code class="bg-gray-200 px-2 py-1 rounded">sharp</code> für
+            <p class="font-body text-muted mb-4">
+              Das Script verwendet <code class="pop-code">sharp</code> für
               die Bildverarbeitung. Alle Dependencies sind bereits im Projekt
               installiert.
             </p>
           </div>
 
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Verwendung
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               Das LinkedIn Image Generator Script kann auf zwei Arten verwendet werden:
             </p>
-            <ul class="font-body text-gray-700 space-y-2 list-disc list-inside mb-6">
+            <ul class="font-body text-muted space-y-2 list-disc list-inside mb-6">
               <li><strong>Interaktiver Modus:</strong> Startet ohne Argumente - führt durch alle Schritte</li>
               <li><strong>CLI-Modus:</strong> Alle Parameter werden als Kommandozeilen-Argumente übergeben</li>
             </ul>
 
-            <h4 class="font-heading text-xl font-bold text-navy mb-4">
+            <h4 class="font-heading text-xl font-extrabold text-body mb-4">
               Interaktiver Modus (empfohlen)
             </h4>
             <div class="code-example mb-8">
@@ -473,7 +470,7 @@ pnpm run generate:linkedin
 # - Auswahl des Ausgabepfads</code></pre>
             </div>
 
-            <h4 class="font-heading text-xl font-bold text-navy mb-4">
+            <h4 class="font-heading text-xl font-extrabold text-body mb-4">
               CLI-Modus
             </h4>
             <div class="code-example mb-8">
@@ -505,11 +502,11 @@ pnpm run generate:linkedin</code></pre>
           </div>
 
           <div class="card mb-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Parameter
             </h3>
             <ul
-              class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+              class="font-body text-muted space-y-2 list-disc list-inside mb-4"
             >
               <li>
                 <strong>--type &lt;type&gt;</strong>: Bildtyp: logo, title,
@@ -543,11 +540,11 @@ pnpm run generate:linkedin</code></pre>
           </div>
 
           <div class="card mb-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Bildtypen
             </h3>
             <ul
-              class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+              class="font-body text-muted space-y-2 list-disc list-inside mb-4"
             >
               <li>
                 <strong>logo:</strong> Logo-Bild: 400×400px (empfohlen) /
@@ -576,10 +573,10 @@ pnpm run generate:linkedin</code></pre>
           </div>
 
           <div class="card mb-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Hilfe
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               Zeige die Hilfe mit:
             </p>
             <div class="code-example">
@@ -592,21 +589,21 @@ pnpm run generate:linkedin</code></pre>
       </section>
 
       <!-- Usage Guidelines Section -->
-      <section class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-page">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             Verwendungshinweise
           </h2>
 
           <div class="grid md:grid-cols-2 gap-8 mb-8">
             <div class="card-aqua">
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 Farbauswahl
               </h3>
               <ul
-                class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+                class="font-body text-muted space-y-2 list-disc list-inside mb-4"
               >
                 <li>
                   <strong>Aqua:</strong> Für helle, freundliche Bilder
@@ -624,11 +621,11 @@ pnpm run generate:linkedin</code></pre>
             </div>
 
             <div class="card-aqua">
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 Dateigröße
               </h3>
               <ul
-                class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+                class="font-body text-muted space-y-2 list-disc list-inside mb-4"
               >
                 <li>
                   Maximale Dateigröße: 3 MB (LinkedIn-Limit)
@@ -647,11 +644,11 @@ pnpm run generate:linkedin</code></pre>
           </div>
 
           <div class="card-aqua">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Best Practices
             </h3>
             <ul
-              class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+              class="font-body text-muted space-y-2 list-disc list-inside mb-4"
             >
               <li>
                 Verwenden Sie die empfohlenen Größen für die beste Qualität
@@ -672,11 +669,11 @@ pnpm run generate:linkedin</code></pre>
           </div>
 
           <div class="card-aqua mt-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Verwendungszwecke
             </h3>
             <ul
-              class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+              class="font-body text-muted space-y-2 list-disc list-inside mb-4"
             >
               <li>LinkedIn-Unternehmensseiten</li>
               <li>LinkedIn-Karriereseiten</li>
@@ -689,16 +686,16 @@ pnpm run generate:linkedin</code></pre>
       </section>
 
       <!-- Sample Images Section -->
-      <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-surface">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             Beispiel-Bilder (Samples)
           </h2>
 
           <div class="prose max-w-none mb-8">
-            <p class="font-body text-lg text-gray-700 mb-6">
+            <p class="font-body text-lg text-muted mb-6">
               Hier findest du Beispiel-Bilder für alle LinkedIn-Bildtypen in
               verschiedenen Firmenfarben. Diese zeigen, wie die LinkedIn-Bilder
               mit kieks.me Branding aussehen können.
@@ -707,69 +704,69 @@ pnpm run generate:linkedin</code></pre>
 
           <!-- Logo Images -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Logo-Bilder (400×400px)
             </h3>
             <div class="grid md:grid-cols-3 gap-6">
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Aqua
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-logo-aqua-400x400.png"
                   alt="LinkedIn Logo mit Aqua-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-logo-aqua-400x400.png"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
               </div>
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Navy
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-logo-navy-400x400.png"
                   alt="LinkedIn Logo mit Navy-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-logo-navy-400x400.png"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
               </div>
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Fuchsia
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-logo-fuchsia-400x400.png"
                   alt="LinkedIn Logo mit Fuchsia-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-logo-fuchsia-400x400.png"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
@@ -779,69 +776,69 @@ pnpm run generate:linkedin</code></pre>
 
           <!-- Title Images -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Titelbilder (4200×700px)
             </h3>
             <div class="grid md:grid-cols-3 gap-6">
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Aqua
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-title-aqua-4200x700.jpg"
                   alt="LinkedIn Titelbild mit Aqua-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-title-aqua-4200x700.jpg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
               </div>
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Navy
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-title-navy-4200x700.jpg"
                   alt="LinkedIn Titelbild mit Navy-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-title-navy-4200x700.jpg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
               </div>
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Fuchsia
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-title-fuchsia-4200x700.jpg"
                   alt="LinkedIn Titelbild mit Fuchsia-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-title-fuchsia-4200x700.jpg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
@@ -851,69 +848,69 @@ pnpm run generate:linkedin</code></pre>
 
           <!-- Culture Main Images -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Unternehmenskultur Hauptbilder (1128×376px)
             </h3>
             <div class="grid md:grid-cols-3 gap-6">
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Aqua
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-culture-main-aqua-1128x376.jpg"
                   alt="LinkedIn Unternehmenskultur Hauptbild mit Aqua-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-culture-main-aqua-1128x376.jpg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
               </div>
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Navy
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-culture-main-navy-1128x376.jpg"
                   alt="LinkedIn Unternehmenskultur Hauptbild mit Navy-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-culture-main-navy-1128x376.jpg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
               </div>
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Fuchsia
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-culture-main-fuchsia-1128x376.jpg"
                   alt="LinkedIn Unternehmenskultur Hauptbild mit Fuchsia-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-culture-main-fuchsia-1128x376.jpg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
@@ -923,69 +920,69 @@ pnpm run generate:linkedin</code></pre>
 
           <!-- Culture Module Images -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Unternehmenskultur Module (502×282px)
             </h3>
             <div class="grid md:grid-cols-3 gap-6">
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Aqua
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-culture-module-aqua-502x282.jpg"
                   alt="LinkedIn Unternehmenskultur Modul mit Aqua-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-culture-module-aqua-502x282.jpg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
               </div>
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Navy
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-culture-module-navy-502x282.jpg"
                   alt="LinkedIn Unternehmenskultur Modul mit Navy-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-culture-module-navy-502x282.jpg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
               </div>
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Fuchsia
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-culture-module-fuchsia-502x282.jpg"
                   alt="LinkedIn Unternehmenskultur Modul mit Fuchsia-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-culture-module-fuchsia-502x282.jpg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
@@ -995,69 +992,69 @@ pnpm run generate:linkedin</code></pre>
 
           <!-- Photo Images -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Firmenfotos (900×600px)
             </h3>
             <div class="grid md:grid-cols-3 gap-6">
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Aqua
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-photo-aqua-900x600.jpg"
                   alt="LinkedIn Firmenfoto mit Aqua-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-photo-aqua-900x600.jpg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
               </div>
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Navy
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-photo-navy-900x600.jpg"
                   alt="LinkedIn Firmenfoto mit Navy-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-photo-navy-900x600.jpg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
               </div>
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Fuchsia
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-photo-fuchsia-900x600.jpg"
                   alt="LinkedIn Firmenfoto mit Fuchsia-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-photo-fuchsia-900x600.jpg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
@@ -1067,69 +1064,69 @@ pnpm run generate:linkedin</code></pre>
 
           <!-- Post Images -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Post-Bilder (1200×627px)
             </h3>
             <div class="grid md:grid-cols-3 gap-6">
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Aqua
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-post-aqua-1200x627.jpg"
                   alt="LinkedIn Post-Bild mit Aqua-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-post-aqua-1200x627.jpg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
               </div>
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Navy
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-post-navy-1200x627.jpg"
                   alt="LinkedIn Post-Bild mit Navy-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-post-navy-1200x627.jpg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
               </div>
               <div class="card-aqua">
-                <h4 class="font-heading text-lg font-bold text-navy mb-4">
+                <h4 class="font-heading text-lg font-extrabold text-body mb-4">
                   Fuchsia
                 </h4>
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-post-fuchsia-1200x627.jpg"
                   alt="LinkedIn Post-Bild mit Fuchsia-Hintergrund"
-                  class="w-full rounded-lg border border-gray-200 mb-2"
+                  class="w-full mb-2 pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Bild wird generiert...
                 </div>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/linkedin/linkedin-post-fuchsia-1200x627.jpg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   Download
                 </a>
@@ -1137,21 +1134,21 @@ pnpm run generate:linkedin</code></pre>
             </div>
           </div>
 
-          <div class="bg-aqua/10 p-6 rounded-lg border border-aqua/20">
-            <h3 class="font-heading text-lg font-bold text-navy mb-4">
+          <div class="pop-note">
+            <h3 class="font-heading text-lg font-extrabold text-body mb-4">
               Eigene LinkedIn-Bilder generieren
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               Du kannst eigene LinkedIn-Bilder mit dem folgenden Befehl
               generieren:
             </p>
-            <div class="bg-gray-900 p-4 rounded-lg mb-4">
+            <div class="pop-pre mb-4">
               <pre class="text-white font-mono text-sm overflow-x-auto"><code>pnpm generate:image:linkedin:samples</code></pre>
             </div>
-            <p class="font-body text-sm text-gray-600">
+            <p class="font-body text-sm text-muted">
               Das Script generiert Beispiel-Bilder für alle LinkedIn-Bildtypen
               in allen drei Firmenfarben. Die Bilder werden im Verzeichnis
-              <code class="bg-gray-200 px-2 py-1 rounded">examples/linkedin/</code>
+              <code class="pop-code">examples/linkedin/</code>
               gespeichert.
             </p>
           </div>
@@ -1163,17 +1160,6 @@ pnpm run generate:linkedin</code></pre>
 
     <!-- include: footer -->
 
-    <script>
-      // Mobile menu toggle
-      const mobileMenuToggle = document.getElementById("mobile-menu-toggle");
-      const mobileMenu = document.getElementById("mobile-menu");
-
-      if (mobileMenuToggle && mobileMenu) {
-        mobileMenuToggle.addEventListener("click", () => {
-          mobileMenu.classList.toggle("open");
-        });
-      }
-    </script>
     <!-- include: analytics -->
   </body>
 </html>

@@ -100,7 +100,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&family=Source+Sans+3:wght@400;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700;800;900&family=Source+Sans+3:wght@400;600&display=swap"
       rel="stylesheet"
     />
 
@@ -119,10 +119,12 @@
       role="banner"
       class="hero-section"
     >
-      <div class="max-w-6xl mx-auto relative z-10">
+      <div class="container-pop relative z-10">
+        <p class="pop-sticker mb-6">implementations</p>
+
         <!-- Title -->
         <h1
-          class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-4"
+          class="pop-heading pop-heading-xl mb-4"
         >
           GitHub Assets
         </h1>
@@ -146,16 +148,16 @@
 
     <main role="main">
       <!-- Overview Section -->
-      <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-surface">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             Übersicht
           </h2>
 
           <div class="prose max-w-none mb-8">
-            <p class="font-body text-lg text-gray-700 mb-6">
+            <p class="font-body text-lg text-muted mb-6">
               Diese Seite dokumentiert die GitHub-spezifischen Assets für
               kieks.me Repositories. Diese Assets helfen dabei, ein
               konsistentes Branding über alle GitHub-Repositories hinweg zu
@@ -166,15 +168,15 @@
           <div class="grid md:grid-cols-3 gap-8 mb-12">
             <!-- README Header -->
             <div class="card-aqua">
-              <i class="ti ti-file-text text-4xl text-aqua-700 mb-4 block text-center"></i>
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <i class="ti ti-file-text pop-icon pop-icon-block mb-4"></i>
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 README Header
               </h3>
-              <p class="font-body text-gray-700 mb-4">
+              <p class="font-body text-muted mb-4">
                 Banner-Grafik für die obere Seite von README.md Dateien mit
                 kieks.me Branding.
               </p>
-              <ul class="font-body text-sm text-gray-600 space-y-2">
+              <ul class="font-body text-sm text-muted space-y-2">
                 <li>• Format: SVG / PNG</li>
                 <li>• Größe: 1200x200px</li>
                 <li>• Brand-konform</li>
@@ -183,15 +185,15 @@
 
             <!-- README Template -->
             <div class="card-aqua">
-              <i class="ti ti-notes text-4xl text-aqua-700 mb-4 block text-center"></i>
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <i class="ti ti-notes pop-icon pop-icon-block mb-4"></i>
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 README Template
               </h3>
-              <p class="font-body text-gray-700 mb-4">
+              <p class="font-body text-muted mb-4">
                 Wiederverwendbares Template für README.md Dateien in anderen
                 kieks.me Repositories.
               </p>
-              <ul class="font-body text-sm text-gray-600 space-y-2">
+              <ul class="font-body text-sm text-muted space-y-2">
                 <li>• Standard-Sektionen</li>
                 <li>• Footer mit Branding</li>
                 <li>• Anpassbare Variablen</li>
@@ -200,15 +202,15 @@
 
             <!-- Social Preview -->
             <div class="card-aqua">
-              <i class="ti ti-photo text-4xl text-aqua-700 mb-4 block text-center"></i>
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <i class="ti ti-photo pop-icon pop-icon-block mb-4"></i>
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 Social Preview
               </h3>
-              <p class="font-body text-gray-700 mb-4">
+              <p class="font-body text-muted mb-4">
                 Vorschaubild für Social Media (GitHub, Twitter, etc.) mit 40pt
                 Safe Area Border.
               </p>
-              <ul class="font-body text-sm text-gray-600 space-y-2">
+              <ul class="font-body text-sm text-muted space-y-2">
                 <li>• Format: SVG / PNG</li>
                 <li>• Größe: 1280x640px</li>
                 <li>• GitHub-konform</li>
@@ -219,16 +221,16 @@
       </section>
 
       <!-- README Header Section -->
-      <section class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-page">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             README Header
           </h2>
 
           <div class="prose max-w-none mb-8">
-            <p class="font-body text-lg text-gray-700 mb-6">
+            <p class="font-body text-lg text-muted mb-6">
               Der README Header ist eine Banner-Grafik, die am Anfang von
               README.md Dateien verwendet werden kann, um ein professionelles
               Branding zu gewährleisten.
@@ -236,22 +238,22 @@
           </div>
 
           <div class="card-aqua mb-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Verwendung
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               Füge den Header am Anfang deiner README.md ein:
             </p>
-            <div class="bg-gray-900 p-4 rounded-lg mb-4">
+            <div class="pop-pre mb-4">
               <pre class="text-white font-mono text-sm overflow-x-auto"><code>![kieks.me Header](https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/assets/readme-header.svg)</code></pre>
             </div>
           </div>
 
           <div class="card-aqua">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Spezifikationen
             </h3>
-            <ul class="font-body text-gray-700 space-y-2 list-disc list-inside">
+            <ul class="font-body text-muted space-y-2 list-disc list-inside">
               <li>Abmessungen: 1200x200px</li>
               <li>Format: SVG (vektorisiert) und PNG (rasterisiert)</li>
               <li>Hintergrund: Navy (#1E2A45)</li>
@@ -263,16 +265,16 @@
       </section>
 
       <!-- Example Banners Section -->
-      <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-surface">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             Beispiel-Banner (Samples)
           </h2>
 
           <div class="prose max-w-none mb-8">
-            <p class="font-body text-lg text-gray-700 mb-6">
+            <p class="font-body text-lg text-muted mb-6">
               Hier findest du Beispiel-Banner für verschiedene Repository-Typen.
               Diese zeigen, wie der README Header für unterschiedliche Projekte
               aussehen kann.
@@ -282,36 +284,36 @@
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
             <!-- Web Application -->
             <div class="card-aqua">
-              <h3 class="font-heading text-lg font-bold text-navy mb-4">
+              <h3 class="font-heading text-lg font-extrabold text-body mb-4">
                 Web Application
               </h3>
               <div class="mb-4">
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-web-app.svg"
                   alt="README Header für Web Application"
-                  class="w-full rounded-lg border border-gray-200"
+                  class="w-full pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Banner wird generiert...
                 </div>
               </div>
-              <p class="font-body text-sm text-gray-600 mb-2">
+              <p class="font-body text-sm text-muted mb-2">
                 Modern web application with React and TypeScript
               </p>
               <div class="flex gap-2">
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-web-app.svg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   SVG
                 </a>
-                <span class="text-gray-400">•</span>
+                <span class="text-muted">•</span>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-web-app.png"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   PNG
                 </a>
@@ -320,36 +322,36 @@
 
             <!-- API Service -->
             <div class="card-aqua">
-              <h3 class="font-heading text-lg font-bold text-navy mb-4">
+              <h3 class="font-heading text-lg font-extrabold text-body mb-4">
                 API Service
               </h3>
               <div class="mb-4">
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-api-service.svg"
                   alt="README Header für API Service"
-                  class="w-full rounded-lg border border-gray-200"
+                  class="w-full pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Banner wird generiert...
                 </div>
               </div>
-              <p class="font-body text-sm text-gray-600 mb-2">
+              <p class="font-body text-sm text-muted mb-2">
                 RESTful API service built with Node.js
               </p>
               <div class="flex gap-2">
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-api-service.svg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   SVG
                 </a>
-                <span class="text-gray-400">•</span>
+                <span class="text-muted">•</span>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-api-service.png"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   PNG
                 </a>
@@ -358,36 +360,36 @@
 
             <!-- Mobile App -->
             <div class="card-aqua">
-              <h3 class="font-heading text-lg font-bold text-navy mb-4">
+              <h3 class="font-heading text-lg font-extrabold text-body mb-4">
                 Mobile App
               </h3>
               <div class="mb-4">
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-mobile-app.svg"
                   alt="README Header für Mobile App"
-                  class="w-full rounded-lg border border-gray-200"
+                  class="w-full pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Banner wird generiert...
                 </div>
               </div>
-              <p class="font-body text-sm text-gray-600 mb-2">
+              <p class="font-body text-sm text-muted mb-2">
                 Cross-platform mobile application
               </p>
               <div class="flex gap-2">
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-mobile-app.svg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   SVG
                 </a>
-                <span class="text-gray-400">•</span>
+                <span class="text-muted">•</span>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-mobile-app.png"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   PNG
                 </a>
@@ -396,36 +398,36 @@
 
             <!-- CLI Tool -->
             <div class="card-aqua">
-              <h3 class="font-heading text-lg font-bold text-navy mb-4">
+              <h3 class="font-heading text-lg font-extrabold text-body mb-4">
                 CLI Tool
               </h3>
               <div class="mb-4">
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-cli-tool.svg"
                   alt="README Header für CLI Tool"
-                  class="w-full rounded-lg border border-gray-200"
+                  class="w-full pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Banner wird generiert...
                 </div>
               </div>
-              <p class="font-body text-sm text-gray-600 mb-2">
+              <p class="font-body text-sm text-muted mb-2">
                 Command-line interface tool for developers
               </p>
               <div class="flex gap-2">
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-cli-tool.svg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   SVG
                 </a>
-                <span class="text-gray-400">•</span>
+                <span class="text-muted">•</span>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-cli-tool.png"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   PNG
                 </a>
@@ -434,36 +436,36 @@
 
             <!-- JavaScript Library -->
             <div class="card-aqua">
-              <h3 class="font-heading text-lg font-bold text-navy mb-4">
+              <h3 class="font-heading text-lg font-extrabold text-body mb-4">
                 JavaScript Library
               </h3>
               <div class="mb-4">
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-library.svg"
                   alt="README Header für JavaScript Library"
-                  class="w-full rounded-lg border border-gray-200"
+                  class="w-full pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Banner wird generiert...
                 </div>
               </div>
-              <p class="font-body text-sm text-gray-600 mb-2">
+              <p class="font-body text-sm text-muted mb-2">
                 Reusable JavaScript library for modern web development
               </p>
               <div class="flex gap-2">
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-library.svg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   SVG
                 </a>
-                <span class="text-gray-400">•</span>
+                <span class="text-muted">•</span>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-library.png"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   PNG
                 </a>
@@ -472,36 +474,36 @@
 
             <!-- Documentation -->
             <div class="card-aqua">
-              <h3 class="font-heading text-lg font-bold text-navy mb-4">
+              <h3 class="font-heading text-lg font-extrabold text-body mb-4">
                 Documentation
               </h3>
               <div class="mb-4">
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-documentation.svg"
                   alt="README Header für Documentation"
-                  class="w-full rounded-lg border border-gray-200"
+                  class="w-full pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Banner wird generiert...
                 </div>
               </div>
-              <p class="font-body text-sm text-gray-600 mb-2">
+              <p class="font-body text-sm text-muted mb-2">
                 Comprehensive documentation and guides
               </p>
               <div class="flex gap-2">
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-documentation.svg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   SVG
                 </a>
-                <span class="text-gray-400">•</span>
+                <span class="text-muted">•</span>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/examples/github/sample-readme-header-documentation.png"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   PNG
                 </a>
@@ -509,18 +511,18 @@
             </div>
           </div>
 
-          <div class="bg-aqua/10 p-6 rounded-lg border border-aqua/20">
-            <h3 class="font-heading text-lg font-bold text-navy mb-4">
+          <div class="pop-note">
+            <h3 class="font-heading text-lg font-extrabold text-body mb-4">
               Eigene Banner generieren
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               Du kannst eigene README Header Banner mit dem folgenden Befehl
               generieren:
             </p>
-            <div class="bg-gray-900 p-4 rounded-lg mb-4">
+            <div class="pop-pre mb-4">
               <pre class="text-white font-mono text-sm overflow-x-auto"><code>pnpm generate:readme-header:samples</code></pre>
             </div>
-            <p class="font-body text-sm text-gray-600">
+            <p class="font-body text-sm text-muted">
               Das Script generiert Beispiel-Banner für verschiedene
               Repository-Typen. Du kannst das Script anpassen, um eigene Titel
               und Designs zu erstellen.
@@ -530,16 +532,16 @@
       </section>
 
       <!-- README Template Section -->
-      <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-surface">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             README Template
           </h2>
 
           <div class="prose max-w-none mb-8">
-            <p class="font-body text-lg text-gray-700 mb-6">
+            <p class="font-body text-lg text-muted mb-6">
               Das README Template bietet eine Standard-Struktur für README.md
               Dateien in kieks.me Repositories. Es enthält alle wichtigen
               Sektionen und einen Footer mit Branding.
@@ -547,10 +549,10 @@
           </div>
 
           <div class="card-aqua mb-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Template-Struktur
             </h3>
-            <ul class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4">
+            <ul class="font-body text-muted space-y-2 list-disc list-inside mb-4">
               <li>Header mit Logo und Branding</li>
               <li>Projekt-Titel und Beschreibung</li>
               <li>Badges (Version, License, etc.)</li>
@@ -563,16 +565,16 @@
           </div>
 
           <div class="card-aqua">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Verwendung
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               Das Template befindet sich unter:
             </p>
-            <div class="bg-gray-900 p-4 rounded-lg mb-4">
+            <div class="pop-pre mb-4">
               <pre class="text-white font-mono text-sm overflow-x-auto"><code>assets/templates/README_TEMPLATE.md</code></pre>
             </div>
-            <p class="font-body text-gray-700">
+            <p class="font-body text-muted">
               Kopiere das Template in dein Repository und ersetze die
               Platzhalter-Variablen (z.B. {{REPO_NAME}}, {{DESCRIPTION}}) mit
               deinen spezifischen Informationen.
@@ -582,16 +584,16 @@
       </section>
 
       <!-- Social Preview Section -->
-      <section class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-page">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             Social Preview
           </h2>
 
           <div class="prose max-w-none mb-8">
-            <p class="font-body text-lg text-gray-700 mb-6">
+            <p class="font-body text-lg text-muted mb-6">
               Das Social Preview Image wird von GitHub verwendet, um eine
               Vorschau des Repositories in Social Media Posts und auf anderen
               Plattformen anzuzeigen.
@@ -601,17 +603,17 @@
           <!-- Example Social Preview Image -->
           <div class="mb-8">
             <div class="card-aqua">
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 Beispiel
               </h3>
               <div class="mb-4">
                 <img
                   src="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/.github/social-preview.png"
                   alt="Social Preview Beispiel"
-                  class="w-full rounded-lg border border-gray-200"
+                  class="w-full pop-frame"
                   onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
                 />
-                <div style="display: none;" class="text-sm text-gray-500 italic">
+                <div style="display: none;" class="text-sm text-muted italic">
                   Social Preview wird generiert...
                 </div>
               </div>
@@ -619,15 +621,15 @@
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/.github/social-preview.svg"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   SVG
                 </a>
-                <span class="text-gray-400"> • </span>
+                <span class="text-muted"> • </span>
                 <a
                   href="https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/.github/social-preview.png"
                   target="_blank"
-                  class="text-aqua hover:underline text-sm"
+                  class="pop-link text-sm"
                 >
                   PNG
                 </a>
@@ -636,23 +638,23 @@
           </div>
 
           <div class="card-aqua mb-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Setup
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               Um das Social Preview Image zu verwenden:
             </p>
-            <ol class="font-body text-gray-700 space-y-2 list-decimal list-inside mb-4">
+            <ol class="font-body text-muted space-y-2 list-decimal list-inside mb-4">
               <li>
                 Kopiere die Datei
-                <code class="bg-gray-200 px-2 py-1 rounded"
+                <code class="pop-code"
                   >.github/social-preview.png</code
                 >
                 in dein Repository
               </li>
               <li>
                 Stelle sicher, dass die Datei im
-                <code class="bg-gray-200 px-2 py-1 rounded">.github</code>
+                <code class="pop-code">.github</code>
                 Verzeichnis liegt
               </li>
               <li>
@@ -663,10 +665,10 @@
           </div>
 
           <div class="card-aqua">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Spezifikationen
             </h3>
-            <ul class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4">
+            <ul class="font-body text-muted space-y-2 list-disc list-inside mb-4">
               <li>Abmessungen: 1280x640px (empfohlen für beste Darstellung)</li>
               <li>Minimum: 640x320px</li>
               <li>Format: PNG oder SVG</li>
@@ -674,7 +676,7 @@
               <li>Hintergrund: Navy (#1E2A45)</li>
               <li>Logo: kieks.me horizontal (Aqua)</li>
             </ul>
-            <p class="font-body text-sm text-gray-600 mt-4">
+            <p class="font-body text-sm text-muted mt-4">
               <strong>Hinweis:</strong> Wichtige Inhalte sollten innerhalb der
               40pt Safe Area bleiben, um sicherzustellen, dass nichts
               abgeschnitten wird.
@@ -684,16 +686,16 @@
       </section>
 
       <!-- Documentation Section -->
-      <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-surface">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             Dokumentation
           </h2>
 
           <div class="prose max-w-none mb-8">
-            <p class="font-body text-lg text-gray-700 mb-6">
+            <p class="font-body text-lg text-muted mb-6">
               Detaillierte Anleitungen und Dokumentationen für alle GitHub
               Assets findest du in den folgenden Dateien:
             </p>
@@ -703,12 +705,12 @@
             <a
               href="https://github.com/kieksme/kieks.me.cicd/blob/main/assets/README_HEADER_USAGE.md"
               target="_blank"
-              class="card-aqua hover:shadow-lg transition-shadow border-2 border-transparent hover:border-aqua"
+              class="card-aqua"
             >
-              <h3 class="font-heading text-lg font-bold text-navy mb-2">
+              <h3 class="font-heading text-lg font-extrabold text-body mb-2">
                 README Header
               </h3>
-              <p class="font-body text-sm text-gray-600">
+              <p class="font-body text-sm text-muted">
                 Detaillierte Anleitung zur Verwendung des README Headers
               </p>
             </a>
@@ -716,12 +718,12 @@
             <a
               href="https://github.com/kieksme/kieks.me.cicd/blob/main/assets/templates/README_TEMPLATE_USAGE.md"
               target="_blank"
-              class="card-aqua hover:shadow-lg transition-shadow border-2 border-transparent hover:border-fuchsia"
+              class="card-aqua"
             >
-              <h3 class="font-heading text-lg font-bold text-navy mb-2">
+              <h3 class="font-heading text-lg font-extrabold text-body mb-2">
                 README Template
               </h3>
-              <p class="font-body text-sm text-gray-600">
+              <p class="font-body text-sm text-muted">
                 Anleitung zur Verwendung und Anpassung des Templates
               </p>
             </a>
@@ -729,12 +731,12 @@
             <a
               href="https://github.com/kieksme/kieks.me.cicd/blob/main/assets/SOCIAL_PREVIEW_USAGE.md"
               target="_blank"
-              class="card-aqua hover:shadow-lg transition-shadow border-2 border-transparent hover:border-aqua"
+              class="card-aqua"
             >
-              <h3 class="font-heading text-lg font-bold text-navy mb-2">
+              <h3 class="font-heading text-lg font-extrabold text-body mb-2">
                 Social Preview
               </h3>
-              <p class="font-body text-sm text-gray-600">
+              <p class="font-body text-sm text-muted">
                 Setup-Anleitung für Social Preview Images
               </p>
             </a>
@@ -747,17 +749,6 @@
 
     <!-- include: footer -->
 
-    <script>
-      // Mobile menu toggle
-      const mobileMenuToggle = document.getElementById("mobile-menu-toggle");
-      const mobileMenu = document.getElementById("mobile-menu");
-
-      if (mobileMenuToggle && mobileMenu) {
-        mobileMenuToggle.addEventListener("click", () => {
-          mobileMenu.classList.toggle("open");
-        });
-      }
-    </script>
     <!-- include: analytics -->
   </body>
 </html>

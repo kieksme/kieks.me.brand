@@ -103,7 +103,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&family=Source+Sans+3:wght@400;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700;800;900&family=Source+Sans+3:wght@400;600&display=swap"
       rel="stylesheet"
     />
 
@@ -123,12 +123,7 @@
     <script type="module" src="../main.js"></script>
 
     <style>
-      /* Code block styling */
       pre[class*="language-"] {
-        background: #1e2a45 !important;
-        border-radius: 0.5rem;
-        padding: 1.5rem;
-        overflow-x: auto;
         margin: 1.5rem 0;
       }
 
@@ -148,8 +143,7 @@
 
       .live-demo {
         background: white;
-        border: 2px solid #e5e7eb;
-        border-radius: 0.5rem;
+        border: 3px solid var(--ink);
         padding: 2rem;
         margin-bottom: 1.5rem;
       }
@@ -164,10 +158,12 @@
       role="banner"
       class="hero-section"
     >
-      <div class="max-w-6xl mx-auto relative z-10">
+      <div class="container-pop relative z-10">
+        <p class="pop-sticker mb-6">implementations</p>
+
         <!-- Title -->
         <h1
-          class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-4"
+          class="pop-heading pop-heading-xl mb-4"
         >
           Web Applications
         </h1>
@@ -191,16 +187,16 @@
 
     <main role="main">
       <!-- Setup Section -->
-      <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-surface">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             Setup & Installation
           </h2>
 
           <div class="prose max-w-none mb-8">
-            <p class="font-body text-lg text-gray-700 mb-6">
+            <p class="font-body text-lg text-muted mb-6">
               Diese Anleitung zeigt, wie du Tailwind CSS und Vite in deinem
               Projekt verwendest, um moderne Webanwendungen mit den kieks.me
               Brand-Farben zu erstellen.
@@ -209,10 +205,10 @@
 
           <div class="grid md:grid-cols-2 gap-8 mb-12">
             <div class="card">
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 Installation
               </h3>
-              <p class="font-body text-gray-700 mb-4">
+              <p class="font-body text-muted mb-4">
                 Installiere die benötigten Dependencies mit pnpm:
               </p>
               <div class="code-example">
@@ -223,12 +219,12 @@
             </div>
 
             <div class="card">
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 Vite Konfiguration
               </h3>
-              <p class="font-body text-gray-700 mb-4">
+              <p class="font-body text-muted mb-4">
                 Erstelle eine
-                <code class="bg-gray-200 px-2 py-1 rounded"
+                <code class="pop-code"
                   >vite.config.js</code
                 >
                 Datei:
@@ -247,10 +243,10 @@ export default defineConfig({
           </div>
 
           <div class="card mb-8">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               CSS Setup
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               Importiere Tailwind CSS in deiner Haupt-CSS-Datei:
             </p>
             <div class="code-example">
@@ -268,21 +264,21 @@ export default defineConfig({
       </section>
 
       <!-- Usage Guidelines Section -->
-      <section class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-page">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             Verwendungshinweise
           </h2>
 
           <div class="grid md:grid-cols-2 gap-8 mb-8">
             <div class="card-aqua">
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 Tailwind CSS
               </h3>
               <ul
-                class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+                class="font-body text-muted space-y-2 list-disc list-inside mb-4"
               >
                 <li>
                   Utility-First-Ansatz: Verwende Utility-Klassen direkt im HTML
@@ -302,15 +298,15 @@ export default defineConfig({
             </div>
 
             <div class="card-aqua">
-              <h3 class="font-heading text-xl font-bold text-navy mb-4">
+              <h3 class="font-heading text-xl font-extrabold text-body mb-4">
                 Vite
               </h3>
               <ul
-                class="font-body text-gray-700 space-y-2 list-disc list-inside mb-4"
+                class="font-body text-muted space-y-2 list-disc list-inside mb-4"
               >
                 <li>
                   Dev-Server:
-                  <code class="bg-gray-200 px-2 py-1 rounded">pnpm dev</code>
+                  <code class="pop-code">pnpm dev</code>
                   startet den Development-Server
                 </li>
                 <li>
@@ -319,7 +315,7 @@ export default defineConfig({
                 </li>
                 <li>
                   Build:
-                  <code class="bg-gray-200 px-2 py-1 rounded">pnpm build</code>
+                  <code class="pop-code">pnpm build</code>
                   erstellt optimierte Production-Builds
                 </li>
                 <li>
@@ -330,10 +326,10 @@ export default defineConfig({
           </div>
 
           <div class="card-aqua">
-            <h3 class="font-heading text-xl font-bold text-navy mb-4">
+            <h3 class="font-heading text-xl font-extrabold text-body mb-4">
               Brand-Farben in Tailwind
             </h3>
-            <p class="font-body text-gray-700 mb-4">
+            <p class="font-body text-muted mb-4">
               Die Brand-Farben sind bereits als CSS-Variablen definiert und
               können über Custom-Klassen verwendet werden:
             </p>
@@ -354,27 +350,27 @@ export default defineConfig({
       </section>
 
       <!-- Button Examples Section -->
-      <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-surface">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             Button Komponenten
           </h2>
-          <p class="font-body text-lg text-gray-700 mb-12">
+          <p class="font-body text-lg text-muted mb-12">
             Beispiel-Implementierungen für Buttons in verschiedenen Varianten
             mit den kieks.me Brand-Farben.
           </p>
 
           <!-- Primary Button -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Primary Button (Aqua)
             </h3>
 
             <div class="live-demo">
               <button
-                class="bg-aqua text-navy px-6 py-3 rounded-lg font-heading font-bold hover:bg-opacity-90 transition-colors"
+                class="bg-aqua text-navy px-6 py-4 border-[3px] border-navy font-heading font-extrabold text-xl leading-none cursor-pointer transition-transform hover:-translate-0.5 shadow-[6px_6px_0_0_var(--color-fuchsia)]"
               >
                 Primary Button
               </button>
@@ -383,7 +379,7 @@ export default defineConfig({
             <div class="code-example">
               <pre
                 class="language-html"
-              ><code>&lt;button class="bg-aqua text-navy px-6 py-3 rounded-lg font-heading font-bold hover:bg-opacity-90 transition-colors"&gt;
+              ><code>&lt;button class="bg-aqua text-navy px-6 py-4 border-[3px] border-navy font-heading font-extrabold text-xl leading-none cursor-pointer transition-transform hover:-translate-0.5 shadow-[6px_6px_0_0_var(--color-fuchsia)]"&gt;
   Primary Button
 &lt;/button&gt;</code></pre>
             </div>
@@ -391,13 +387,13 @@ export default defineConfig({
 
           <!-- Secondary Button -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Secondary Button (Navy)
             </h3>
 
             <div class="live-demo">
               <button
-                class="bg-navy text-white px-6 py-3 rounded-lg font-heading font-bold hover:bg-navy-400 transition-colors"
+                class="bg-navy text-white px-6 py-4 border-[3px] border-navy font-heading font-extrabold text-xl leading-none cursor-pointer transition-transform hover:-translate-0.5 shadow-[6px_6px_0_0_var(--color-aqua)]"
               >
                 Secondary Button
               </button>
@@ -406,7 +402,7 @@ export default defineConfig({
             <div class="code-example">
               <pre
                 class="language-html"
-              ><code>&lt;button class="bg-navy text-white px-6 py-3 rounded-lg font-heading font-bold hover:bg-navy-400 transition-colors"&gt;
+              ><code>&lt;button class="bg-navy text-white px-6 py-4 border-[3px] border-navy font-heading font-extrabold text-xl leading-none cursor-pointer transition-transform hover:-translate-0.5 shadow-[6px_6px_0_0_var(--color-aqua)]"&gt;
   Secondary Button
 &lt;/button&gt;</code></pre>
             </div>
@@ -414,13 +410,13 @@ export default defineConfig({
 
           <!-- Tertiary Button -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Tertiary Button (Fuchsia)
             </h3>
 
             <div class="live-demo">
               <button
-                class="bg-fuchsia text-white px-6 py-3 rounded-lg font-heading font-bold hover:bg-fuchsia-600 transition-colors"
+                class="bg-fuchsia text-navy px-6 py-4 border-[3px] border-navy font-heading font-extrabold text-xl leading-none cursor-pointer transition-transform hover:-translate-0.5 shadow-[6px_6px_0_0_var(--color-aqua)]"
               >
                 Tertiary Button
               </button>
@@ -429,7 +425,7 @@ export default defineConfig({
             <div class="code-example">
               <pre
                 class="language-html"
-              ><code>&lt;button class="bg-fuchsia text-white px-6 py-3 rounded-lg font-heading font-bold hover:bg-fuchsia-600 transition-colors"&gt;
+              ><code>&lt;button class="bg-fuchsia text-navy px-6 py-4 border-[3px] border-navy font-heading font-extrabold text-xl leading-none cursor-pointer transition-transform hover:-translate-0.5 shadow-[6px_6px_0_0_var(--color-aqua)]"&gt;
   Tertiary Button
 &lt;/button&gt;</code></pre>
             </div>
@@ -437,24 +433,24 @@ export default defineConfig({
 
           <!-- Button Group -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Button Gruppe
             </h3>
 
             <div class="live-demo">
-              <div class="flex gap-4">
+              <div class="flex flex-wrap gap-4">
                 <button
-                  class="bg-aqua text-navy px-6 py-3 rounded-lg font-heading font-bold hover:bg-opacity-90 transition-colors"
+                  class="bg-aqua text-navy px-6 py-4 border-[3px] border-navy font-heading font-extrabold text-xl leading-none cursor-pointer transition-transform hover:-translate-0.5 shadow-[6px_6px_0_0_var(--color-fuchsia)]"
                 >
                   Primary
                 </button>
                 <button
-                  class="bg-navy text-white px-6 py-3 rounded-lg font-heading font-bold hover:bg-navy-400 transition-colors"
+                  class="bg-navy text-white px-6 py-4 border-[3px] border-navy font-heading font-extrabold text-xl leading-none cursor-pointer transition-transform hover:-translate-0.5 shadow-[6px_6px_0_0_var(--color-aqua)]"
                 >
                   Secondary
                 </button>
                 <button
-                  class="bg-fuchsia text-white px-6 py-3 rounded-lg font-heading font-bold hover:bg-fuchsia-600 transition-colors"
+                  class="bg-fuchsia text-navy px-6 py-4 border-[3px] border-navy font-heading font-extrabold text-xl leading-none cursor-pointer transition-transform hover:-translate-0.5 shadow-[6px_6px_0_0_var(--color-aqua)]"
                 >
                   Tertiary
                 </button>
@@ -462,14 +458,14 @@ export default defineConfig({
             </div>
 
             <div class="code-example">
-              <pre class="language-html"><code>&lt;div class="flex gap-4"&gt;
-  &lt;button class="bg-aqua text-navy px-6 py-3 rounded-lg font-heading font-bold hover:bg-opacity-90 transition-colors"&gt;
+              <pre class="language-html"><code>&lt;div class="flex flex-wrap gap-4"&gt;
+  &lt;button class="bg-aqua text-navy px-6 py-4 border-[3px] border-navy font-heading font-extrabold text-xl leading-none cursor-pointer transition-transform hover:-translate-0.5 shadow-[6px_6px_0_0_var(--color-fuchsia)]"&gt;
     Primary
   &lt;/button&gt;
-  &lt;button class="bg-navy text-white px-6 py-3 rounded-lg font-heading font-bold hover:bg-navy-400 transition-colors"&gt;
+  &lt;button class="bg-navy text-white px-6 py-4 border-[3px] border-navy font-heading font-extrabold text-xl leading-none cursor-pointer transition-transform hover:-translate-0.5 shadow-[6px_6px_0_0_var(--color-aqua)]"&gt;
     Secondary
   &lt;/button&gt;
-  &lt;button class="bg-fuchsia text-white px-6 py-3 rounded-lg font-heading font-bold hover:bg-fuchsia-600 transition-colors"&gt;
+  &lt;button class="bg-fuchsia text-navy px-6 py-4 border-[3px] border-navy font-heading font-extrabold text-xl leading-none cursor-pointer transition-transform hover:-translate-0.5 shadow-[6px_6px_0_0_var(--color-aqua)]"&gt;
     Tertiary
   &lt;/button&gt;
 &lt;/div&gt;</code></pre>
@@ -479,30 +475,30 @@ export default defineConfig({
       </section>
 
       <!-- Card Examples Section -->
-      <section class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
+      <section class="section section-page">
+        <div class="container-pop">
           <h2
-            class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8"
+            class="pop-heading mb-8"
           >
             Card Komponenten
           </h2>
-          <p class="font-body text-lg text-gray-700 mb-12">
+          <p class="font-body text-lg text-muted mb-12">
             Beispiel-Implementierungen für Cards mit verschiedenen Stilen und
             Brand-Farben.
           </p>
 
           <!-- Standard Card -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Standard Card
             </h3>
 
             <div class="live-demo">
               <div class="card-aqua">
-                <h4 class="font-heading text-xl font-bold text-navy mb-2">
+                <h4 class="font-heading text-xl font-extrabold text-body mb-2">
                   Card Titel
                 </h4>
-                <p class="font-body text-gray-700">
+                <p class="font-body text-muted">
                   Dies ist eine Standard-Card mit Shadow-Effekt. Perfekt für
                   Content-Bereiche und Informationsblöcke.
                 </p>
@@ -523,7 +519,7 @@ export default defineConfig({
 
           <!-- Card with Hover -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Card mit Hover-Effekt
             </h3>
 
@@ -531,10 +527,10 @@ export default defineConfig({
               <div
                 class="card-aqua cursor-pointer"
               >
-                <h4 class="font-heading text-xl font-bold text-navy mb-2">
+                <h4 class="font-heading text-xl font-extrabold text-body mb-2">
                   Interaktive Card
                 </h4>
-                <p class="font-body text-gray-700">
+                <p class="font-body text-muted">
                   Diese Card hat einen Hover-Effekt mit erhöhtem Shadow und
                   Aqua-Border. Ideal für klickbare Elemente.
                 </p>
@@ -555,13 +551,13 @@ export default defineConfig({
 
           <!-- Card with Brand Colors -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Card mit Brand-Farben
             </h3>
 
             <div class="live-demo">
-              <div class="bg-navy text-white p-6 rounded-lg">
-                <h4 class="font-heading text-xl font-bold text-aqua mb-2">
+              <div class="bg-navy text-white p-6 border-[3px] border-navy shadow-[8px_8px_0_0_var(--color-aqua)]">
+                <h4 class="font-heading text-xl font-extrabold text-aqua mb-2">
                   Brand Card
                 </h4>
                 <p class="font-body text-gray-300">
@@ -574,7 +570,7 @@ export default defineConfig({
             <div class="code-example">
               <pre
                 class="language-html"
-              ><code>&lt;div class="bg-navy text-white p-6 rounded-lg"&gt;
+              ><code>&lt;div class="bg-navy text-white p-6 border-[3px] border-navy shadow-[8px_8px_0_0_var(--color-aqua)]"&gt;
   &lt;h4 class="font-heading text-xl font-bold text-aqua mb-2"&gt;Brand Card&lt;/h4&gt;
   &lt;p class="font-body text-gray-300"&gt;
     Diese Card verwendet die Navy-Brand-Farbe.
@@ -585,7 +581,7 @@ export default defineConfig({
 
           <!-- Card Grid -->
           <div class="mb-12">
-            <h3 class="font-heading text-2xl font-bold text-navy mb-6">
+            <h3 class="font-heading text-2xl font-extrabold text-body mb-6">
               Card Grid
             </h3>
 
@@ -594,39 +590,39 @@ export default defineConfig({
                 <div
                   class="card-aqua"
                 >
-                  <i class="ti ti-palette text-4xl text-aqua-700 mb-4 block text-center"></i>
+                  <i class="ti ti-palette pop-icon pop-icon-block mb-4 mx-auto"></i>
                   <h4
-                    class="font-heading text-lg font-bold text-navy mb-2 text-center"
+                    class="font-heading text-lg font-extrabold text-body mb-2 text-center"
                   >
                     Design
                   </h4>
-                  <p class="font-body text-gray-600 text-center text-sm">
+                  <p class="font-body text-muted text-center text-sm">
                     Brand-konformes Design
                   </p>
                 </div>
                 <div
                   class="card-aqua"
                 >
-                  <i class="ti ti-bolt text-4xl text-aqua-700 mb-4 block text-center"></i>
+                  <i class="ti ti-bolt pop-icon pop-icon-block mb-4 mx-auto"></i>
                   <h4
-                    class="font-heading text-lg font-bold text-navy mb-2 text-center"
+                    class="font-heading text-lg font-extrabold text-body mb-2 text-center"
                   >
                     Performance
                   </h4>
-                  <p class="font-body text-gray-600 text-center text-sm">
+                  <p class="font-body text-muted text-center text-sm">
                     Optimierte Ladezeiten
                   </p>
                 </div>
                 <div
                   class="card-aqua"
                 >
-                  <i class="ti ti-tools text-4xl text-aqua-700 mb-4 block text-center"></i>
+                  <i class="ti ti-tools pop-icon pop-icon-block mb-4 mx-auto"></i>
                   <h4
-                    class="font-heading text-lg font-bold text-navy mb-2 text-center"
+                    class="font-heading text-lg font-extrabold text-body mb-2 text-center"
                   >
                     Tools
                   </h4>
-                  <p class="font-body text-gray-600 text-center text-sm">
+                  <p class="font-body text-muted text-center text-sm">
                     Moderne Entwicklung
                   </p>
                 </div>
@@ -654,17 +650,6 @@ export default defineConfig({
 
     <!-- include: footer -->
 
-    <script>
-      // Mobile menu toggle
-      const mobileMenuToggle = document.getElementById("mobile-menu-toggle");
-      const mobileMenu = document.getElementById("mobile-menu");
-
-      if (mobileMenuToggle && mobileMenu) {
-        mobileMenuToggle.addEventListener("click", () => {
-          mobileMenu.classList.toggle("open");
-        });
-      }
-    </script>
     <!-- include: analytics -->
   </body>
 </html>

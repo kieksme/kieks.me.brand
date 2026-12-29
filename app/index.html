@@ -97,7 +97,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700;800;900&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
     
     <!-- Marked.js for Markdown rendering -->
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
@@ -113,10 +113,12 @@
     <!-- include: navigation -->
     
     <!-- Hero Section -->
-    <header role="banner" class="hero-section hero-section-on-gray">
-        <div class="max-w-6xl mx-auto relative z-10">
+    <header role="banner" class="hero-section hero-section-on-page">
+        <div class="container-pop relative z-10">
+            <p class="pop-sticker mb-6">brand</p>
+
             <!-- Title -->
-            <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
+            <h1 class="pop-heading pop-heading-xl mb-4">
                 Corporate Identity<br>
                 & Corporate Design
             </h1>
@@ -142,14 +144,14 @@
 
     <main role="main">
     <!-- About Section -->
-    <section class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-6">About This Repository</h2>
+    <section class="section section-page">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-6">About This Repository</h2>
             <div class="prose max-w-none">
-                <p class="font-body text-lg text-gray-700 mb-4">
+                <p class="font-body text-lg text-muted mb-4">
                     This repository serves as the central source of truth for all Corporate Identity (CI) and Corporate Design (CD) materials for kieks.me GbR. It contains brand assets, guidelines, templates, and resources to ensure consistent brand representation across all company communications and materials.
                 </p>
-                <p class="font-body text-lg text-gray-700">
+                <p class="font-body text-lg text-muted">
                     All company members are allowed and encouraged to use these materials within the company context. Use logos, colors, fonts, and templates for company projects, reference brand guidelines for consistent communications, and download assets for internal and external company materials.
                 </p>
             </div>
@@ -157,12 +159,12 @@
     </section>
 
     <!-- Latest Release Section -->
-    <section id="latest-release" class="py-16 px-4 bg-navy text-white">
-        <div class="max-w-6xl mx-auto">
-            <div class="flex items-center justify-center gap-4 mb-8">
-                <h2 class="font-heading text-3xl md:text-4xl font-bold text-center">Latest Release</h2>
+    <section id="latest-release" class="section section-navy">
+        <div class="container-pop">
+            <div class="flex items-center gap-4 mb-8">
+                <h2 class="pop-heading">Latest Release</h2>
                 <button id="release-toggle" 
-                        class="bg-aqua text-navy p-2 rounded-lg hover:bg-opacity-90 transition-colors"
+                        class="btn btn-primary btn-icon"
                         aria-label="Toggle release information"
                         aria-expanded="false">
                     <svg id="release-toggle-icon" class="w-6 h-6 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -170,13 +172,13 @@
                     </svg>
                 </button>
             </div>
-            <div id="release-buttons" class="flex flex-col sm:flex-row gap-4 justify-center mb-6">
+            <div id="release-buttons" class="flex flex-col sm:flex-row gap-4 mb-6">
                 <div class="animate-pulse">
-                    <p class="font-body text-lg text-center">Loading release information...</p>
+                    <p class="font-body text-lg">Loading release information...</p>
                 </div>
             </div>
             <div id="release-info" class="text-left release-content hidden">
-                <div class="bg-white/10 backdrop-blur-sm rounded-lg p-8 max-w-4xl mx-auto">
+                <div class="pop-panel max-w-4xl">
                     <div class="animate-pulse">
                         <p class="font-body text-lg">Loading release notes...</p>
                     </div>
@@ -186,90 +188,90 @@
     </section>
 
     <!-- Brand Assets Section -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8 text-center">Brand Assets</h2>
+    <section class="section section-surface">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Brand Assets</h2>
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
                 <!-- Logos Card -->
                 <a href="fundamentals/logos.html" 
-                   class="card-aqua group !no-underline">
+                   class="card-aqua group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-photo text-3xl text-aqua-700 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-photo pop-icon"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Logos</h3>
-                            <p class="font-body text-sm text-gray-600">Alle Logo-Varianten.</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Logos</h3>
+                            <p class="font-body text-sm text-muted">Alle Logo-Varianten.</p>
                         </div>
                     </div>
                 </a>
                 
                 <!-- Colors Card -->
                 <a href="fundamentals/colors.html" 
-                   class="card-fuchsia group !no-underline">
+                   class="card-fuchsia group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-palette text-3xl text-fuchsia-600 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-palette pop-icon pop-icon-fuchsia"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Colors</h3>
-                            <p class="font-body text-sm text-gray-600">Farbpalette & Werte.</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Colors</h3>
+                            <p class="font-body text-sm text-muted">Farbpalette & Werte.</p>
                         </div>
                     </div>
                 </a>
                 
                 <!-- Fonts Card -->
                 <a href="fundamentals/fonts.html" 
-                   class="card-aqua group !no-underline">
+                   class="card-aqua group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-typography text-3xl text-aqua-700 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-typography pop-icon"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Fonts</h3>
-                            <p class="font-body text-sm text-gray-600">Schriftarten & Typografie.</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Fonts</h3>
+                            <p class="font-body text-sm text-muted">Schriftarten & Typografie.</p>
                         </div>
                     </div>
                 </a>
                 
                 <!-- Templates Card -->
                 <a href="implementations/index.html" 
-                   class="card-fuchsia group !no-underline">
+                   class="card-fuchsia group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-file-template text-3xl text-fuchsia-600 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-template pop-icon pop-icon-fuchsia"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Templates</h3>
-                            <p class="font-body text-sm text-gray-600">Vorlagen & Präsentationen.</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Templates</h3>
+                            <p class="font-body text-sm text-muted">Vorlagen & Präsentationen.</p>
                         </div>
                     </div>
                 </a>
                 
                 <!-- Guidelines Card -->
                 <a href="fundamentals/guidelines.html" 
-                   class="card-aqua group !no-underline">
+                   class="card-aqua group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-book text-3xl text-aqua-700 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-book pop-icon"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Guidelines</h3>
-                            <p class="font-body text-sm text-gray-600">Design-Richtlinien.</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Guidelines</h3>
+                            <p class="font-body text-sm text-muted">Design-Richtlinien.</p>
                         </div>
                     </div>
                 </a>
                 
                 <!-- Downloads Card -->
                 <a href="#quick-access" 
-                   class="card-fuchsia group !no-underline">
+                   class="card-fuchsia group">
                     <div class="flex items-start gap-4">
                         <div class="flex-shrink-0">
-                            <i class="ti ti-download text-3xl text-fuchsia-600 group-hover:scale-110 transition-transform"></i>
+                            <i class="ti ti-download pop-icon pop-icon-fuchsia"></i>
                         </div>
                         <div class="flex-1">
-                            <h3 class="font-heading text-xl font-bold text-navy mb-1">Downloads</h3>
-                            <p class="font-body text-sm text-gray-600">Schnelle Downloads.</p>
+                            <h3 class="font-heading text-xl font-extrabold text-body mb-1">Downloads</h3>
+                            <p class="font-body text-sm text-muted">Schnelle Downloads.</p>
                         </div>
                     </div>
                 </a>
@@ -278,12 +280,12 @@
     </section>
 
     <!-- Quick Access Section -->
-    <section id="quick-access" class="py-16 px-4 bg-gray-50">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-8 text-center">Schnellzugriff</h2>
+    <section id="quick-access" class="section section-page">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-8">Schnellzugriff</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                 <button id="download-full-package" 
-                        class="bg-aqua text-navy px-6 py-4 rounded-lg font-heading font-bold hover:bg-opacity-90 transition-colors text-center flex items-center justify-center gap-2">
+                        class="btn btn-primary gap-2">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"></path>
                     </svg>
@@ -291,17 +293,17 @@
                 </button>
                 <a id="download-logos" 
                    href="fundamentals/logos.html" 
-                   class="bg-white text-navy px-6 py-4 rounded-lg font-heading font-bold hover:bg-gray-100 transition-colors text-center border-2 border-navy">
+                   class="btn btn-secondary">
                     Nur Logos
                 </a>
                 <a id="download-colors" 
                    href="fundamentals/colors.html" 
-                   class="bg-white text-navy px-6 py-4 rounded-lg font-heading font-bold hover:bg-gray-100 transition-colors text-center border-2 border-navy">
+                   class="btn btn-secondary">
                     Nur Farben
                 </a>
                 <a id="download-fonts" 
                    href="fundamentals/fonts.html" 
-                   class="bg-white text-navy px-6 py-4 rounded-lg font-heading font-bold hover:bg-gray-100 transition-colors text-center border-2 border-navy">
+                   class="btn btn-secondary">
                     Nur Fonts
                 </a>
             </div>
@@ -309,15 +311,15 @@
     </section>
 
     <!-- Usage Guidelines Section -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-6xl mx-auto">
-            <h2 class="font-heading text-3xl md:text-4xl font-bold text-navy mb-12 text-center">Nutzungshinweise</h2>
+    <section class="section section-surface">
+        <div class="container-pop">
+            <h2 class="pop-heading mb-12">Nutzungshinweise</h2>
             <div class="grid md:grid-cols-3 gap-8">
                 <!-- For Developers -->
                 <div class="card">
-                    <i class="ti ti-code text-4xl text-aqua-700 mb-4 block"></i>
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">For Developers</h3>
-                    <ul class="font-body text-gray-700 space-y-2">
+                    <i class="ti ti-code pop-icon pop-icon-block mb-4"></i>
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">For Developers</h3>
+                    <ul class="font-body text-muted space-y-2">
                         <li>• Clone Repository</li>
                         <li>• Integration in Projekte</li>
                         <li>• CSS Variables nutzen</li>
@@ -327,9 +329,9 @@
                 
                 <!-- For Designers -->
                 <div class="card">
-                    <i class="ti ti-palette text-4xl text-fuchsia-600 mb-4 block"></i>
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">For Designers</h3>
-                    <ul class="font-body text-gray-700 space-y-2">
+                    <i class="ti ti-palette pop-icon pop-icon-fuchsia pop-icon-block mb-4"></i>
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">For Designers</h3>
+                    <ul class="font-body text-muted space-y-2">
                         <li>• SVG Assets downloaden</li>
                         <li>• Farbwerte & Fonts nutzen</li>
                         <li>• Templates verwenden</li>
@@ -339,9 +341,9 @@
                 
                 <!-- For Marketing -->
                 <div class="card">
-                    <i class="ti ti-speakerphone text-4xl text-aqua-700 mb-4 block"></i>
-                    <h3 class="font-heading text-xl font-bold text-navy mb-4">For Marketing</h3>
-                    <ul class="font-body text-gray-700 space-y-2">
+                    <i class="ti ti-speakerphone pop-icon pop-icon-block mb-4"></i>
+                    <h3 class="font-heading text-xl font-extrabold text-body mb-4">For Marketing</h3>
+                    <ul class="font-body text-muted space-y-2">
                         <li>• Social Media Assets</li>
                         <li>• Logo Usage Guidelines</li>
                         <li>• Brand Assets für Kampagnen</li>
@@ -416,7 +418,7 @@
                 if (heroCtaButtons) {
                     heroCtaButtons.innerHTML = `
                         <a href="${zipAsset ? zipAsset.browser_download_url : release.html_url}" 
-                           class="hero-button px-8 py-4 rounded-lg font-heading font-bold hover:opacity-90 transition-opacity text-center flex items-center justify-center gap-2">
+                           class="btn btn-primary gap-2">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
                             </svg>
@@ -424,7 +426,7 @@
                             ${zipAsset ? `<span class="text-sm font-normal">(${(zipAsset.size / 1024 / 1024).toFixed(2)} MB)</span>` : ''}
                         </a>
                         <a href="${release.html_url}" 
-                           class="bg-white text-navy border-2 border-navy px-8 py-4 rounded-lg font-heading font-bold hover:bg-gray-100 transition-colors text-center flex items-center justify-center gap-2">
+                           class="btn btn-secondary gap-2">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path>
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
@@ -478,12 +480,12 @@
                 if (releaseButtons) {
                     releaseButtons.innerHTML = `
                         <a href="${release.html_url}" 
-                           class="bg-aqua text-navy px-6 py-3 rounded-lg font-heading font-bold hover:bg-opacity-90 transition-colors text-center">
+                           class="btn btn-primary">
                             View Release
                         </a>
                         ${zipAsset ? `
                             <a href="${zipAsset.browser_download_url}" 
-                               class="bg-fuchsia text-white px-6 py-3 rounded-lg font-heading font-bold hover:bg-fuchsia-600 transition-colors text-center">
+                               class="btn btn-secondary btn-shadow-aqua">
                                 Download ZIP (${(zipAsset.size / 1024 / 1024).toFixed(2)} MB)
                             </a>
                         ` : ''}
@@ -493,7 +495,7 @@
                 // Update release notes (collapsible)
                 if (releaseInfo) {
                     releaseInfo.innerHTML = `
-                        <div class="bg-white/10 backdrop-blur-sm rounded-lg p-8 max-w-4xl mx-auto">
+                        <div class="pop-panel max-w-4xl">
                             ${markdownHtml ? `<div class="font-body text-base markdown-content max-w-none">${markdownHtml}</div>` : '<p class="font-body text-base">No release notes available.</p>'}
                         </div>
                     `;
@@ -517,11 +519,11 @@
                 if (heroCtaButtons) {
                     heroCtaButtons.innerHTML = `
                         <a href="https://github.com/kieksme/kieks.me.cicd/releases/latest" 
-                           class="hero-button px-8 py-4 rounded-lg font-heading font-bold hover:opacity-90 transition-opacity text-center">
+                           class="btn btn-primary">
                             Download ZIP
                         </a>
                         <a href="https://github.com/kieksme/kieks.me.cicd/releases" 
-                           class="bg-white text-navy border-2 border-navy px-8 py-4 rounded-lg font-heading font-bold hover:bg-gray-100 transition-colors text-center">
+                           class="btn btn-secondary">
                             View Release Notes
                         </a>
                     `;
@@ -532,7 +534,7 @@
                 if (releaseButtons) {
                     releaseButtons.innerHTML = `
                         <a href="https://github.com/kieksme/kieks.me.cicd/releases" 
-                           class="bg-aqua text-navy px-6 py-3 rounded-lg font-heading font-bold hover:bg-opacity-90 transition-colors text-center">
+                           class="btn btn-primary">
                             View All Releases
                         </a>
                     `;
@@ -541,7 +543,7 @@
                 // Update release notes (collapsible)
                 if (releaseInfo) {
                     releaseInfo.innerHTML = `
-                        <div class="bg-white/10 backdrop-blur-sm rounded-lg p-8 max-w-4xl mx-auto">
+                        <div class="pop-panel max-w-4xl">
                             <p class="font-body text-base">Unable to load release information.</p>
                         </div>
                     `;
@@ -566,15 +568,6 @@
             });
         }
         
-        // Mobile menu toggle
-        const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        if (mobileMenuToggle && mobileMenu) {
-            mobileMenuToggle.addEventListener('click', () => {
-                mobileMenu.classList.toggle('open');
-            });
-        }
     </script>
     <!-- include: analytics -->
 </body>
