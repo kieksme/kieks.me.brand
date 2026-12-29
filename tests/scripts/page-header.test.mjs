@@ -7,7 +7,13 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { HALFTONE_FILE, renderHalftone } from '../../scripts/generate-halftone.mjs';
+import {
+  BANNER_FILES,
+  HALFTONE_FILE,
+  renderBackgrounds,
+  renderHalftone,
+  updateBanner,
+} from '../../scripts/generate-halftone.mjs';
 
 const app = new URL('../../app/', import.meta.url);
 const read = (path) => readFileSync(new URL(path, app), 'utf8');
@@ -46,4 +52,28 @@ test('styles contain no decorative circles', () => {
 
 test('halftone.svg is up to date with its generator', () => {
   assert.equal(readFileSync(HALFTONE_FILE, 'utf8'), renderHalftone());
+});
+
+test('background images are up to date with their generator', () => {
+  const backgrounds = renderBackgrounds();
+  const dir = new URL('../../assets/backgrounds/', import.meta.url);
+  assert.deepEqual(
+    readdirSync(dir).sort(),
+    backgrounds.map(([file]) => file.pathname.split('/').pop()).sort()
+  );
+  for (const [file, svg] of backgrounds) assert.equal(readFileSync(file, 'utf8'), svg, file.pathname);
+});
+
+test('banners use the halftone pattern instead of decorative circles', () => {
+  const samples = new URL('../../examples/github/', import.meta.url);
+  const sampleFiles = readdirSync(samples)
+    .filter((file) => file.endsWith('.svg'))
+    .map((file) => new URL(file, samples));
+
+  for (const file of [...BANNER_FILES, ...sampleFiles]) {
+    const svg = readFileSync(file, 'utf8');
+    assert.match(svg, /<g id="halftone"/, file.pathname);
+    assert.equal(svg, updateBanner(svg), `${file.pathname}: run pnpm generate:halftone`);
+    assert.doesNotMatch(svg.replace(/<g id="halftone".*<\/g>/, ''), /<(circle|ellipse)/, file.pathname);
+  }
 });
