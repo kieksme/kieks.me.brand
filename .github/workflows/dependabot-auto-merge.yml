@@ -1,0 +1,28 @@
+name: Auto-merge Dependabot patch updates
+
+on: pull_request
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  auto-merge:
+    if: github.event.pull_request.user.login == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read the update
+        id: meta
+        uses: dependabot/fetch-metadata@v2
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      # Only the kieks.me UI packages, and only patch releases
+      - name: Enable auto-merge for a UI patch update
+        if: steps.meta.outputs.dependency-names != '' && steps.meta.outputs.update-type == 'version-update:semver-patch'
+        run: |
+          case "${{ steps.meta.outputs.dependency-names }}" in
+            @kieksme/*) gh pr merge --auto --squash "$PR_URL" ;;
+          esac
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
