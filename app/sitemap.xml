@@ -9,7 +9,7 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/assets/og-banners/index.svg</image:loc>
+      <image:loc>https://brand.kieks.me/og-banners/index.png</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/assets/logos/kieks.me-horizontal-aqua-dark.svg</image:loc>
@@ -26,7 +26,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/assets/og-banners/fundamentals.svg</image:loc>
+      <image:loc>https://brand.kieks.me/og-banners/fundamentals.png</image:loc>
     </image:image>
   </url>
   
@@ -37,7 +37,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/assets/og-banners/logos.svg</image:loc>
+      <image:loc>https://brand.kieks.me/og-banners/logos.png</image:loc>
     </image:image>
     <!-- Horizontal Logos - Aqua -->
     <image:image>
@@ -134,7 +134,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/assets/og-banners/colors.svg</image:loc>
+      <image:loc>https://brand.kieks.me/og-banners/colors.png</image:loc>
     </image:image>
     <!-- Color Swatches -->
     <image:image>
@@ -179,7 +179,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/assets/og-banners/fonts.svg</image:loc>
+      <image:loc>https://brand.kieks.me/og-banners/fonts.png</image:loc>
     </image:image>
   </url>
   
@@ -190,7 +190,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/assets/og-banners/fundamentals.svg</image:loc>
+      <image:loc>https://brand.kieks.me/og-banners/fundamentals.png</image:loc>
     </image:image>
   </url>
   
@@ -201,7 +201,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/assets/og-banners/implementations.svg</image:loc>
+      <image:loc>https://brand.kieks.me/og-banners/implementations.png</image:loc>
     </image:image>
   </url>
   
@@ -212,7 +212,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/assets/og-banners/business-cards.svg</image:loc>
+      <image:loc>https://brand.kieks.me/og-banners/business-cards.png</image:loc>
     </image:image>
   </url>
   
@@ -223,7 +223,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/assets/og-banners/implementations.svg</image:loc>
+      <image:loc>https://brand.kieks.me/og-banners/implementations.png</image:loc>
     </image:image>
   </url>
   
@@ -234,7 +234,7 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
     <image:image>
-      <image:loc>https://raw.githubusercontent.com/kieksme/kieks.me.cicd/main/assets/og-banners/impressum.svg</image:loc>
+      <image:loc>https://brand.kieks.me/og-banners/impressum.png</image:loc>
     </image:image>
   </url>
   

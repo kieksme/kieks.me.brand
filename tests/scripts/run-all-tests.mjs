@@ -18,6 +18,7 @@ const testFiles = [
   'page-header.test.mjs',
   'website-design.test.mjs',
   'release-zips.test.mjs',
+  'og-banners.test.mjs',
 ];
 
 async function runTest(file) {

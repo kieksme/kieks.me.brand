@@ -77,7 +77,9 @@ export function updateBanner(svg) {
 /** All banners that contain the pattern. */
 export const BANNER_FILES = [
   new URL('readme-header.svg', ASSETS),
-  ...readdirSync(new URL('og-banners/', ASSETS)).map((file) => new URL(`og-banners/${file}`, ASSETS)),
+  ...readdirSync(new URL('og-banners/', ASSETS))
+    .filter((file) => file.endsWith('.svg'))
+    .map((file) => new URL(`og-banners/${file}`, ASSETS)),
 ];
 
 /** Returns [file URL, content] for every background image. */
