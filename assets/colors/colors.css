@@ -5,6 +5,11 @@
   --color-aqua: #00FFDC;
   --color-navy: #1E2A45;
   --color-fuchsia: #FF008F;
+  --color-purple: #9747FF;
+  --color-red: #E8202A;
+
+  /* Link Color (light backgrounds) */
+  --color-link: #C8006F;
   
   /* Selection Color Shades - Tailwind numbering (50=lightest, 900=darkest) */
   /* Aqua */
@@ -41,6 +46,9 @@
   --color-aqua-rgb: 0, 255, 220;
   --color-navy-rgb: 30, 42, 69;
   --color-fuchsia-rgb: 255, 0, 143;
+  --color-purple-rgb: 151, 71, 255;
+  --color-red-rgb: 232, 32, 42;
+  --color-link-rgb: 200, 0, 111;
   --color-white-rgb: 255, 255, 255;
   --color-gray-dark-rgb: 51, 51, 51;
   --color-gray-medium-rgb: 102, 102, 102;

@@ -140,7 +140,52 @@
           "usage": "Light fuchsia shade"
         }
       }
+    },
+    "purple": {
+      "hex": "#9747FF",
+      "rgb": {
+        "r": 151,
+        "g": 71,
+        "b": 255
+      },
+      "cmyk": {
+        "c": 41,
+        "m": 72,
+        "y": 0,
+        "k": 0
+      },
+      "usage": "Pop art accent for stickers, bursts and logo variants"
+    },
+    "red": {
+      "hex": "#E8202A",
+      "rgb": {
+        "r": 232,
+        "g": 32,
+        "b": 42
+      },
+      "cmyk": {
+        "c": 0,
+        "m": 86,
+        "y": 82,
+        "k": 9
+      },
+      "usage": "Pop art accent for flames, stickers and signal elements"
     }
+  },
+  "link": {
+    "hex": "#C8006F",
+    "rgb": {
+      "r": 200,
+      "g": 0,
+      "b": 111
+    },
+    "cmyk": {
+      "c": 0,
+      "m": 100,
+      "y": 44,
+      "k": 22
+    },
+    "usage": "Links on light backgrounds (WCAG AA compliant)"
   },
   "primary": {
     "hex": "#000000",

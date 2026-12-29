@@ -65,6 +65,7 @@ Detailed documentation for each aspect of the brand identity:
 - [Logo Usage](assets/guidelines/LOGO_USAGE.md) - How to properly use logos
 - [Color Palette](assets/guidelines/COLOR_PALETTE.md) - Official color definitions
 - [Typography](assets/guidelines/TYPOGRAPHY.md) - Font usage and hierarchy
+- [Shape and Motion](guidelines/SHAPE_AND_MOTION.md) - Tilted elements and animations
 
 ## Usage
 

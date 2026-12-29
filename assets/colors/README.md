@@ -19,6 +19,9 @@ This directory contains the official kieks.me GbR brand color palette, including
 | `swatches/aqua.svg`      | SVG    | Aqua (#00FFDC)      | [View](https://github.com/kieksme/kieks.me.cicd/blob/main/assets/colors/swatches/aqua.svg)      |
 | `swatches/navy.svg`      | SVG    | Navy (#1E2A45)      | [View](https://github.com/kieksme/kieks.me.cicd/blob/main/assets/colors/swatches/navy.svg)      |
 | `swatches/fuchsia.svg`   | SVG    | Fuchsia (#FF008F)   | [View](https://github.com/kieksme/kieks.me.cicd/blob/main/assets/colors/swatches/fuchsia.svg)   |
+| `swatches/purple.svg` | SVG | Purple (#9747FF) | [View](https://github.com/kieksme/kieks.me.cicd/blob/main/assets/colors/swatches/purple.svg) |
+| `swatches/red.svg` | SVG | Red (#E8202A) | [View](https://github.com/kieksme/kieks.me.cicd/blob/main/assets/colors/swatches/red.svg) |
+| `swatches/link.svg` | SVG | Link (#C8006F) | [View](https://github.com/kieksme/kieks.me.cicd/blob/main/assets/colors/swatches/link.svg) |
 | `swatches/white.svg`     | SVG    | White (#FFFFFF)     | [View](https://github.com/kieksme/kieks.me.cicd/blob/main/assets/colors/swatches/white.svg)     |
 | `swatches/dark-gray.svg` | SVG    | Dark Gray (#333333) | [View](https://github.com/kieksme/kieks.me.cicd/blob/main/assets/colors/swatches/dark-gray.svg) |
 
@@ -31,6 +34,14 @@ This directory contains the official kieks.me GbR brand color palette, including
 | ![Aqua](swatches/aqua.svg) Aqua          | `#00FFDC` | `rgb(0, 255, 220)` | Bright turquoise/aqua selection color |
 | ![Navy](swatches/navy.svg) Navy          | `#1E2A45` | `rgb(30, 42, 69)`  | Dark blue/navy selection color        |
 | ![Fuchsia](swatches/fuchsia.svg) Fuchsia | `#FF008F` | `rgb(255, 0, 143)` | Vibrant pink/fuchsia selection color  |
+| ![Purple](swatches/purple.svg) Purple | `#9747FF` | `rgb(151, 71, 255)` | Pop art accent for stickers, bursts and logo variants |
+| ![Red](swatches/red.svg) Red | `#E8202A` | `rgb(232, 32, 42)` | Pop art accent for flames, stickers and signal elements |
+
+### Link Color
+
+| Color | Hex | RGB | Usage |
+|---|---|---|---|
+| ![Link](swatches/link.svg) Link | `#C8006F` | `rgb(200, 0, 111)` | Links on light backgrounds (WCAG AA compliant) |
 
 ### Text Colors
 

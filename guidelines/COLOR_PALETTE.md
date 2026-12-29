@@ -34,7 +34,7 @@ CMYK: C:0 M:0 Y:0 K:0
 
 ## Selection Colors
 
-The kieks.me brand uses three primary selection colors that can be used for accents, highlights, and interactive elements.
+The kieks.me brand uses five selection colors that can be used for accents, highlights, and interactive elements.
 
 ### Aqua
 
@@ -69,6 +69,43 @@ CMYK: C:0 M:100 Y:44 K:0
 
 **Usage**: Vibrant pink/fuchsia selection color
 
+### Purple
+
+```text
+Name: Purple
+HEX: #9747FF
+RGB: rgb(151, 71, 255)
+CMYK: C:41 M:72 Y:0 K:0
+```
+
+**Usage**: Pop art accent for stickers, bursts and logo variants. On white it only just reaches 4.5:1, on navy it reaches 3.2:1, so use it for text on white or for large text and graphics
+
+### Red
+
+```text
+Name: Red
+HEX: #E8202A
+RGB: rgb(232, 32, 42)
+CMYK: C:0 M:86 Y:82 K:9
+```
+
+**Usage**: Pop art accent for flames, stickers and signal elements. On white it only just reaches 4.5:1, on navy it reaches 3.2:1, so use it for text on white or for large text and graphics
+
+The CMYK values of Purple, Red and Link are calculated from RGB. Request a color proof before printing them.
+
+## Link Color
+
+### Link
+
+```text
+Name: Link
+HEX: #C8006F
+RGB: rgb(200, 0, 111)
+CMYK: C:0 M:100 Y:44 K:22
+```
+
+**Usage**: Links on light backgrounds (WCAG AA compliant). Contrast is 5.7:1 on white. Do not use it on navy (2.5:1)
+
 ## Color Shades
 
 Color shades provide additional variations of the selection colors for improved contrast and visual hierarchy. These shades were generated using the [Adobe Color Wheel](https://color.adobe.com/create/color-wheel) to ensure professional color harmony.
@@ -95,7 +132,7 @@ RGB: rgb(0, 107, 95)
 CMYK: C:100 M:0 Y:11 K:58
 ```
 
-**Usage**: Dark aqua shade for links on white background (WCAG AA compliant with 4.5:1 contrast ratio)
+**Usage**: Dark aqua shade, accessible alternative for links on white background (WCAG AA compliant with 4.5:1 contrast ratio)
 
 ### Navy Shades
 
@@ -178,7 +215,7 @@ CMYK: C:0 M:0 Y:0 K:20
 
 - **Headings**: Primary brand color or dark gray
 - **Body Text**: Dark gray (#333333)
-- **Links**: Use Aqua Dark (#006B5F) for links on white backgrounds to ensure WCAG AA compliance
+- **Links**: Use Link (#C8006F) for links on light backgrounds. Aqua Dark (#006B5F) remains an accessible alternative
 - **Link Hover**: Use base Aqua (#00FFDC) for hover states
 - **Disabled Text**: Medium gray (#666666)
 
