@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.31.1](https://github.com/kieksme/kieks.me.brand/compare/v0.31.0...v0.31.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* replace the placeholder VAT ID in the Impressum ([#51](https://github.com/kieksme/kieks.me.brand/issues/51)) ([19c698b](https://github.com/kieksme/kieks.me.brand/commit/19c698bc7f457abdeb4aeaeda14e501b12bf0aea))
+
 ## [0.31.0](https://github.com/kieksme/kieks.me.brand/compare/v0.30.0...v0.31.0) (2026-12-29)
 
 
