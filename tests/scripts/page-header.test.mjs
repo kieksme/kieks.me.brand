@@ -1,0 +1,49 @@
+#!/usr/bin/env node
+/**
+ * Checks that every page uses the standard website header background
+ * and that the former decorative circles do not come back.
+ */
+
+import { readFileSync, readdirSync } from 'node:fs';
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { HALFTONE_FILE, renderHalftone } from '../../scripts/generate-halftone.mjs';
+
+const app = new URL('../../app/', import.meta.url);
+const read = (path) => readFileSync(new URL(path, app), 'utf8');
+
+const pages = ['', 'fundamentals/', 'implementations/'].flatMap((dir) =>
+  readdirSync(new URL(dir, app))
+    .filter((file) => file.endsWith('.html') && !file.startsWith('google'))
+    .map((file) => dir + file)
+);
+
+test('every page has the standard header without decorative circles', () => {
+  assert.ok(pages.length >= 15, `only ${pages.length} pages found`);
+  for (const page of pages) {
+    const [header, attributes] = read(page).match(/<header([^>]*)>[\s\S]*?<\/header>/) ?? [];
+    assert.ok(header, `${page}: no header`);
+    assert.match(attributes, /\bhero-section\b/, page);
+    assert.doesNotMatch(attributes, /\bbg-/, `${page}: background must come from .hero-section`);
+    assert.doesNotMatch(header, /hero-decorative-circle/, page);
+    // These colors are unreadable on the aqua background
+    assert.doesNotMatch(header, /\btext-(aqua|fuchsia|white|navy-300|gray-300)\b/, page);
+  }
+});
+
+test('the header teeth match the background of the following section', () => {
+  for (const page of pages) {
+    const html = read(page);
+    const section = html.slice(html.indexOf('</header>')).match(/<section[^>]*class="([^"]*)"/)?.[1] ?? '';
+    const isGray = /<header[^>]*\bhero-section-on-gray\b/.test(html);
+    assert.equal(isGray, section.includes('bg-gray-50'), page);
+  }
+});
+
+test('styles contain no decorative circles', () => {
+  assert.doesNotMatch(read('styles.css'), /hero-decorative-circle/);
+});
+
+test('halftone.svg is up to date with its generator', () => {
+  assert.equal(readFileSync(HALFTONE_FILE, 'utf8'), renderHalftone());
+});

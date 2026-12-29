@@ -258,32 +258,73 @@
         @apply text-fuchsia;
     }
 
-    /* Hero Section Styling */
+    /* Page header: same background as the kieks.me website (color, halftone, teeth) */
     .hero-section {
-        @apply relative overflow-hidden;
+        --hero-bg: var(--color-aqua);
+        --hero-heading: var(--color-navy);
+        --hero-text: var(--color-navy);
+        --hero-dots: var(--color-navy);
+        /* Color of the teeth, has to match the section below the header */
+        --hero-next: var(--color-white);
+        --hero-teeth: 18px;
+
+        @apply relative overflow-hidden px-4 pt-16;
+        padding-bottom: calc(4rem + var(--hero-teeth));
+        background-color: var(--hero-bg);
+        color: var(--hero-text);
     }
 
-    .hero-decorative-circle {
-        @apply absolute rounded-full opacity-10;
+    .hero-section-on-gray {
+        --hero-next: var(--color-gray-50);
     }
 
-    .hero-decorative-circle-1 {
-        @apply w-[300px] h-[300px] bg-aqua -top-[150px] -right-[150px];
+    .hero-section h1 {
+        color: var(--hero-heading);
     }
 
-    .hero-decorative-circle-2 {
-        @apply w-[200px] h-[200px] bg-fuchsia -bottom-[100px] -left-[100px];
+    /* Halftone dots, hidden on small screens like on the website */
+    .hero-section::before {
+        content: '';
+        @apply hidden absolute top-0 right-0 w-[620px] h-[560px] pointer-events-none;
+        background-color: var(--hero-dots);
+        opacity: 0.22;
+        mask: url('./halftone.svg') no-repeat top right;
     }
 
-    .hero-decorative-circle-3 {
-        @apply w-[150px] h-[150px] bg-fuchsia top-1/2 right-[10%] -translate-y-1/2;
+    .hero-section::after {
+        content: '';
+        @apply absolute inset-x-0 bottom-0 pointer-events-none;
+        height: var(--hero-teeth);
+        background-color: var(--hero-next);
+        mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 26'%3E%3Cpath d='M0 26V0l26 26L52 0v26z'/%3E%3C/svg%3E") repeat-x left bottom / auto 100%;
+    }
+
+    @media (min-width: 768px) {
+        .hero-section {
+            --hero-teeth: 26px;
+        }
+
+        .hero-section::before {
+            display: block;
+        }
+    }
+
+    /* The website follows the system theme, so the header does too */
+    @media (prefers-color-scheme: dark) {
+        .hero-section {
+            --hero-bg: var(--color-navy);
+            --hero-heading: var(--color-aqua);
+            --hero-text: #F0F2F9;
+            --hero-dots: var(--color-aqua);
+        }
+    }
+
+    .hero-button {
+        background-color: var(--hero-heading);
+        color: var(--hero-bg);
     }
 
     .hero-accent-line {
-        @apply w-[200px] h-1 bg-aqua mt-4;
-    }
-
-    .hero-accent-line-fuchsia {
         @apply w-[200px] h-1 bg-fuchsia mt-4;
     }
 
@@ -329,18 +370,6 @@
         .nav-menu.open {
             @apply flex flex-col absolute top-full left-0 right-0 bg-navy p-4;
             z-index: 1000;
-        }
-        
-        .hero-decorative-circle-1 {
-            @apply w-[200px] h-[200px] -top-[100px] -right-[100px];
-        }
-        
-        .hero-decorative-circle-2 {
-            @apply w-[150px] h-[150px] -bottom-[75px] -left-[75px];
-        }
-        
-        .hero-decorative-circle-3 {
-            @apply w-[100px] h-[100px] top-[30%] right-[5%];
         }
     }
 
