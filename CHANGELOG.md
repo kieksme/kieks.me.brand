@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.32.1](https://github.com/kieksme/kieks.me.brand/compare/v0.32.0...v0.32.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* use PNG social preview images ([#58](https://github.com/kieksme/kieks.me.brand/issues/58)) ([c94f67e](https://github.com/kieksme/kieks.me.brand/commit/c94f67e4f339de7feda3338d39514121a66712d4))
+
 ## [0.32.0](https://github.com/kieksme/kieks.me.brand/compare/v0.31.2...v0.32.0) (2026-12-29)
 
 
