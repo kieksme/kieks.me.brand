@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.30.0](https://github.com/kieksme/kieks.me.brand/compare/v0.29.0...v0.30.0) (2026-12-29)
+
+
+### Features
+
+* make purple, red and link color official and guard the palette ([#46](https://github.com/kieksme/kieks.me.brand/issues/46)) ([985ecec](https://github.com/kieksme/kieks.me.brand/commit/985ecec35ceb21002f10f6177b23ad5390fc5dd2))
+* use the website header background on all pages ([#47](https://github.com/kieksme/kieks.me.brand/issues/47)) ([519e4ad](https://github.com/kieksme/kieks.me.brand/commit/519e4ad56c4b1a0c08641dc3b1b50588dbd8fc97))
+
 ## [0.29.0](https://github.com/kieksme/kieks.me.brand/compare/v0.28.0...v0.29.0) (2026-02-20)
 
 
