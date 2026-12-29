@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.31.0](https://github.com/kieksme/kieks.me.brand/compare/v0.30.0...v0.31.0) (2026-12-29)
+
+
+### Features
+
+* bring the brand site in line with the kieks.me website design ([#49](https://github.com/kieksme/kieks.me.brand/issues/49)) ([22d4104](https://github.com/kieksme/kieks.me.brand/commit/22d4104a035cf101362054a56ba97cfc41bb90e3))
+
 ## [0.30.0](https://github.com/kieksme/kieks.me.brand/compare/v0.29.0...v0.30.0) (2026-12-29)
 
 
