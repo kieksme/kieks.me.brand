@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.31.2](https://github.com/kieksme/kieks.me.brand/compare/v0.31.1...v0.31.2) (2026-12-29)
+
+
+### Bug Fixes
+
+* create release ZIPs without the zip command ([#53](https://github.com/kieksme/kieks.me.brand/issues/53)) ([9a932f0](https://github.com/kieksme/kieks.me.brand/commit/9a932f03034aa70c80c1d6af6357f953728f803c))
+
 ## [0.31.1](https://github.com/kieksme/kieks.me.brand/compare/v0.31.0...v0.31.1) (2026-12-29)
 
 
