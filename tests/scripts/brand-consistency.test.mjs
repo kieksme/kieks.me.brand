@@ -16,10 +16,6 @@ const require = createRequire(import.meta.url);
 const colors = JSON.parse(read('assets/colors/colors.json'));
 const tokens = require('@kieksme/kieksme-tokens/tokens.json');
 
-// Token colors that are knowingly not part of the official palette.
-// Remove an entry once the color is official.
-const UNOFFICIAL_TOKENS = new Set(['pop-purple-deep']);
-
 /** Collects every `{ hex, rgb }` entry with its path, e.g. `selection.aqua`. */
 function collect(node, path = []) {
   if (!node || typeof node !== 'object') return [];
@@ -70,8 +66,8 @@ test('swatches only use official colors', () => {
 
 test('design tokens: named palette colors match colors.css', () => {
   for (const [name, hex] of css) {
-    // Tokens name these three differently, they are covered by the next test.
-    if (['color-purple', 'color-red', 'color-link'].includes(name)) continue;
+    // Tokens name these differently, they are covered by the next test.
+    if (['color-purple', 'color-purple-deep', 'color-red', 'color-link'].includes(name)) continue;
     assert.equal(tokens.light[name]?.toUpperCase(), hex, name);
   }
 });
@@ -79,9 +75,10 @@ test('design tokens: named palette colors match colors.css', () => {
 test('design tokens: brand colors and link color are official', () => {
   assert.equal(tokens.light['text-link'].toUpperCase(), css.get('color-link'));
   assert.equal(tokens.brand['pop-purple'].toUpperCase(), css.get('color-purple'));
+  assert.equal(tokens.brand['pop-purple-deep'].toUpperCase(), css.get('color-purple-deep'));
   assert.equal(tokens.brand['pop-red'].toUpperCase(), css.get('color-red'));
   for (const [name, value] of Object.entries(tokens.brand)) {
-    if (!/^#[\da-f]{6}$/i.test(value) || UNOFFICIAL_TOKENS.has(name)) continue;
+    if (!/^#[\da-f]{6}$/i.test(value)) continue;
     assert.ok(official.has(value.toUpperCase()), `${name} ${value} is not in the palette`);
   }
 });

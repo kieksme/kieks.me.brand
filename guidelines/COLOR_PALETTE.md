@@ -80,6 +80,17 @@ CMYK: C:41 M:72 Y:0 K:0
 
 **Usage**: Pop art accent for stickers, bursts and logo variants. On white it only just reaches 4.5:1, on navy it reaches 3.2:1, so use it for text on white or for large text and graphics
 
+### Deep Purple
+
+```text
+Name: Deep Purple
+HEX: #7B2FF7
+RGB: rgb(123, 47, 247)
+CMYK: C:50 M:81 Y:0 K:3
+```
+
+**Usage**: Deeper purple for depth and gradients next to Purple. Contrast is 5.8:1 on white and 2.4:1 on navy, so do not use it for text on navy
+
 ### Red
 
 ```text
@@ -91,7 +102,7 @@ CMYK: C:0 M:86 Y:82 K:9
 
 **Usage**: Pop art accent for flames, stickers and signal elements. On white it only just reaches 4.5:1, on navy it reaches 3.2:1, so use it for text on white or for large text and graphics
 
-The CMYK values of Purple, Red and Link are calculated from RGB. Request a color proof before printing them.
+The CMYK values of Purple, Deep Purple, Red and Link are calculated from RGB. Request a color proof before printing them.
 
 ## Link Color
 

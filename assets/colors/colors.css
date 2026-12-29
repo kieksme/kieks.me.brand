@@ -6,6 +6,7 @@
   --color-navy: #1E2A45;
   --color-fuchsia: #FF008F;
   --color-purple: #9747FF;
+  --color-purple-deep: #7B2FF7;
   --color-red: #E8202A;
 
   /* Link Color (light backgrounds) */
@@ -47,6 +48,7 @@
   --color-navy-rgb: 30, 42, 69;
   --color-fuchsia-rgb: 255, 0, 143;
   --color-purple-rgb: 151, 71, 255;
+  --color-purple-deep-rgb: 123, 47, 247;
   --color-red-rgb: 232, 32, 42;
   --color-link-rgb: 200, 0, 111;
   --color-white-rgb: 255, 255, 255;
