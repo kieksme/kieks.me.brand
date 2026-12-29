@@ -5,8 +5,8 @@
  */
 
 import { fileURLToPath } from 'url';
-import { dirname, join, resolve, existsSync } from 'path';
-import { readFileSync, writeFileSync, mkdirSync } from 'fs';
+import { dirname, join } from 'path';
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'fs';
 import sharp from 'sharp';
 import inquirer from 'inquirer';
 import {

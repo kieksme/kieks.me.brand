@@ -233,7 +233,7 @@ The social preview SVG includes:
 - kieks.me horizontal logo (centered, top area)
 - Repository name: "kieks.me Corporate Identity & Corporate Design"
 - Description: "Brand assets, logos, colors, fonts, and guidelines"
-- Decorative circles (aqua and fuchsia with opacity)
+- Halftone dot pattern of the kieks.me website in the top right corner (aqua, 22% opacity), generated with `pnpm generate:halftone`
 
 ### Fonts
 
@@ -246,7 +246,7 @@ The social preview SVG includes:
 - Background: Navy (#1E2A45)
 - Logo accents: Aqua (#00FFDC)
 - Text: White (#FFFFFF) and Light Gray (#CCCCCC)
-- Decorative elements: Aqua (#00FFDC) and Fuchsia (#FF008F) with 10% opacity
+- Halftone pattern: Aqua (#00FFDC) with 22% opacity
 
 ## Customization
 

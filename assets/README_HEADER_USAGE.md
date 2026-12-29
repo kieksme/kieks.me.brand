@@ -115,7 +115,6 @@ If you want to customize the header for a different repository:
 2. Edit the SVG file to change:
    - Title text (currently "Corporate Identity & Corporate Design")
    - Logo position or size
-   - Decorative elements
 3. Regenerate PNG if needed
 
 ### Design Guidelines
@@ -163,7 +162,7 @@ The SVG includes:
 - Navy background (#1E2A45)
 - kieks.me horizontal logo (aqua variant)
 - Title text: "Corporate Identity & Corporate Design"
-- Decorative circles (aqua and fuchsia with opacity)
+- Halftone dot pattern of the kieks.me website in the top right corner (aqua, 22% opacity), generated with `pnpm generate:halftone`
 
 ### Fonts
 
@@ -176,7 +175,7 @@ The SVG uses:
 - Background: Navy (#1E2A45)
 - Logo accents: Aqua (#00FFDC)
 - Text: White (#FFFFFF)
-- Decorative elements: Aqua (#00FFDC) and Fuchsia (#FF008F) with 10% opacity
+- Halftone pattern: Aqua (#00FFDC) with 22% opacity
 
 ## Questions?
 
