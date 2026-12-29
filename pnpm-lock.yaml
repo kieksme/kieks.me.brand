@@ -16,8 +16,8 @@ importers:
         version: 5.6.2
     devDependencies:
       '@kieksme/kieksme-tokens':
-        specifier: 0.5.3
-        version: 0.5.3
+        specifier: 0.6.0
+        version: 0.6.0
       '@pdf-lib/fontkit':
         specifier: ^1.1.1
         version: 1.1.1
@@ -349,8 +349,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@kieksme/kieksme-tokens@0.5.3':
-    resolution: {integrity: sha512-f1AsHUvLSzvmV5xT4Qzhp/ZBZ4hHgwFYNYOWj5ftJgTbaCPXQS3drWJ78zHS5vvilzlRnXpNNEEgFh3CpMOwtw==}
+  '@kieksme/kieksme-tokens@0.6.0':
+    resolution: {integrity: sha512-mqULfYLKIvIPp1w2eHBiIU+TPC8W2+XtR5NKmeCFl3jfG1I6plaSf/FXd46/AyOqSREqF9ANCZ9t83k7lHXfyg==}
     engines: {node: '>=24'}
 
   '@pdf-lib/fontkit@1.1.1':
@@ -1633,7 +1633,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
 
-  '@kieksme/kieksme-tokens@0.5.3': {}
+  '@kieksme/kieksme-tokens@0.6.0': {}
 
   '@pdf-lib/fontkit@1.1.1':
     dependencies:
