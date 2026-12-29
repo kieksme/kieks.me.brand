@@ -61,3 +61,16 @@ test('pages with icon tiles load the icon font', () => {
     assert.match(html, /<link rel="stylesheet" href="[^"]*tabler-icons\.min\.css"/, page);
   }
 });
+
+test('impressum shows a real VAT ID instead of the placeholder', () => {
+  const html = readFileSync(new URL('../../app/impressum.html', import.meta.url), 'utf8');
+  const id = html.match(/<strong>DE(\d{9})<\/strong>/)?.[1];
+  assert.ok(id, 'VAT ID is missing');
+
+  // German VAT IDs end in an ISO 7064 MOD 11,10 check digit; DE123456789 fails it.
+  let product = 10;
+  for (const digit of id.slice(0, 8)) {
+    product = (2 * ((Number(digit) + product) % 10 || 10)) % 11;
+  }
+  assert.equal(Number(id[8]), (11 - product) % 10, 'VAT ID has a wrong check digit');
+});
