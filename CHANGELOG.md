@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.32.0](https://github.com/kieksme/kieks.me.brand/compare/v0.31.2...v0.32.0) (2026-12-29)
+
+
+### Features
+
+* replace the circle graphics with the website's halftone pattern ([#56](https://github.com/kieksme/kieks.me.brand/issues/56)) ([3a77cd7](https://github.com/kieksme/kieks.me.brand/commit/3a77cd7dac64a4382218fa9818fb8ad353af28c4))
+
 ## [0.31.2](https://github.com/kieksme/kieks.me.brand/compare/v0.31.1...v0.31.2) (2026-12-29)
 
 
