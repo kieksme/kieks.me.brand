@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     # Only run if the release workflow completed successfully
     if: ${{ github.event.workflow_run.conclusion == 'success' }}
     steps:

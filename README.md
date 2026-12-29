@@ -164,3 +164,7 @@ This repository is licensed under the GNU General Public License v3.0 - see the 
 ### Font Licenses
 
 The fonts used in this project (Hanken Grotesk and Source Sans 3) are licensed under the SIL Open Font License 1.1. For detailed font license information, see [FONT_LICENSES.md](FONT_LICENSES.md).
+
+## Homelab CI runners
+
+General CI jobs run in the `homelab-public` organization runner group. Public repositories never use `homelab-private`. Existing private deployment boundaries are preserved. A matching online runner must be available; otherwise jobs queue. Publishing jobs with provider-specific runner requirements are reviewed separately.

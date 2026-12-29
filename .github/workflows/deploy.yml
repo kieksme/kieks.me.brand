@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     # Only run if PR was merged (not just closed)
     if: github.event.pull_request.merged == true
     steps:
@@ -55,7 +55,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     needs: build
     steps:
       - name: Deploy to GitHub Pages
