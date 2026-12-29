@@ -17,6 +17,7 @@
     "generate:readme-header": "node scripts/generate-readme-header.mjs",
     "generate:readme-header:samples": "node scripts/generate-readme-header-samples.mjs",
     "generate:halftone": "node scripts/generate-halftone.mjs",
+    "generate:og-banners": "node scripts/generate-og-banners.mjs",
     "test": "node tests/scripts/run-all-tests.mjs"
   },
   "keywords": [
