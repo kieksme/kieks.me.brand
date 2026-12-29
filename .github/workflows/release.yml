@@ -22,58 +22,8 @@ jobs:
           echo "version=$VERSION" >> $GITHUB_OUTPUT
           echo "tag=$TAG_NAME" >> $GITHUB_OUTPUT
 
-      - name: Create assets directory structure
-        run: |
-          mkdir -p release-assets
-
-      - name: Copy release assets
-        run: |
-          # Copy all assets directory (includes logos, colors, fonts, templates, guidelines)
-          cp -r assets release-assets/
-          
-          # Copy root level documentation files
-          cp README.md release-assets/
-          cp LICENSE release-assets/
-
       - name: Create ZIP archives
-        run: |
-          VERSION="${{ steps.version.outputs.version }}"
-          
-          # Create complete package ZIP
-          cd release-assets
-          zip -r ../kieks-me-assets-v${VERSION}.zip .
-          cd ..
-          
-          # Create logos-only ZIP
-          mkdir -p release-assets-logos
-          cp -r assets/logos release-assets-logos/logos
-          cp assets/favicon.svg release-assets-logos/ 2>/dev/null || true
-          cd release-assets-logos
-          zip -r ../kieks-me-logos-v${VERSION}.zip .
-          cd ..
-          
-          # Create colors-only ZIP
-          mkdir -p release-assets-colors
-          cp -r assets/colors release-assets-colors/colors
-          cd release-assets-colors
-          zip -r ../kieks-me-colors-v${VERSION}.zip .
-          cd ..
-          
-          # Create fonts-only ZIP
-          mkdir -p release-assets-fonts
-          cp -r assets/fonts release-assets-fonts/fonts
-          cd release-assets-fonts
-          zip -r ../kieks-me-fonts-v${VERSION}.zip .
-          cd ..
-          
-          # Create icons-only ZIP
-          mkdir -p release-assets-icons
-          cp -r assets/icons release-assets-icons/icons 2>/dev/null || true
-          cd release-assets-icons
-          if [ -d icons ] && [ "$(ls -A icons)" ]; then
-            zip -r ../kieks-me-icons-v${VERSION}.zip .
-          fi
-          cd ..
+        run: scripts/create-release-zips.sh "${{ steps.version.outputs.version }}"
 
       - name: Generate Release README
         id: readme
@@ -81,6 +31,9 @@ jobs:
           VERSION="${{ steps.version.outputs.version }}"
           RELEASE_DATE=$(date -u +"%Y-%m-%d")
           
+          # A self-hosted runner keeps files between runs, so drop old leftovers
+          rm -f "$RUNNER_TEMP/changelog_section.txt"
+
           # Extract changelog section for current version
           if [ -f CHANGELOG.md ]; then
             # Extract the changelog entry for this version (from ## [VERSION] to next ## or end of file)
@@ -103,7 +56,7 @@ jobs:
               # Convert changelog format to release notes format
               # Use a prominent header with visual separation
               CHANGELOG_SECTION=$'\n---\n\n'
-              CHANGELOG_SECTION+="## ✨ What\'s New in v${VERSION}"$'\n\n'
+              CHANGELOG_SECTION+="## ✨ What's New in v${VERSION}"$'\n\n'
               
               # Format the changelog entries - preserve structure but improve formatting
               CHANGELOG_SECTION+=$(echo "$CHANGELOG_ENTRY" | \
@@ -117,7 +70,7 @@ jobs:
               CHANGELOG_SECTION+=$'\n\n---\n'
               
               # Save to temp file for insertion
-              echo "$CHANGELOG_SECTION" > /tmp/changelog_section.txt
+              echo "$CHANGELOG_SECTION" > "$RUNNER_TEMP/changelog_section.txt"
             else
               echo "No changelog entry found for version ${VERSION}"
             fi
@@ -128,24 +81,24 @@ jobs:
           # Replace placeholders in template
           sed -e "s/\${VERSION}/${VERSION}/g" \
               -e "s/\${RELEASE_DATE}/${RELEASE_DATE}/g" \
-              RELEASE_README.md > /tmp/release_readme_temp.md
+              RELEASE_README.md > "$RUNNER_TEMP/release_readme_temp.md"
           
           # Replace CHANGELOG_SECTION placeholder
-          if [ -f /tmp/changelog_section.txt ] && [ -s /tmp/changelog_section.txt ]; then
+          if [ -f "$RUNNER_TEMP/changelog_section.txt" ] && [ -s "$RUNNER_TEMP/changelog_section.txt" ]; then
             # Use awk to insert changelog content
-            awk '
+            awk -v changelog="$RUNNER_TEMP/changelog_section.txt" '
               /\$\{CHANGELOG_SECTION\}/ {
-                while ((getline line < "/tmp/changelog_section.txt") > 0) {
+                while ((getline line < changelog) > 0) {
                   print line
                 }
-                close("/tmp/changelog_section.txt")
+                close(changelog)
                 next
               }
               { print }
-            ' /tmp/release_readme_temp.md > RELEASE_README.md
+            ' "$RUNNER_TEMP/release_readme_temp.md" > RELEASE_README.md
           else
             # Remove placeholder if no changelog entry
-            sed 's|\${CHANGELOG_SECTION}||g' /tmp/release_readme_temp.md > RELEASE_README.md
+            sed 's|\${CHANGELOG_SECTION}||g' "$RUNNER_TEMP/release_readme_temp.md" > RELEASE_README.md
           fi
           
           echo "readme_path=RELEASE_README.md" >> $GITHUB_OUTPUT
@@ -201,11 +154,15 @@ jobs:
           asset_content_type: application/zip
         continue-on-error: true
 
+      # Uses the API directly, because self-hosted runners may not have `gh`
       - name: Update Release Notes
-        run: |
-          gh release edit ${{ github.event.release.tag_name }} \
-            --repo ${{ github.repository }} \
-            --notes-file RELEASE_README.md
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { readFileSync } = require('node:fs');
+            await github.rest.repos.updateRelease({
+              ...context.repo,
+              release_id: context.payload.release.id,
+              body: readFileSync('RELEASE_README.md', 'utf8'),
+            });
         continue-on-error: true
