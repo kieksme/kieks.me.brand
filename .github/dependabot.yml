@@ -11,10 +11,6 @@ updates:
         update-types:
           - minor
           - patch
-    ignore:
-      # In 0.x a minor release can break consumers. Read the release notes and update by hand.
-      - dependency-name: "@kieksme/*"
-        update-types: ["version-update:semver-minor"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
