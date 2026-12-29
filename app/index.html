@@ -113,21 +113,16 @@
     <!-- include: navigation -->
     
     <!-- Hero Section -->
-    <header role="banner" class="bg-navy text-white py-16 px-4 hero-section relative">
-        <!-- Decorative elements -->
-        <div class="hero-decorative-circle hero-decorative-circle-1"></div>
-        <div class="hero-decorative-circle hero-decorative-circle-2"></div>
-        <div class="hero-decorative-circle hero-decorative-circle-3"></div>
-        
+    <header role="banner" class="hero-section hero-section-on-gray">
         <div class="max-w-6xl mx-auto relative z-10">
             <!-- Title -->
             <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold mb-4">
                 Corporate Identity<br>
-                <span class="text-aqua">& Corporate Design</span>
+                & Corporate Design
             </h1>
             
             <!-- Subtitle -->
-            <p class="font-body text-lg md:text-xl text-gray-300 mb-4 max-w-2xl">
+            <p class="font-body text-lg md:text-xl mb-4 max-w-2xl">
                 Alle Brand Assets, Guidelines und Templates auf einen Blick.
             </p>
             
@@ -421,7 +416,7 @@
                 if (heroCtaButtons) {
                     heroCtaButtons.innerHTML = `
                         <a href="${zipAsset ? zipAsset.browser_download_url : release.html_url}" 
-                           class="bg-aqua text-navy px-8 py-4 rounded-lg font-heading font-bold hover:bg-opacity-90 transition-colors text-center flex items-center justify-center gap-2">
+                           class="hero-button px-8 py-4 rounded-lg font-heading font-bold hover:opacity-90 transition-opacity text-center flex items-center justify-center gap-2">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
                             </svg>
@@ -429,7 +424,7 @@
                             ${zipAsset ? `<span class="text-sm font-normal">(${(zipAsset.size / 1024 / 1024).toFixed(2)} MB)</span>` : ''}
                         </a>
                         <a href="${release.html_url}" 
-                           class="bg-white text-navy border-2 border-aqua px-8 py-4 rounded-lg font-heading font-bold hover:bg-gray-100 transition-colors text-center flex items-center justify-center gap-2">
+                           class="bg-white text-navy border-2 border-navy px-8 py-4 rounded-lg font-heading font-bold hover:bg-gray-100 transition-colors text-center flex items-center justify-center gap-2">
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path>
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
@@ -522,11 +517,11 @@
                 if (heroCtaButtons) {
                     heroCtaButtons.innerHTML = `
                         <a href="https://github.com/kieksme/kieks.me.cicd/releases/latest" 
-                           class="bg-aqua text-navy px-8 py-4 rounded-lg font-heading font-bold hover:bg-opacity-90 transition-colors text-center">
+                           class="hero-button px-8 py-4 rounded-lg font-heading font-bold hover:opacity-90 transition-opacity text-center">
                             Download ZIP
                         </a>
                         <a href="https://github.com/kieksme/kieks.me.cicd/releases" 
-                           class="bg-white text-navy border-2 border-aqua px-8 py-4 rounded-lg font-heading font-bold hover:bg-gray-100 transition-colors text-center">
+                           class="bg-white text-navy border-2 border-navy px-8 py-4 rounded-lg font-heading font-bold hover:bg-gray-100 transition-colors text-center">
                             View Release Notes
                         </a>
                     `;

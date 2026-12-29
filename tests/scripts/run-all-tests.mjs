@@ -15,6 +15,7 @@ const testFiles = [
   'brand-consistency.test.mjs',
   'sample-data.test.mjs',
   'generate-card.test.mjs',
+  'page-header.test.mjs',
 ];
 
 async function runTest(file) {
