@@ -156,6 +156,21 @@
       },
       "usage": "Pop art accent for stickers, bursts and logo variants"
     },
+    "purple-deep": {
+      "hex": "#7B2FF7",
+      "rgb": {
+        "r": 123,
+        "g": 47,
+        "b": 247
+      },
+      "cmyk": {
+        "c": 50,
+        "m": 81,
+        "y": 0,
+        "k": 3
+      },
+      "usage": "Deeper purple for depth and gradients next to Purple"
+    },
     "red": {
       "hex": "#E8202A",
       "rgb": {

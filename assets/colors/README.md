@@ -20,6 +20,7 @@ This directory contains the official kieks.me GbR brand color palette, including
 | `swatches/navy.svg`      | SVG    | Navy (#1E2A45)      | [View](https://github.com/kieksme/kieks.me.cicd/blob/main/assets/colors/swatches/navy.svg)      |
 | `swatches/fuchsia.svg`   | SVG    | Fuchsia (#FF008F)   | [View](https://github.com/kieksme/kieks.me.cicd/blob/main/assets/colors/swatches/fuchsia.svg)   |
 | `swatches/purple.svg` | SVG | Purple (#9747FF) | [View](https://github.com/kieksme/kieks.me.cicd/blob/main/assets/colors/swatches/purple.svg) |
+| `swatches/purple-deep.svg` | SVG | Deep Purple (#7B2FF7) | [View](https://github.com/kieksme/kieks.me.cicd/blob/main/assets/colors/swatches/purple-deep.svg) |
 | `swatches/red.svg` | SVG | Red (#E8202A) | [View](https://github.com/kieksme/kieks.me.cicd/blob/main/assets/colors/swatches/red.svg) |
 | `swatches/link.svg` | SVG | Link (#C8006F) | [View](https://github.com/kieksme/kieks.me.cicd/blob/main/assets/colors/swatches/link.svg) |
 | `swatches/white.svg`     | SVG    | White (#FFFFFF)     | [View](https://github.com/kieksme/kieks.me.cicd/blob/main/assets/colors/swatches/white.svg)     |
@@ -35,6 +36,7 @@ This directory contains the official kieks.me GbR brand color palette, including
 | ![Navy](swatches/navy.svg) Navy          | `#1E2A45` | `rgb(30, 42, 69)`  | Dark blue/navy selection color        |
 | ![Fuchsia](swatches/fuchsia.svg) Fuchsia | `#FF008F` | `rgb(255, 0, 143)` | Vibrant pink/fuchsia selection color  |
 | ![Purple](swatches/purple.svg) Purple | `#9747FF` | `rgb(151, 71, 255)` | Pop art accent for stickers, bursts and logo variants |
+| ![Deep Purple](swatches/purple-deep.svg) Deep Purple | `#7B2FF7` | `rgb(123, 47, 247)` | Deeper purple for depth and gradients next to Purple |
 | ![Red](swatches/red.svg) Red | `#E8202A` | `rgb(232, 32, 42)` | Pop art accent for flames, stickers and signal elements |
 
 ### Link Color
