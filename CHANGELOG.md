@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.33.0](https://github.com/kieksme/kieks.me.brand/compare/v0.32.1...v0.33.0) (2026-12-31)
+
+
+### Features
+
+* add Deep Purple to the official palette ([#66](https://github.com/kieksme/kieks.me.brand/issues/66)) ([5839881](https://github.com/kieksme/kieks.me.brand/commit/58398810fa97b546aa410ac434723529684be246))
+
 ## [0.32.1](https://github.com/kieksme/kieks.me.brand/compare/v0.32.0...v0.32.1) (2026-12-29)
 
 
